@@ -1,4 +1,4 @@
-name: fetch full /lp
+name: fetch full /lp extra
 on:
   push:
     branches: [lp-fetch]
@@ -10,10 +10,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: crawl
+      - name: extra
         run: |
-          python3 crawl.py | tee crawl.log
-          cd site && find . -type f | sort > ../files.txt; du -sh . ; wc -l ../files.txt
-      - name: push
-        run: |
-          cd site && cp ../crawl.log ../files.txt . && git init -q -b lp-full && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Полная копия /lp (только чтение)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lp-full
+          git clone -q -b lp-full "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" full
+          python3 extra.py | tee extra.log
+          cd full && cp ../extra.log . && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Копия /lp: размеры картинок" && git push -q origin lp-full
