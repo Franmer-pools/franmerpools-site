@@ -1,0 +1,42 @@
+name: import site package from HF
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/import-from-hf.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: download and verify package
+        run: |
+          set -euo pipefail
+          UB=https://franmer-p.static.hf.space/upd
+          mkdir -p /tmp/p && cd /tmp/p
+          curl -fsS --retry 3 "$UB/fp_tw.json?t=$(date +%s)" -o m.json
+          python3 -c 'import json;m=json.load(open("m.json"));print(m["v"],m["sha"],m["size"],len(m["parts"]))'
+          python3 -c 'import json;m=json.load(open("m.json"));[print(p["name"],p["size"],p["sha"]) for p in m["parts"]]' > parts.txt
+          V=$(python3 -c 'import json;print(json.load(open("m.json"))["v"])'); echo "V=$V" >> $GITHUB_ENV
+          while read -r f n h; do
+            curl -fsS --retry 3 -o "$f" "$UB/$f"
+            [ "$(stat -c %s "$f")" = "$n" ] && echo "$h  $f" | sha256sum -c --quiet -
+          done < parts.txt
+          cat $(awk '{print $1}' parts.txt) | base64 -d > site.tgz
+          python3 -c 'import json,hashlib;m=json.load(open("m.json"));d=open("site.tgz","rb").read();assert len(d)==m["size"] and hashlib.sha256(d).hexdigest()==m["sha"];print("package ok")'
+          mkdir x && tar -C x -xzf site.tgz
+          [ -d x/site ] && S=x/site || S=x
+          echo "SRC=/tmp/p/$S" >> $GITHUB_ENV
+          find "$S" -name '*.html' | wc -l
+      - name: copy into repo and commit
+        run: |
+          set -euo pipefail
+          rsync -a --delete --exclude .git --exclude .github "$SRC"/ ./
+          git config user.name "Franmer-pools"
+          git config user.email "Franmer-pools@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Сайт franmerpools.ru, версия $V из пакета обновлений" || echo nothing
+          git push
+          du -sh --exclude .git . ; find . -path ./.git -prune -o -type f -size +50M -print
