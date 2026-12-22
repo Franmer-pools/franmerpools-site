@@ -1,0 +1,229 @@
+/* Feedback for real controls in both the responsive layout and the desktop canvas. */
+:where(a[href], button, summary, input, textarea, select):focus-visible {
+  outline: 2px solid #8ba7ff;
+  outline-offset: 3px;
+}
+
+:where(a[href], button, summary, label:has(input[type="checkbox"], input[type="radio"])) {
+  -webkit-tap-highlight-color: rgba(73, 112, 245, .22);
+  transition: filter .16s ease, background-color .16s ease, box-shadow .16s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :where(button, [role="button"], summary):not(:disabled, [aria-disabled="true"]):hover {
+    filter: brightness(.96);
+  }
+
+  :where(a[href]):hover {
+    text-decoration-thickness: 2px;
+  }
+
+}
+
+:where(a[href], button, summary, label:has(input[type="checkbox"], input[type="radio"])):not(:disabled, [aria-disabled="true"]):active {
+  filter: brightness(.88);
+}
+
+.franmer-photo-rail {
+  position: relative;
+  background: #f5f5f5;
+  padding: 16px 0 0;
+}
+
+#figma-desktop .franmer-photo-rail {
+  position: absolute;
+  inset: 970px 0 auto;
+  padding: 0;
+}
+
+.franmer-photo-window {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.franmer-photo-track {
+  display: flex;
+  width: max-content;
+}
+
+.franmer-photo-cycle {
+  display: flex;
+  gap: 15px;
+  padding-right: 15px;
+}
+
+.franmer-photo-cycle img {
+  display: block;
+  flex: none;
+  width: 440px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 30px;
+  background: #e3e6eb;
+}
+
+.franmer-photo-toggle {
+  position: absolute;
+  right: 16px;
+  bottom: 12px;
+  min-width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 100px;
+  background: rgba(16, 22, 34, .82);
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 1199px) {
+  .franmer-photo-cycle { gap: 10px; padding-right: 10px; }
+  .franmer-photo-cycle img { width: min(72vw, 390px); height: 176px; border-radius: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(a[href], button, summary) { transition: none; }
+}
+
+#figma-desktop > .franmer-header-text-link,
+#figma-desktop > .franmer-header-text-link:hover,
+#figma-desktop > .franmer-header-text-link:active,
+#figma-desktop > .franmer-social-link,
+#figma-desktop > .franmer-social-link:hover {background:none!important;box-shadow:none;filter:none}
+.franmer-social-link{position:absolute;z-index:10001;display:block;border-radius:50%;cursor:pointer}
+#figma-desktop .franmer-link-label{font-family:Manrope,Arial,sans-serif;text-decoration:none;pointer-events:none}
+#figma-desktop .franmer-link-label::after{content:'';position:absolute;left:0;bottom:-3px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+#figma-desktop .franmer-link-label.is-emphasized::after{transform:scaleX(1)}
+#figma-desktop .franmer-menu-label.is-emphasized{font-weight:600}
+#figma-desktop [data-node-id="141:457"] *, .figma-rating *{pointer-events:none;user-select:none;cursor:pointer}
+#figma-desktop [data-node-id="141:457"] [data-node-id="141:459"], .figma-rating{pointer-events:auto;cursor:pointer;user-select:none}
+.figma-nav a{position:relative;text-decoration:none}
+.figma-nav a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.figma-nav a:hover,.figma-nav a:focus-visible{background:none;font-weight:600}
+.figma-nav a:hover::after,.figma-nav a:focus-visible::after{transform:scaleX(1)}
+@media(prefers-reduced-motion:reduce){#figma-desktop .franmer-link-label::after,.figma-nav a::after{transition:none}}
+
+/* Button feedback follows the actual shape instead of a separate outline. */
+body :is(a[href], button, summary, [role="button"]):focus-visible {
+  outline: none !important;
+}
+
+body a[href]:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+body :is(button, summary, [role="button"]):focus-visible {
+  box-shadow: 0 4px 18px rgba(26, 44, 112, .3);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body button:not(:disabled, [aria-disabled="true"], .text-button, .quiz-back, .quiz-edit):hover,
+  body :is(.btn, .btn-ghost, .figma-primary, .figma-secondary, .design-button):hover {
+    outline: none !important;
+    filter: brightness(.96);
+    box-shadow: 0 7px 20px rgba(19, 35, 86, .16);
+  }
+}
+
+#figma-desktop > .figma-hotspot {
+  background-image: none !important;
+}
+
+#figma-desktop > .figma-hotspot:is(
+  [aria-label="Сконфигурировать бассейн за 4 шага"],
+  [aria-label="Посмотреть установленные бассейны"],
+  [aria-label="Обсудить проект"]
+) {
+  border-radius: 999px;
+  transition: background-color .18s ease, box-shadow .18s ease;
+}
+
+#figma-desktop > .figma-hotspot:is(
+  [aria-label="Сконфигурировать бассейн за 4 шага"],
+  [aria-label="Посмотреть установленные бассейны"],
+  [aria-label="Обсудить проект"]
+):is(:hover, :focus-visible) {
+  background-color: rgba(0, 0, 0, .045);
+  box-shadow: 0 7px 20px rgba(19, 35, 86, .16);
+}
+
+#figma-desktop .franmer-link-label[data-node-id="141:276"]::after {
+  bottom: 10px;
+}
+
+/* These two information cards share a subtle inset highlight. */
+#figma-desktop [data-node-id="141:457"]:has(:hover, :focus-visible) [data-node-id="141:459"],
+#figma-desktop [data-node-id="179:108"]:has(:hover, :focus-visible) [data-node-id="141:473"],
+.figma-rating:is(:hover, :focus-visible),
+.figma-stat-blue:is(:hover, :focus-visible) {
+  outline: none !important;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .6);
+  filter: none;
+}
+
+#lead-dialog.is-project-discussion {
+  width: min(680px, calc(100% - 32px));
+}
+
+#lead-dialog.is-project-discussion .lead-form {
+  padding: 42px;
+}
+
+#lead-dialog.is-project-discussion .eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+#lead-dialog.is-project-discussion h2 {
+  margin: 20px 48px 18px 0;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+#lead-dialog.is-project-discussion #dialog-desc {
+  margin-bottom: 26px;
+  color: #1c1c1c;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#lead-dialog.is-project-discussion .lead-form > label:not(.franmer-lead-consent) {
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#lead-dialog.is-project-discussion textarea {
+  border-radius: 26px !important;
+  min-height: 104px;
+  resize: vertical;
+}
+
+#lead-dialog .lead-project-budget[hidden],
+#lead-dialog #form-status:empty {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  #lead-dialog.is-project-discussion .lead-form {
+    padding: 24px 22px;
+  }
+
+  #lead-dialog.is-project-discussion h2 {
+    margin-top: 22px;
+    margin-right: 0;
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 760px) {
+  .figma-nav.open > .figma-nav-cta {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    background: #334cdb;
+    color: #fff;
+  }
+}

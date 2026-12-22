@@ -1,0 +1,122 @@
+/* Shared refinements from the fourth review queue. */
+body :is(button,a[href],summary,select,[role=tab],input[type=checkbox],input[type=radio],label:has(input[type=checkbox]),label:has(input[type=radio])) {cursor:pointer!important;}
+body :is(button,a[href],[role=tab],label:has(input[type=checkbox]),label:has(input[type=radio])) :is(span,strong,b,i,small,img) {cursor:inherit!important;}
+body :is(.yandex-review-card,.franmer-review-cards article):has(img), body :is(.yandex-review-card,.franmer-review-cards article):has(img) * {cursor:pointer!important;}
+.hero-prime-trigger>span:nth-of-type(2) {position:relative;text-decoration:none;animation:none;}
+.hero-prime-trigger>span:nth-of-type(2)::after {content:'';position:absolute;left:0;right:0;bottom:-.08em;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;animation:q4-prime-line .9s ease .4s forwards;}
+@keyframes q4-prime-line {to{transform:scaleX(1);}}
+body .franmer-consent-standard {display:flex!important;align-items:center!important;gap:7px!important;white-space:nowrap;line-height:1.4!important;width:100%;min-width:0;box-sizing:border-box;}
+body .franmer-consent-standard>input {width:16px!important;height:16px!important;flex:0 0 16px;margin:0!important;}
+body .franmer-consent-standard>span {min-width:0;white-space:nowrap;}
+body .franmer-consent-standard a {display:inline;white-space:nowrap;}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset) {background:transparent!important;border:0!important;box-shadow:none!important;filter:none!important;transition:color .25s ease,text-shadow .25s ease;}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset)::after {content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s ease;}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset):is(:hover,:focus-visible) {text-shadow:0 0 .35px currentColor;}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset):is(:hover,:focus-visible)::after {transform:scaleX(1);}
+.review-extra-meta {display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px;}
+.review-extra-meta>span:last-child {color:#999;font-size:14px;}
+.review-extra-meta .testimonials-stars {color:#ffb900;font-size:24px;white-space:nowrap;}
+body .otzovik-review {border:0!important;box-shadow:none!important;}
+body .otzovik-review>p {font-size:20px;line-height:1.4;margin:0 0 20px;}
+body .otzovik-review .franmer-review-enlarge img {clip-path:inset(1.5% 2%);}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] {height:min(780px,85dvh);padding:0;overflow:hidden;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .franmer-proof-content {height:100%;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-design {display:flex;flex-direction:column;height:100%;padding:42px 24px 22px;box-sizing:border-box;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-design>header {flex:none;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] #hero-reviews-title {font-size:32px;line-height:1.15;margin:0;text-align:center;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-tabs-wrap {margin:18px 0;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-tabs button {width:250px;height:52px;padding:10px 18px;font-size:18px;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-tabs i {flex-basis:32px;width:32px;height:32px;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-tabs button>span {flex-basis:20px;width:20px;height:20px;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-switch-hint {display:none;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-design>[role=tabpanel] {flex:1;min-height:0;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] [role=tabpanel][hidden] {display:none;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-grid {height:100%;overflow-y:hidden;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card {height:100%;min-height:0;padding:22px;border-radius:28px;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card h3 {font-size:21px;line-height:1.2;margin:12px 0;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card>p {font-size:15px;line-height:1.35;margin:0 0 12px;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card>div:last-child:not(.yandex-review-meta),body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card>.franmer-review-enlarge {flex:1;min-height:0;display:flex;margin:0!important;padding-top:10px;border:0;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card img {height:100%;max-height:100%;object-fit:contain;}
+@media(max-width:760px) {
+ body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] {height:calc(100dvh - 40px);}
+ body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-design {padding:62px 18px 22px;}
+ body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] #hero-reviews-title {font-size:23px;}
+ body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .hero-review-tabs button {height:48px;width:50%;padding:8px;font-size:14px;gap:6px;}
+ body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .yandex-review-card {padding:18px;}
+ body .otzovik-review>p {font-size:16px;}
+ .review-extra-meta>span:last-child {font-size:11px;}
+}
+@media(prefers-reduced-motion:reduce) {.hero-prime-trigger>span:nth-of-type(2)::after {animation:none;transform:scaleX(1);}}
+body .franmer-photo-rail,body .franmer-photo-track,body .franmer-photo-cycle,body .franmer-gallery-photo {background:#fff;}
+#figma-desktop .franmer-photo-rail {top:1015px;}
+body #quiz-options[data-question=purpose] .quiz-choice-media img {width:100%;height:100%;left:0;top:0;object-fit:cover;object-position:center;}
+body .franmer-site-quiz .quiz-choice,body .franmer-site-quiz .quiz-board-tile,body .franmer-site-quiz .quiz-equipment-card {animation:q4-choice-enter .24s ease-out both;}
+@keyframes q4-choice-enter {from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+body .franmer-site-quiz .quiz-track {position:relative;background:#f4f4f4;overflow:hidden;}
+body .franmer-site-quiz .quiz-track i {visibility:hidden;}
+body .franmer-site-quiz .quiz-track::after {content:'';position:absolute;left:0;top:0;bottom:0;width:var(--quiz-progress,0%);border-radius:inherit;background:#374cd7;transition:width .32s ease;}
+body .franmer-site-quiz .quiz-bonus-track i {transition:background-color .32s ease;}
+body :is(dialog,#lead-dialog).franmer-quiz-dialog .quiz-is-result .quiz-project {display:none!important;}
+body :is(dialog,#lead-dialog).franmer-quiz-dialog .quiz-is-result .quiz-layout {display:block;}
+body :is(dialog,#lead-dialog).franmer-quiz-dialog .quiz-result-grid {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+@media(max-width:760px){body :is(dialog,#lead-dialog).franmer-quiz-dialog .quiz-result-grid {grid-template-columns:minmax(0,1fr);}}
+@media(prefers-reduced-motion:reduce){body .franmer-site-quiz :is(.quiz-choice,.quiz-board-tile,.quiz-equipment-card){animation:none;}body .franmer-site-quiz .quiz-track::after {transition:none;}}
+
+body .otzovik-review .franmer-review-enlarge {background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+
+#figma-desktop {background:linear-gradient(to bottom,#fff 0 15869px,#f6f6f6 15869px)!important;}
+#figma-desktop::after {top:28965px!important;}
+#figma-desktop #pool-finishes .appearance-layout {gap:10px!important;}
+#figma-desktop #pool-equipment .equipment-cards {padding-left:160px!important;padding-right:160px!important;}
+#figma-desktop .franmer-offers-desktop .promo-grid {padding-left:160px!important;padding-right:160px!important;scroll-snap-type:none!important;scroll-behavior:auto!important;}
+body :is(.path-stage-card,.path-stage-desktop-card) [data-stage-more] {display:none!important;}
+@media(max-width:1199px) {#app #pool-finishes {padding-top:50px;} }
+
+body .path-stage-details {display:none!important;}
+body .path-stage-body {display:flex!important;flex-direction:column;gap:0;}
+body .path-stage-result {margin:18px 0 0!important;padding-top:0!important;}
+#figma-desktop .path-stage-desktop-viewport {height:755px!important;}
+#figma-desktop .path-stage-desktop {height:755px!important;min-height:755px!important;}
+#figma-desktop .path-stage-desktop .path-stage-body h3 {min-height:76px;margin-bottom:12px;}
+#app .path-stage-card {min-height:0;}
+#q4-water-types-title {margin:54px 0 30px;text-align:center;}
+#q4-water-types-title h2 {font-size:clamp(27px,5vw,44px);line-height:1.15;}
+#q4-water-types-title p {font-size:16px;line-height:1.5;margin-top:20px;}
+#q4-water-types-title .blue {color:#374dde;}
+
+#figma-desktop [data-node-id="326:274"] {translate:0 60px;}
+#figma-desktop .q4-water-spacing {translate:0 60px;}
+
+body .team-departments-instruction {display:none!important;}
+#figma-desktop [data-node-id="468:1224"] {display:none!important;}
+#figma-desktop .team-departments-desktop .team-departments-tabs {width:1600px;max-width:none;justify-content:center;}
+body .team-departments-viewport.is-compact-team {overflow-x:hidden!important;}
+body .team-departments-viewport.is-compact-team .team-departments-grid {width:100%;justify-content:center;}
+body :is(.franmer-review-cards,.yandex-review-grid) {scrollbar-width:none!important;}
+body :is(.franmer-review-cards,.yandex-review-grid)::-webkit-scrollbar {display:none;}
+#figma-desktop :is([data-node-id="448:608"],[data-node-id="448:619"],[data-node-id="448:655"]) {height:90px!important;bottom:auto!important;}
+#figma-desktop :is([data-node-id="448:609"],[data-node-id="448:620"],[data-node-id="448:656"]) {height:24px!important;bottom:auto!important;}
+#figma-desktop .project-map-desktop-filters select,#project-map-dialog select {appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23777' stroke-width='1.5'/%3E%3C/svg%3E");background-position:right 26px center;background-repeat:no-repeat;padding-right:52px!important;}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset)::before {display:none!important;}
+
+body .project-map-reset {box-shadow:none!important;background:transparent!important;border:0!important;filter:none!important;}
+body .project-map-reset i {margin-left:12px;flex-shrink:0;}
+body .project-map-desktop-filters .project-map-reset {display:flex;align-items:center;justify-content:center;white-space:nowrap;}
+body .team-departments:has(.is-compact-team) .franmer-slider-progress-team {display:none;}
+
+body .franmer-request-dialog[data-kind=cost] .franmer-request-form {padding:34px;gap:12px;}
+body .franmer-request-dialog[data-kind=cost] h2 {font-size:30px;line-height:1.18;}
+body .franmer-request-dialog[data-kind=cost] .franmer-request-description {font-size:14px;line-height:1.4;}
+@media(max-width:760px) {body .franmer-request-dialog[data-kind=cost] .franmer-request-form {padding:24px;}body .franmer-request-dialog[data-kind=cost] h2 {font-size:25px;}}
+
+#figma-desktop [data-node-id="460:1046"] {height:160px!important;mask:none!important;}
+#figma-desktop [data-node-id="459:1020"] {left:600px!important;right:auto!important;top:31328px!important;width:60px!important;height:24px!important;}
+#figma-desktop [data-node-id="459:1019"] {left:675px!important;right:auto!important;top:31328px!important;width:180px!important;height:24px!important;font-family:Manrope,Arial,sans-serif!important;}
+#app .footer .footer-credit {font-family:Manrope,Arial,sans-serif;}
+
+body :is(#equipment-cards,.promo-grid) {overflow-anchor:none;}
+
+/* Q4 recheck: keep the compact-section copy visible above the finish heading. */
+#figma-desktop #pool-finishes {background:transparent!important;}
+#figma-desktop #pool-equipment .equipment-cards {scroll-padding-inline:160px!important;}
+#figma-desktop :is(.water-hit-area,.franmer-water-flow) {translate:0 60px;}

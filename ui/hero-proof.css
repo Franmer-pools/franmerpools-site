@@ -1,0 +1,83 @@
+.hero-proof-trigger { cursor: pointer; pointer-events: auto; }
+.hero-proof-trigger[role="button"]:focus-visible { outline: 2px solid #badeff; outline-offset: 3px; }
+#figma-desktop [data-node-id="141:460"] { clip-path: inset(0 0 7px); pointer-events: none; }
+
+.franmer-proof-dialog {
+  width: min(1100px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: clamp(16px, 3vw, 32px);
+  border: 0;
+  border-radius: 24px;
+  background: #fff;
+  color: #171922;
+  font: 400 15px/1.45 Manrope, Arial, sans-serif;
+}
+.franmer-proof-dialog::backdrop { background: #080e20bb; }
+body:has(.franmer-proof-dialog[open]) { overflow: hidden; }
+.franmer-proof-dialog > form { position: sticky; top: 0; z-index: 1001; height: 0; }
+.franmer-proof-dialog > form button {
+  position: absolute;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: #eff1fc;
+  color: #283dc4;
+  font-size: 24px;
+}
+.franmer-proof-dialog h2 { max-width: calc(100% - 52px); margin: 0 0 12px; font-size: clamp(23px, 4vw, 38px); line-height: 1.15; }
+.franmer-proof-dialog h3 { margin: 12px 0; font-size: 21px; line-height: 1.18; }
+.franmer-proof-dialog :is(button, input, select) { font-family: inherit; }
+.franmer-proof-dialog a { color: #293dcd; }
+.franmer-proof-dialog .project-map-filters,
+.franmer-proof-dialog .project-map-layout,
+.franmer-proof-dialog .yandex-review-grid { display: grid; gap: 12px; }
+.franmer-proof-dialog .project-map-filters { grid-template-columns: 1fr 1fr auto; align-items: end; margin: 18px 0 12px; }
+.franmer-proof-dialog .project-map-layout { grid-template-columns: minmax(0, 1.4fr) minmax(260px, 1fr); }
+.franmer-proof-dialog .project-map-canvas-wrap { grid-column: 1; border-radius: 15px; overflow: hidden; background: #e9eef6; }
+.franmer-proof-dialog #project-map-canvas { height: clamp(280px, 48vh, 540px); isolation: isolate; }
+.franmer-proof-dialog .project-map-credit,
+.franmer-proof-dialog .project-map-list { grid-column: 1; }
+.franmer-proof-dialog .project-nearby-card { grid-column: 2; grid-row: 1 / 4; border-radius: 15px; padding: 18px; background: #3146d5; color: white; }
+.franmer-proof-dialog .project-nearby-card form { display: grid; gap: 8px; }
+.franmer-proof-dialog .project-map-filters label,
+.franmer-proof-dialog .project-map-result span { display: block; }
+.franmer-proof-dialog :is(input:not([type="checkbox"],[type="radio"]), select) {
+  width: 100%; min-height: 42px; border: 1px solid #dce1f5; border-radius: 10px; padding: 7px 10px; background: white; color: #171922;
+}
+.franmer-proof-dialog button:not(.leaflet-marker-icon) { border: 0; border-radius: 10px; padding: 8px 12px; background: #edf0fe; color: #2237be; }
+.franmer-proof-dialog button:disabled { opacity: .55; }
+.franmer-proof-dialog .project-map-result { display: block; width: 100%; margin: 3px 0; text-align: left; }
+.franmer-proof-dialog .project-map-cluster span { display: grid; place-items: center; width: 36px; height: 36px; border: 2px solid #fff; border-radius: 50%; background: #3146d5; color: #fff; font-weight: 800; }
+.franmer-proof-dialog .project-nearby-channels { display: flex; flex-wrap: wrap; gap: 7px; border: 0; padding: 0; margin: 0; }
+.franmer-proof-dialog .project-nearby-channels input,
+.franmer-proof-dialog .project-nearby-consent input { appearance: auto; }
+.franmer-proof-dialog .project-map-source { margin-top: 12px; }
+.franmer-proof-dialog .hero-review-score { margin: 0 0 10px; font-size: 24px; }
+.franmer-proof-dialog .hero-review-score span,
+.franmer-proof-dialog .testimonials-stars { color: #ae6700; }
+.franmer-proof-dialog .review-platform-summary { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.franmer-proof-dialog .yandex-review-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.franmer-proof-dialog .yandex-review-card { border-radius: 14px; padding: 14px; background: #f4f5fc; }
+.franmer-proof-dialog .yandex-review-card img { display: block; width: 100%; height: auto; margin-top: 8px; border-radius: 8px; }
+.franmer-proof-dialog .yandex-review-meta { display: flex; justify-content: space-between; gap: 6px; }
+.franmer-proof-dialog [hidden] { display: none !important; }
+
+@media (max-width: 740px) {
+  .franmer-proof-dialog :is(.project-map-layout, .yandex-review-grid) { grid-template-columns: 1fr; }
+  .franmer-proof-dialog .project-nearby-card { grid-column: 1; grid-row: auto; }
+  .franmer-proof-dialog .project-map-filters { grid-template-columns: 1fr 1fr; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .figma-rating:hover,
+  .figma-stat-blue:hover,
+  #figma-desktop [data-node-id="141:457"]:has(:hover) [data-node-id="141:459"],
+  #figma-desktop [data-node-id="179:108"]:has(:hover) [data-node-id="141:473"] {
+    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .6);
+    filter: none;
+  }
+}
+
+.franmer-proof-dialog > form button { border-radius: 50% !important; }

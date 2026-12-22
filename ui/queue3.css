@@ -1,0 +1,206 @@
+/* November 10 review. Shared interaction and dialog corrections. */
+body :is(a[href],button,[role="button"],summary,label:has(input)) {
+  transition: background-color .28s ease, box-shadow .28s ease, filter .28s ease, color .28s ease, opacity .28s ease;
+}
+#figma-desktop :is([data-node-id="141:473"], [data-node-id="179:108"]),
+#figma-desktop [data-node-id="179:108"] *,
+.figma-stat-blue, .figma-stat-blue * {cursor:pointer;user-select:none;}
+#figma-desktop [data-node-id="179:108"] * {pointer-events:none;}
+#figma-desktop [data-node-id="179:108"] [data-node-id="141:473"] {pointer-events:auto;}
+#figma-desktop [data-node-id="141:473"], #figma-desktop [data-node-id="141:459"] {
+  transition:box-shadow .28s ease;
+}
+#figma-desktop .franmer-link-label[data-node-id="141:276"]::after {width:90%;}
+body :is(dialog,#lead-dialog):is(.franmer-proof-dialog,.franmer-quiz-dialog,.franmer-request-dialog,.franmer-policy-dialog) {
+  max-height:85dvh;
+  clip-path:inset(0 round 32px);
+  border-radius:32px;
+  overflow-x:hidden;
+  scrollbar-gutter:stable;
+}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind] {
+  width:min(1460px,85vw);
+  max-width:85vw;
+}
+body :is(dialog,#lead-dialog).franmer-quiz-dialog {
+  width:min(1240px,85vw);
+  max-width:85vw;
+}
+body :is(dialog,#lead-dialog) > form[method="dialog"]:has(>.franmer-dialog-close-slot),
+body :is(dialog,#lead-dialog) .franmer-dialog-close-slot {
+  top:0!important;
+  margin:0!important;
+  width:100%!important;
+}
+body :is(dialog,#lead-dialog) .franmer-dialog-close-slot > .franmer-dialog-close {
+  inset:18px 18px auto auto!important;
+}
+.franmer-policy-dialog {
+  width:min(900px,85vw);
+  border:0;
+  padding:0;
+  background:white;
+  color:#1c1c1c;
+  font-family:Manrope,Arial,sans-serif;
+}
+.franmer-policy-dialog::backdrop {background:#0d1537b8;backdrop-filter:blur(6px);}
+.franmer-policy-content {padding:48px;}
+.franmer-policy-content h2 {font-size:32px;line-height:1.2;margin:0 50px 28px 0;}
+.franmer-policy-text {font-size:15px;line-height:1.6;}
+.franmer-policy-text :is(ol,ul) {padding-left:24px;}
+.franmer-policy-text p {margin:0 0 16px;}
+.franmer-policy-text li {margin-bottom:10px;}
+.franmer-policy-text a {color:#334cdb;}
+.franmer-site-quiz {overflow-anchor:none;}
+body #figma-desktop .franmer-site-quiz .quiz-options[data-question="purpose"] .quiz-choice {min-height:0;height:auto;aspect-ratio:474/218;}
+.franmer-site-quiz .quiz-options[data-question="purpose"] .quiz-choice-media img {
+  object-fit:fill;
+  width:100%;
+  height:100%;
+}
+.franmer-site-quiz .quiz-options[data-question="purpose"] .quiz-choice:has(input[value="spa"]) .quiz-choice-media img {
+  width:104.83%;height:127.22%;left:-4.81%;top:-27.33%;
+}
+.franmer-site-quiz .quiz-project {min-width:0;}
+.franmer-site-quiz #quiz-board-equipment {position:static;width:100%;box-sizing:border-box;max-height:560px;overflow-y:auto;grid-template-columns:repeat(2,minmax(0,1fr));}
+.franmer-site-quiz #quiz-board-equipment .quiz-equipment-card {min-width:0;}
+body #quiz-result #quiz-capture-description {font-size:18px;line-height:1.5;}
+body #quiz-result .quiz-calculation-mode legend {font-size:21px;line-height:1.35;font-weight:600;}
+body #quiz-result #quiz-capture-submit:is(:hover,:focus-visible) {background:#2f45cc;color:white;opacity:1;}
+body .franmer-lead-status:not(:empty) {display:block;margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff;color:#283eaa!important;text-align:center;font-size:15px;font-weight:600;line-height:1.4;}
+body .franmer-lead-status.is-success {background:#edf8f0;color:#24633b!important;}
+#popular-pools .popular-contact-channels label {padding:0;overflow:hidden;}
+#popular-pools .popular-contact-channels label>span {width:100%;height:100%;min-height:40px;border:0;box-shadow:none;}
+#popular-pools .popular-contact-channels label>span::after {display:none;}
+#pool-finishes .appearance-color-control {order:1;}
+#pool-finishes .appearance-stone-control {order:2;}
+#pool-finishes .appearance-preview {order:3;}
+body #figma-desktop .team-departments-desktop {position:absolute;}
+body #figma-desktop #popular-pools {height:auto;min-height:1469px;padding-bottom:60px;}
+body :is(dialog,#lead-dialog).popular-selection-dialog {width:min(1240px,85vw);max-height:85dvh;padding:0;overflow:auto;border-radius:32px;clip-path:inset(0 round 32px);}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection {position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:100%;height:auto;margin:0;padding:65px 45px 40px;gap:40px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection-copy {width:auto;flex:auto;min-width:0;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection-copy h3 {width:auto;font-size:30px;line-height:1.2;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection-copy>p {font-size:17px;line-height:1.5;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog #popular-selected {position:static;display:flex;flex-wrap:wrap;margin-top:20px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog #popular-selected>button {width:100px;height:80px;flex:0 0 100px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog #popular-selected img {width:100%;height:100%;object-fit:cover;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog #popular-selection-hint {white-space:normal;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-capture-form {position:relative;inset:auto;width:auto;min-width:0;min-height:0;height:auto;padding:34px 28px;}
+.popular-selection-toggle {display:block;margin:20px auto;padding:14px 24px;border:1px solid #ffffff50;border-radius:50px;background:#ffffff20;color:#fff;font:600 16px Manrope,sans-serif;}
+.popular-selection-toggle[hidden] {display:none;}
+.popular-selection-dialog[open] {animation:franmer-slide-in .3s ease-out;}
+@keyframes franmer-slide-in {from{opacity:0;transform:translateY(45px);}to{opacity:1;transform:translateY(0);}}
+@media(max-width:760px) {
+  body :is(dialog,#lead-dialog).popular-selection-dialog {width:calc(100vw - 24px);max-height:calc(100dvh - 40px);}
+  body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection {grid-template-columns:minmax(0,1fr);padding:62px 20px 24px;gap:24px;}
+  body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection-copy h3 {font-size:25px;}
+}
+@media(max-width:760px) {
+  body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind],
+  body :is(dialog,#lead-dialog).franmer-quiz-dialog,
+  body .franmer-policy-dialog {width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 40px);}
+  .franmer-policy-content {padding:64px 22px 24px;}
+  .franmer-policy-content h2 {font-size:25px;margin-right:0;}
+}
+@media(prefers-reduced-motion:reduce) {
+  body :is(a[href],button,[role="button"],summary,label:has(input)) {transition:none;}
+}
+/* Full-width rails retain their initial inset and scroll all the way to the screen edges. */
+@media(min-width:1200px) {
+  #figma-desktop :is(#popular-pools,#pool-equipment,.team-departments-desktop,.path-stage-desktop,.franmer-reviews-desktop) {overflow:visible;}
+  #figma-desktop .franmer-offers-desktop .promo-card {flex-basis:1600px;min-height:580px;height:580px;}
+  #figma-desktop .franmer-offers-desktop .promo-content {padding:80px 130px 65px;max-width:none;width:950px;align-self:start;}
+  #figma-desktop .franmer-offers-desktop .promo-content h3 {font-size:42px;line-height:50px;margin:24px 0;}
+  #figma-desktop .franmer-offers-desktop .promo-content p {font-size:24px;line-height:32px;margin:0;}
+  #figma-desktop .franmer-offers-desktop .promo-content .btn {width:454px;min-height:100px;margin-top:42px;padding:20px 28px;font-size:20px;line-height:1.3;}
+  #figma-desktop .franmer-offers-desktop .promo-card:nth-child(2) .promo-content {margin-left:760px;width:840px;padding-right:60px;}
+  #figma-desktop .franmer-offers-desktop .promo-card:nth-child(2) .promo-shade {background:linear-gradient(270deg,#101428e8,#0d122674 60%,#14172510);}
+  #figma-desktop .franmer-offers-desktop .promo-content .glass-tag {display:inline-block;}
+  #figma-desktop #pool-equipment .equipment-chosen-wrap::after {display:none;}
+  #figma-desktop #pool-equipment .equipment-chosen-wrap {background:#1c1c1c;}
+  #figma-desktop [data-node-id="326:276"] {background:#fff;}
+}
+#pool-finishes .appearance-capture-shuttle video {pointer-events:none;}
+body .path-dialog-photo {height:auto!important;max-height:none!important;aspect-ratio:1;object-fit:contain!important;}
+body :is(.path-dialog-content,.path-dialog) > img {height:auto;aspect-ratio:1;object-fit:contain;}
+body #app .showroom-section {background:#fff;}
+@media(prefers-reduced-motion:reduce){.popular-selection-dialog[open]{animation:none;}}
+body .franmer-subtle-link {border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;filter:none!important;}
+body .franmer-subtle-link::after {content:'';position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .28s ease;}
+body .franmer-subtle-link:is(:hover,:focus-visible)::after {transform:scaleX(1);}
+#figma-desktop::before {height:2728px;}
+#figma-desktop::after {display:none;}
+body .franmer-review-enlarge,
+body .franmer-review-enlarge:is(:hover,:focus-visible) {background:none;box-shadow:none;filter:none;border:0;}
+#figma-desktop .franmer-reviews-desktop .franmer-review-cards article {display:flex;flex-direction:column;justify-content:flex-start;padding:38px;}
+#figma-desktop .franmer-reviews-desktop .franmer-review-cards .franmer-review-enlarge {margin:24px 0 0;}
+body .franmer-review-cards .franmer-review-enlarge {margin-top:24px;}
+@media(max-width:1199px) {
+  #app :is(.franmer-reviews-wrap,.promos,.team-section,.section) {overflow:visible;}
+}
+#figma-desktop .team-departments-desktop .team-departments-tabs .team-department-info {position:absolute;top:50%;right:12px;transform:none;translate:0 -50%;}
+#figma-desktop .team-departments-desktop .team-departments-tabs .team-department-info::before {display:none;}
+#figma-desktop .team-departments-desktop .team-departments-instruction {display:none;}
+#figma-desktop [data-node-id="339:12"] {margin-top:0;}
+#figma-desktop [data-node-id="326:274"] {top:15956px;}
+#figma-desktop .franmer-offers-desktop {background:none;}
+#figma-desktop :is([data-node-id="457:869"],[data-node-id="457:872"],[data-node-id="457:871"],[data-node-id="473:1292"],[data-node-id="473:1287"],[data-node-id="473:1295"],[data-node-id="473:1298"],[data-node-id="473:1300"],[data-node-id="482:229"],[data-node-id="482:230"],[data-node-id="482:234"],[data-node-id="482:235"]) {display:none!important;}
+#figma-desktop [data-node-id="457:876"] {height:100px;bottom:auto;background:#3546df;border:0!important;}
+#figma-desktop [data-node-id="457:879"] {height:48px;bottom:auto;color:#fff;}
+#figma-desktop [data-node-id="459:1030"],
+#figma-desktop [data-node-id="459:1028"],
+#figma-desktop [data-node-id="459:1029"] {display:none!important;}
+.franmer-gallery-photo {flex:none;margin:0;padding:0;border:0;background:none;border-radius:30px;overflow:hidden;cursor:zoom-in;}
+body :is(dialog,#lead-dialog).franmer-gallery-lightbox {width:max-content;max-width:90vw;max-height:90dvh;padding:56px 14px 14px;}
+.franmer-gallery-lightbox>img {display:block;max-width:calc(90vw - 28px);max-height:calc(90dvh - 70px);width:auto;height:auto;object-fit:contain;}
+.franmer-review-cards,body :is(dialog,#lead-dialog) .yandex-review-grid {display:flex;overflow-x:auto;align-items:stretch;gap:20px;scrollbar-width:thin;overscroll-behavior-inline:contain;}
+#figma-desktop .franmer-reviews-desktop .franmer-review-cards article {flex:0 0 520px;}
+body :is(dialog,#lead-dialog) .yandex-review-card {flex:0 0 calc((100% - 40px)/3);min-width:0;}
+body :is(dialog,#lead-dialog) .review-screenshot-card,body .franmer-review-cards .review-screenshot-card {padding:24px;min-height:0;}
+body .review-screenshot-card .franmer-review-enlarge {margin:0!important;}
+body .review-screenshot-card img {width:100%;height:auto;object-fit:contain;}
+@media(max-width:760px) {
+  body :is(dialog,#lead-dialog) .yandex-review-card {flex-basis:90%;}
+}
+@media(max-width:1199px) {
+  #app .footer .footer-note {display:none;}
+}
+#figma-desktop #pool-finishes {background:#fff url('assets/258-19-imgGroup1-4fcce.svg') 672px 0/575px 480px no-repeat;}
+body .site-catalog-dialog>form[method=dialog] {grid-column:1/-1;}
+body .site-catalog-dialog .franmer-dialog-close-slot {width:100%;}
+#figma-desktop .desktop-nearby-form>.franmer-lead-status {position:absolute;left:1309px;top:27575px;width:407px;z-index:10;}
+#pool-finishes .finish-swatch:is(:hover,:focus-visible) {background:transparent;box-shadow:none;filter:none;}
+#pool-finishes .finish-swatch:is(:hover,:focus-visible) .finish-swatch-image {box-shadow:0 5px 18px #183b7030;}
+#app .franmer-subtle-link {position:relative;}
+
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="reviews"] .yandex-review-grid {display:flex;overflow-x:auto;align-items:stretch;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="reviews"] .yandex-review-card {flex:0 0 calc((100% - 40px)/3);min-width:0;}
+.hero-prime-trigger>span:nth-of-type(2) {text-decoration-line:underline;text-decoration-color:transparent;text-underline-offset:.14em;animation:prime-invitation 4s ease-in-out 1s 2;}
+@keyframes prime-invitation {0%,100%{text-decoration-color:transparent;}30%,70%{text-decoration-color:currentColor;}}
+@media(max-width:760px){body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="reviews"] .yandex-review-card {flex-basis:90%;}}
+@media(prefers-reduced-motion:reduce){.hero-prime-trigger>span:nth-of-type(2){animation:none;text-decoration-color:currentColor;}}
+
+#figma-desktop [data-node-id="326:276"]::before {background:#fff;}
+/* Keep the scaled canvas clipped without creating a second vertical scroller. */
+@media(min-width:1200px){#figma-desktop-shell{overflow:clip;}}
+
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog {background:#fff;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection {align-items:start;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-capture-form {gap:10px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-capture-form>input {height:58px;min-height:58px;margin:0 0 12px;padding:0 22px;font-size:16px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-capture-form>.popular-calculate {height:64px;min-height:64px;margin:8px 0 12px;font-size:16px;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-contact-channels label {padding:0;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-contact-channels label>span {border:0;box-shadow:none;height:100%;}
+body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-contact-channels label>span::after {display:none;}
+body dialog {clip-path:inset(0 round 32px);}
+#pool-finishes .appearance-capture-shuttle video {border-radius:30px;}
+body .franmer-consent-standard a {display:inline-block;max-width:100%;vertical-align:top;}
+#app .footer .footer-inner>p {display:none;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="projects"] {padding:0;}
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="projects"]>.franmer-proof-content {padding:40px 32px 32px;}
+@media(max-width:760px){body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind="projects"]>.franmer-proof-content {padding:60px 16px 24px;}}
+#figma-desktop::after {display:block;top:29100px;height:1325px;background:#fff;border-radius:0;z-index:-1;}
+
+/* Keep review screenshots directly after the text, regardless of copy length. */
+body .franmer-review-cards article p {flex:0 0 auto;}

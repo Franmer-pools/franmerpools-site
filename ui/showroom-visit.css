@@ -1,0 +1,144 @@
+.franmer-visit {
+  --visit-blue: #3448d6;
+  --visit-ink: #181b22;
+  --visit-subtle: #464b59;
+  padding: 48px 16px;
+  background: #f3f4f7;
+  color: var(--visit-ink);
+  font: 400 15px/1.5 Manrope, Arial, sans-serif;
+}
+
+.franmer-visit .visit-inner { max-width: 1040px; margin: 0 auto; }
+.franmer-visit .visit-heading { margin: 0 0 25px; text-align: center; }
+.franmer-visit .visit-heading h2 {
+  margin: 0 auto;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+.franmer-visit .visit-heading p { margin: 12px 0 0; color: var(--visit-subtle); font-size: 16px; line-height: 1.4; }
+.franmer-visit .visit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.franmer-visit .visit-venue {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e7e9f0;
+  border-radius: 26px;
+  background: #fff;
+}
+.franmer-visit .visit-gallery { position: relative; margin: 0; aspect-ratio: 16 / 10; overflow: hidden; background: #e2e6ee; }
+.franmer-visit .visit-gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.franmer-visit .visit-gallery[data-place="outdoor"] img { object-position: center 65%; }
+.franmer-visit .visit-gallery-controls {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 100px;
+  background: #11172be6;
+  color: #fff;
+}
+.franmer-visit .visit-gallery-controls button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0 0 3px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: 400 28px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+.franmer-visit .visit-gallery-controls button span { font: inherit; }
+.franmer-visit .visit-gallery-controls button:hover { background: #ffffff29; }
+.franmer-visit .visit-gallery-controls output { min-width: 36px; text-align: center; font-size: 13px; font-variant-numeric: tabular-nums; }
+.franmer-visit .visit-body { display: flex; flex-direction: column; flex: 1; gap: 10px; padding: 21px; }
+.franmer-visit .visit-body h3 { margin: 0; font-size: 24px; line-height: 1.2; letter-spacing: -.025em; font-weight: 700; }
+.franmer-visit .visit-body p { margin: 0; }
+.franmer-visit .visit-address {
+  min-height: calc(4.5em + 13px);
+  margin: auto 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid #eeeef3;
+  font: inherit;
+  color: var(--visit-subtle);
+}
+.franmer-visit .visit-address strong { color: var(--visit-ink); }
+.franmer-visit .visit-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 15px; margin-top: 4px; }
+.franmer-visit .visit-actions .visit-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 100px;
+  background: var(--visit-blue);
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font: 700 14px/1.25 Manrope, Arial, sans-serif;
+  cursor: pointer;
+}
+.franmer-visit .visit-actions .visit-action:hover { background: #263abc; }
+.franmer-visit .visit-map {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--visit-blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.franmer-visit :is(button, a):focus-visible { outline: 2px solid var(--visit-blue); outline-offset: 3px; }
+.franmer-visit .visit-gallery-controls button:focus-visible { outline: 2px solid white; outline-offset: -2px; }
+
+@media (max-width: 760px) {
+  .franmer-visit { padding: 42px 16px; }
+  .franmer-visit .visit-inner { max-width: 470px; }
+  .franmer-visit .visit-grid { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  body #app .franmer-visit .visit-gallery-controls button { display: grid !important; }
+  .franmer-visit .visit-body { padding: 18px; }
+  .franmer-visit .visit-address { min-height: 0; }
+}
+
+@media (min-width: 1200px) {
+  #figma-desktop .franmer-visit {
+    position: absolute;
+    z-index: 6;
+    top: 31370px;
+    left: 0;
+    width: 1920px;
+    height: 1070px;
+    box-sizing: border-box;
+    padding: 46px 160px 48px;
+    font-size: 22px;
+  }
+  #figma-desktop .visit-inner { max-width: none; }
+  #figma-desktop .visit-heading { margin-bottom: 36px; }
+  #figma-desktop .visit-heading h2 { font-size: 56px; }
+  #figma-desktop .visit-heading p { margin-top: 14px; font-size: 24px; }
+  #figma-desktop .visit-grid { gap: 32px; }
+  #figma-desktop .visit-venue { border-radius: 38px; }
+  #figma-desktop .visit-gallery { height: 460px; }
+  #figma-desktop .visit-body { padding: 30px 34px; gap: 12px; }
+  #figma-desktop .visit-body h3 { font-size: 34px; }
+  #figma-desktop .visit-description { min-height: 3em; }
+  #figma-desktop .visit-address { min-height: calc(3em + 19px); padding-top: 18px; }
+  #figma-desktop .visit-actions { gap: 16px; }
+  #figma-desktop .visit-actions .visit-action { min-height: 66px; padding: 13px 24px; font-size: 20px; }
+  #figma-desktop .visit-map { min-height: 66px; font-size: 20px; }
+  #figma-desktop .visit-gallery-controls { bottom: 18px; right: 18px; padding: 4px; }
+  #figma-desktop .visit-gallery-controls button { width: 61px; height: 61px; }
+  #figma-desktop .visit-gallery-controls button span { font-size: 38px; }
+  #figma-desktop .visit-gallery-controls output { min-width: 48px; font-size: 18px; }
+}
