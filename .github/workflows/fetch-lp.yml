@@ -13,5 +13,5 @@ jobs:
       - name: extra
         run: |
           git clone -q -b lp-full "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" full
-          python3 extra.py | tee extra.log
-          cd full && cp ../extra.log . && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Копия /lp: размеры картинок" && git push -q origin lp-full
+          python3 extimg.py | tee extimg.log
+          cd full && cp ../extimg.log . && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Копия /lp: картинки с franmer.ru" && git push -q origin lp-full
