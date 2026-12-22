@@ -421,3 +421,13 @@ body main>.hero:first-child .btns .btn{max-width:none;width:auto;white-space:now
 .top .phone{font-size:18px;min-width:0}
 }
 @media (min-width:961px){html,body{overflow-x:clip}}
+/* первый экран во всю высоту окна и отступы блоков, как на /lp */
+@media (min-width:961px){
+main>.hero:first-child{min-height:100vh;min-height:100svh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+
+}
+@media (min-width:1200px){
+.sec{padding-top:clamp(80px,6.25vw,120px);padding-bottom:clamp(64px,4.7vw,90px)}
+#quiz+.sec{padding-top:calc(clamp(80px,6.25vw,120px) + 50px)}
+.sec>.wrap>h2:first-child,.sec>.wrap>.eyebrow+h2{margin-bottom:clamp(32px,2.6vw,50px)}
+}
