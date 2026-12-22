@@ -24,5 +24,7 @@ jobs:
           echo "== external hosts"; grep -rhoiE 'https?://[a-z0-9.-]+' franmerpools.ru | sort | uniq -c | sort -rn | head -30
           echo "== root refs"; grep -rhoiE '(src|href)="/[^"]+' franmerpools.ru/lp | sed 's/.*="//' | cut -d/ -f2 | sort | uniq -c
           tar czf /tmp/lp.tgz franmerpools.ru list.txt
-      - uses: actions/upload-artifact@v4
-        with: { name: lp-mirror, path: /tmp/lp.tgz, retention-days: 7 }
+      - name: push mirror to branch lp-mirror
+        shell: bash {0}
+        run: |
+          cd /tmp/m && git init -q -b lp-mirror && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Копия /lp для разбора" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lp-mirror
