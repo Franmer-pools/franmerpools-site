@@ -369,3 +369,4 @@ main .btn:not(.btn-light):not(.btn-ghost):hover,.cta .btn:hover{background:linea
 @media (max-width:960px){.lp2-promo .pr-grid{grid-template-columns:1fr 1fr}.pr-main{grid-column:1/-1}.six-in{grid-template-columns:1fr}.wt-pane{grid-template-columns:1fr}.gx{grid-template-columns:1fr;padding:28px}.gx-phone{margin:0 auto}}
 @media (max-width:560px){.lp2-promo .pr-grid{grid-template-columns:1fr}.pr-main h3{font-size:24px}.six-grid{grid-template-columns:1fr}.eq-grid,.stg-list,.sv-grid{grid-template-columns:1fr}.stg-shuttle{grid-template-columns:96px 1fr;gap:14px}.sv-ppl{flex-direction:column}.gx-phone{width:100%;max-width:300px}.wt-tabs button{padding:9px 14px;font-size:14px}.wt-draw{height:170px}}
 .lp2-kon .sv-grid{margin-bottom:0}
+@media (max-width:560px){.geo-qa{grid-template-columns:1fr}}
