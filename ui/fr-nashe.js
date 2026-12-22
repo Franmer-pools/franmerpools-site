@@ -22,13 +22,16 @@
  addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
  var n=0,iv=setInterval(function(){place();if(++n>20)clearInterval(iv)},250);place();
  /* блоки «коротко» и «вопросы»: на компьютере после лендинга, на телефоне перед подвалом */
- var FT=33199,shift=0;
- function fitShell(){var sh=document.getElementById('figma-desktop-shell'),c=document.getElementById('figma-desktop');if(!sh||!c||!shift)return;var sc=innerWidth/1920;c.style.height=(33638+shift)+'px';sh.style.height=((33638+shift)*sc)+'px'}
- function moveSeo(){var s=document.querySelector('.fr-seo');if(!s)return;
-  if(innerWidth>=1200){var c=document.getElementById('figma-desktop');if(!c||s.parentNode===c)return;
-   s.classList.add('fr-seo-desk');c.appendChild(s);s.style.top=FT+'px';var H=s.offsetHeight;
-   [].forEach.call(c.querySelectorAll('*'),function(el){if(el===s||s.contains(el)||el.offsetParent!==c)return;if(el.offsetTop>=FT-1){el.style.top=(el.offsetTop+H)+'px'}});
-   shift=H;fitShell();addEventListener('resize',fitShell,{passive:true})}
-  else{var foot=document.querySelector('#app > footer, #app .footer');if(foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}}
+ /* на компьютере: блоки перед подвалом лендинга; подвал сдвигаем вниз на их высоту, остальное не трогаем */
+ function desk(){var s=document.querySelector('.fr-seo'),sh=document.getElementById('figma-desktop-shell'),c=document.getElementById('figma-desktop');if(!s||!sh||!c)return false;
+  var bar=c.querySelector('[data-node-id="460:1046"]');if(!bar)return false;
+  [].forEach.call(c.querySelectorAll('.fr-foot-move'),function(el){el.classList.remove('fr-foot-move')});
+  var sc=innerWidth/1920,ct=c.getBoundingClientRect().top,ft=(bar.getBoundingClientRect().top-ct)/sc;
+  if(s.parentNode!==sh){s.classList.add('fr-seo-desk');sh.appendChild(s)}
+  s.style.top=(ft*sc)+'px';var H=s.offsetHeight;
+  [].forEach.call(c.querySelectorAll('*'),function(el){if(el.offsetParent!==c)return;if((el.getBoundingClientRect().top-ct)/sc>=ft-1)el.classList.add('fr-foot-move')});
+  document.documentElement.style.setProperty('--fr-foot',(H/sc)+'px');sh.style.paddingBottom=H+'px';return true}
+ function moveSeo(){if(innerWidth>=1200){var n=0,iv2=setInterval(function(){if(desk()||++n>40)clearInterval(iv2)},300);setTimeout(desk,2500);var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(desk,300)},{passive:true});return}
+  var s=document.querySelector('.fr-seo'),foot=document.querySelector('#app > footer, #app .footer');if(s&&foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}
  var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id], #app footer, #app .footer')||tries>40){clearInterval(t);moveSeo()}},250);
 })();
