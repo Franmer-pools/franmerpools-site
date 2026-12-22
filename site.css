@@ -370,3 +370,14 @@ main .btn:not(.btn-light):not(.btn-ghost):hover,.cta .btn:hover{background:linea
 @media (max-width:560px){.lp2-promo .pr-grid{grid-template-columns:1fr}.pr-main h3{font-size:24px}.six-grid{grid-template-columns:1fr}.eq-grid,.stg-list,.sv-grid{grid-template-columns:1fr}.stg-shuttle{grid-template-columns:96px 1fr;gap:14px}.sv-ppl{flex-direction:column}.gx-phone{width:100%;max-width:300px}.wt-tabs button{padding:9px 14px;font-size:14px}.wt-draw{height:170px}}
 .lp2-kon .sv-grid{margin-bottom:0}
 @media (max-width:560px){.geo-qa{grid-template-columns:1fr}}
+
+/* ===== Ширина и поля как на /lp (Артём, 22.12): на 1920 контент 1600, поля по 160, на других ширинах в той же пропорции ===== */
+@media (min-width:1200px){
+.wrap{max-width:none;width:min(83.334vw,1600px);padding-left:0;padding-right:0;margin-left:auto;margin-right:auto}
+h2{font-size:clamp(34px,3.125vw,60px)}
+.sec>.wrap>h2:first-child,.wrap>h2:first-child{max-width:1320px}
+.hero-in{grid-template-columns:minmax(0,1fr) auto;column-gap:48px}
+.hero h1{font-size:clamp(44px,3.125vw,60px)}
+.hero h1 .hero-prime-trigger{display:block;white-space:nowrap}
+.hero h1 .m-br{display:none}
+}
