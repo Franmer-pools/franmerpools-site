@@ -54,7 +54,6 @@ const stages = [
 const team = [
   {image:'432-83:img2',name:'Руслан Еркебаев',role:'Менеджер продаж',exp:'16 лет в компании'},
   {image:'432-83:img3',name:'Роман Ивашкин',role:'Менеджер продаж',exp:'12 лет в компании'},
-  {image:'432-83:img4',name:'Ирина Воробьева',role:'Помощник бухгалтера',exp:'2 года в компании'},
   {image:'432-83:imgPlacingWomanOntoBackground8D17618B2K1',name:'Ксения Кожевникова',role:'Генеральный директор',exp:'20 лет в компании'}
 ];
 const service = [

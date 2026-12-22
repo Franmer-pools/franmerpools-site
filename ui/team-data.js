@@ -238,16 +238,6 @@ window.FranmerTeam={
       "group": "service"
     },
     {
-      "id": "staff-19",
-      "name": "Ирина Воробьева",
-      "role": "помощник бухгалтера",
-      "experience": "стаж в компании: 2 года",
-      "stat": "",
-      "image": "team-staff-19.webp",
-      "url": "/ui/ext/new.franmerpools.ru/_src/Sliders.Item4/24_img/%D0%B2%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D0%B5%D0%B2%D0%B0-%D0%B8%D1%80%D0%B8%D0%BD%D0%B0_medium.webp",
-      "group": "selection"
-    },
-    {
       "id": "staff-20",
       "name": "Наталья Огнева",
       "role": "диспетчер монтажной службы",
