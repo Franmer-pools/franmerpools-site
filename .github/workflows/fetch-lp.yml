@@ -1,0 +1,19 @@
+name: fetch full /lp
+on:
+  push:
+    branches: [lp-fetch]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: crawl
+        run: |
+          python3 crawl.py | tee crawl.log
+          cd site && find . -type f | sort > ../files.txt; du -sh . ; wc -l ../files.txt
+      - name: push
+        run: |
+          cd site && cp ../crawl.log ../files.txt . && git init -q -b lp-full && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Полная копия /lp (только чтение)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lp-full
