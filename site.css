@@ -420,3 +420,4 @@ body main>.hero:first-child .btns .btn{max-width:none;width:auto;white-space:now
 .top .tagline{display:none}
 .top .phone{font-size:18px;min-width:0}
 }
+@media (min-width:961px){html,body{overflow-x:clip}}
