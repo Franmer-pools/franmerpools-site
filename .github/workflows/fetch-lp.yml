@@ -16,7 +16,7 @@ jobs:
         run: |
           pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
           (cd site && python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 2
-          mkdir -p out && python3 diag.py
+          mkdir -p out && python3 check2.py && python3 diag.py
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
