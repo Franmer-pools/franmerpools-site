@@ -14,8 +14,16 @@
  b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden)});
  document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target)&&e.target!==b)set(false)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
- function f(){document.body.classList.toggle('fr-float',window.scrollY>window.innerHeight*0.6)}
- addEventListener('scroll',f,{passive:true});f();
- function moveSeo(){var s=document.querySelector('.fr-seo');if(!s)return;var foot=document.querySelector('#figma-desktop [data-node-id="459:1008"]');foot=foot&&foot.closest('footer,section,div[data-node-id]');if(!foot)foot=document.querySelector('#app footer');if(foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}
- var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id="459:1008"], #app footer')||tries>40){clearInterval(t);moveSeo()}},250);
+ var slot=null;
+ function mkSlot(){if(innerWidth>=1200||slot&&document.contains(slot))return;var s=document.querySelector('#app .figma-socials');if(!s)return;var a=s.querySelector('a');var sz=a?a.getBoundingClientRect().height:36;slot=document.createElement('span');slot.className='fr-slot';slot.style.width=slot.style.height=sz+'px';slot.style.marginRight='8px';s.insertBefore(slot,s.firstChild);b.style.width=b.style.height=sz+'px'}
+ function place(){var fl=window.scrollY>window.innerHeight*0.6;document.body.classList.toggle('fr-float',fl);mkSlot();
+  if(innerWidth<1200&&slot&&!fl){var r=slot.getBoundingClientRect();b.classList.add('fr-inline');b.style.top=(r.top+scrollY)+'px';b.style.left=(r.left+scrollX)+'px';b.style.right='auto'}
+  else{b.classList.remove('fr-inline');b.style.top=b.style.left=b.style.right='';if(innerWidth<1200){b.style.width=b.style.height=''}}}
+ addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+ var n=0,iv=setInterval(function(){place();if(++n>20)clearInterval(iv)},250);place();
+ /* блоки «коротко» и «вопросы»: на компьютере после лендинга, на телефоне перед подвалом */
+ function moveSeo(){var s=document.querySelector('.fr-seo');if(!s)return;
+  if(innerWidth>=1200){var sh=document.getElementById('figma-desktop-shell');if(sh&&sh.nextSibling!==s)sh.parentNode.insertBefore(s,sh.nextSibling)}
+  else{var foot=document.querySelector('#app > footer, #app .footer');if(foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}}
+ var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id], #app footer, #app .footer')||tries>40){clearInterval(t);moveSeo()}},250);
 })();

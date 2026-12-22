@@ -28,7 +28,7 @@
     "visualization": true,
     "marshall": {
       "name": "Монблан",
-      "price": 723037,
+      "price": null,
       "source": "/katalog/"
     }
   },
@@ -50,7 +50,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Памир",
-      "price": 853104,
+      "price": null,
       "source": "/katalog/"
     }
   },
@@ -72,7 +72,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Эйгер",
-      "price": 1096806,
+      "price": null,
       "source": "/katalog/"
     }
   },
@@ -111,7 +111,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Люберон",
-      "price": 1231440,
+      "price": null,
       "source": "/katalog/"
     }
   },
@@ -133,7 +133,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Олимп",
-      "price": 1317663,
+      "price": null,
       "source": "/katalog/"
     }
   },
@@ -190,7 +190,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Эверест",
-      "price": 1747877,
+      "price": null,
       "source": "/katalog/"
     }
   }
@@ -208,7 +208,7 @@
       {image: model.bowl, type: 'diagram'}
     ];
   }
-  const money=value=>new Intl.NumberFormat('ru-RU').format(value)+' ₽';
+  const money=value=>value?new Intl.NumberFormat('ru-RU').format(value)+' ₽':'по запросу';
   const storageKey = 'franmer-popular-selection-v2';
   let selected = [];
   let brands = {};
@@ -222,7 +222,7 @@
     for (const model of models.filter(model => model.marshall)) {
       const brand = saved?.brands?.[model.id];
       if (brand === 'franmer' || brand === 'marshall') brands[model.id] = brand;
-      else if (!saved && selected.includes(model.id)) brands[model.id] = 'franmer';
+      else brands[model.id] = 'franmer';
     }
   } catch (_) {}
 
@@ -236,7 +236,7 @@
     };
   }
   const modelLabel = model => `${model.brand} ${model.name}`;
-  const modelSummary = model => `${modelLabel(model)} — цена чаши от ${money(model.price)}`;
+  const modelSummary = model => model.price ? `${modelLabel(model)} — цена чаши от ${money(model.price)}` : `${modelLabel(model)} — цена по запросу`;
   const slidesFor = model => model.gallery || [
     {image: model.photo, type: model.photoIsBowl ? 'diagram' : 'photo', visualization: model.visualization},
     {image: model.bowl, type: 'diagram'}
@@ -356,7 +356,7 @@
       const diagramIndex = slides.findIndex(slide => slide.type === 'diagram');
       selectPhoto(card, model.photoIsBowl ? (index ? 0 : 1) : slides[index].type === 'diagram' ? Number(card.dataset.photoReturnIndex) || 0 : diagramIndex);
     }
-    if(info){const m=currentModel(models.find(x=>x.id===Number(info.closest('.popular-card').dataset.model)));$('popular-inclusions-model').textContent=`${m.name} под ключ — ${money(m.price+1000000)}`;$('popular-inclusions-dialog').showModal();returnFocus=info;}
+    if(info){const m=currentModel(models.find(x=>x.id===Number(info.closest('.popular-card').dataset.model)));$('popular-inclusions-model').textContent=`${m.name} под ключ — ${(m.price?money(m.price+1000000):'по запросу')}`;$('popular-inclusions-dialog').showModal();returnFocus=info;}
   });
   grid.addEventListener('keydown', event => {
     const photo = event.target.closest('.popular-image > img[data-real-photo]');
