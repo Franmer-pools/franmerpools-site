@@ -52,10 +52,22 @@ async def main():
             rep[f'burger-{w}']=await pg.evaluate("()=>{const b=document.querySelector('.fr-burger');const r=b.getBoundingClientRect();return [r.left,r.top,r.width,getComputedStyle(b).opacity,getComputedStyle(b).position]}")
             await pg.evaluate('window.scrollTo(0,0)'); await pg.wait_for_timeout(800)
             rep[f'burger0-{w}']=await pg.evaluate("()=>{const b=document.querySelector('.fr-burger');const r=b.getBoundingClientRect();return [r.left,r.top,r.width,getComputedStyle(b).opacity,getComputedStyle(b).position]}")
+            hgt=await pg.evaluate('document.documentElement.scrollHeight'); rep[f'height-{w}']=hgt
+            for k,off in enumerate([h*3,h*2,h]):
+                await pg.evaluate(f'window.scrollTo(0,{hgt}-{off})'); await pg.wait_for_timeout(900)
+                await pg.screenshot(path=f'out/bottom{k}-{w}.png',timeout=60000,animations='disabled')
+            await pg.evaluate('window.scrollTo(0,0)'); await pg.wait_for_timeout(500)
             await b2click(pg,w)
             rep[f'err-{w}']=errs[:20]
             await ctx.close()
-        await b.close()
+        ctx=await b.new_context(viewport={'width':1920,'height':945},locale='ru-RU'); pg=await ctx.new_page()
+        await pg.route('**/envybox.io/**',lambda r: r.abort())
+        await pg.goto('https://franmerpools.ru/lp/',wait_until='networkidle',timeout=120000); await pg.wait_for_timeout(3000)
+        hgt=await pg.evaluate('document.documentElement.scrollHeight'); rep['lp-height']=hgt
+        for k,off in enumerate([945*3,945*2,945]):
+            await pg.evaluate(f'window.scrollTo(0,{hgt}-{off})'); await pg.wait_for_timeout(900)
+            await pg.screenshot(path=f'out/lpbottom{k}-1920.png',timeout=60000,animations='disabled')
+        await ctx.close()
     json.dump(rep,open('out/check2.json','w'),ensure_ascii=False,indent=1)
 async def b2click(pg,w):
     await pg.click('.fr-burger'); await pg.wait_for_timeout(500)
