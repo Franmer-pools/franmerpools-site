@@ -16,7 +16,7 @@ jobs:
         run: |
           pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
           (cd site && python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 2
-          mkdir -p out && python3 cand.py && python3 shots.py
+          mkdir -p out && python3 shots.py
           python3 - <<'PY'
           import os,urllib.request,urllib.parse
           for u in open('out/lp_requests.txt').read().split():
