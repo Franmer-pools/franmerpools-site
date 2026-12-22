@@ -313,7 +313,6 @@ main .btn:not(.btn-light):not(.btn-ghost):hover,.cta .btn:hover{background:linea
 .pr-tag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
 .pr-main{background:var(--acc);color:#fff}.pr-main .pr-tag{color:#cfd7ff}.pr-main h3{font-size:28px}.pr-main h3 b{color:var(--sky);white-space:nowrap}
 .pr-list{list-style:none;margin:0 0 6px;padding:0}.pr-list li{position:relative;padding-left:22px;margin:6px 0;font-weight:600}.pr-list li:before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--sky)}
-.pr-main .btn{background:#fff;color:var(--dark)}.pr-main .btn:hover{background:var(--sky)}
 .six-in{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
 .six-img{position:relative;border-radius:var(--r);overflow:hidden}.six-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .six-badge{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:100px;padding:8px 16px;font-weight:800;font-size:14px;box-shadow:0 1px 8px rgba(0,0,0,.1)}
@@ -366,7 +365,6 @@ main .btn:not(.btn-light):not(.btn-ghost):hover,.cta .btn:hover{background:linea
 .sv-lead .h2b{color:var(--sky)}.sv-lead h3{font-size:24px;margin:0}
 .sv-ppl{display:flex;gap:16px}.sv-p{display:flex;gap:12px;align-items:center;background:#2a2a2a;border-radius:20px;padding:10px 16px 10px 10px}
 .sv-p img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:top}.sv-p b{display:block}.sv-p span{display:block;font-size:13px;color:#ccc}.sv-p small{font-size:12px;color:#999}
-.sv-lead .btn{background:#fff;color:var(--dark)}.sv-lead .btn:hover{background:var(--sky)}
 @media (max-width:1100px){.eq-grid{grid-template-columns:repeat(3,1fr)}.stg-list{grid-template-columns:repeat(3,1fr)}.sv-lead{grid-template-columns:1fr}.sv-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:960px){.lp2-promo .pr-grid{grid-template-columns:1fr 1fr}.pr-main{grid-column:1/-1}.six-in{grid-template-columns:1fr}.wt-pane{grid-template-columns:1fr}.gx{grid-template-columns:1fr;padding:28px}.gx-phone{margin:0 auto}}
 @media (max-width:560px){.lp2-promo .pr-grid{grid-template-columns:1fr}.pr-main h3{font-size:24px}.six-grid{grid-template-columns:1fr}.eq-grid,.stg-list,.sv-grid{grid-template-columns:1fr}.stg-shuttle{grid-template-columns:96px 1fr;gap:14px}.sv-ppl{flex-direction:column}.gx-phone{width:100%;max-width:300px}.wt-tabs button{padding:9px 14px;font-size:14px}.wt-draw{height:170px}}
