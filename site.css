@@ -381,3 +381,33 @@ h2{font-size:clamp(34px,3.125vw,60px)}
 .hero h1 .hero-prime-trigger{display:block;white-space:nowrap}
 .hero h1 .m-br{display:none}
 }
+/* ===== Шрифты и карточки как на /lp (размеры сняты на 1920, на других ширинах в той же пропорции) ===== */
+@media (min-width:1200px){
+body{font-size:clamp(16px,1.042vw,20px)}
+.lead-t{font-size:clamp(18px,1.25vw,24px)}
+body .btn{font-size:clamp(16px,1.042vw,20px);font-weight:700}
+body .top .phone{font-size:clamp(18px,1.25vw,24px)}
+body main>.hero:first-child .sub{font-size:clamp(24px,1.667vw,32px)}
+body main>.hero:first-child .dots li{font-size:clamp(16px,1.042vw,20px)}
+body main>.hero:first-child .btns .btn{font-size:clamp(16px,1.042vw,20px)}
+body .hero .st b{font-size:clamp(30px,2.083vw,40px);font-weight:700}
+body .hero .st span{font-size:clamp(13px,.833vw,16px);font-weight:700}
+body .hero .st small{font-size:clamp(12px,.729vw,14px)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+body .mbody{padding:clamp(22px,1.667vw,32px) clamp(24px,2.083vw,40px) clamp(24px,1.875vw,36px)}
+body .mbody h3{font-size:clamp(24px,1.667vw,32px)}
+body .mbody dl{font-size:clamp(15px,.885vw,17px)}
+body .mbody .pr,body .mfoot{font-size:clamp(16px,1.042vw,20px)}
+.eq-grid,.sv-grid,.pr-grid{gap:20px}
+body .eq-card,body .sv-card,body .stg{padding:clamp(24px,2.083vw,40px)}
+body .eq-card h3,body .sv-card h3,body .stg h3,body .six-it h3{font-size:clamp(22px,1.667vw,32px)}
+body .eq-card p,body .sv-card p,body .stg p,body .six-it p{font-size:clamp(16px,1.042vw,20px)}
+body .eq-card ul,body .stg-res{font-size:clamp(15px,.885vw,17px)}
+body .pr-body{padding:clamp(26px,2.5vw,48px)}
+body .pr-body h3{font-size:clamp(24px,1.667vw,32px)}
+body .pr-main h3{font-size:clamp(30px,2.188vw,42px)}
+body .pr-body p,body .pr-body li{font-size:clamp(17px,1.25vw,24px)}
+body .wt-pane h3{font-size:clamp(24px,1.667vw,32px)}
+body .wt-pane p{font-size:clamp(16px,1.042vw,20px)}
+body .gx-row b{font-size:clamp(15px,.938vw,18px)}body .gx-row span{font-size:clamp(13px,.729vw,14px)}
+}
