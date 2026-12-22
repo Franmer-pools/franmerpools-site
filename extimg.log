@@ -1,0 +1,3 @@
+ERR https://franmer.ru/img/color/Faraon/фараон.jpg 'ascii' codec can't encode characters in position 22-27: ordinal not in range(128)
+ERR https://franmer.ru/img/color/Moreon/мореон.jpg 'ascii' codec can't encode characters in position 22-27: ordinal not in range(128)
+ok 83 bad 2
