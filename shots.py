@@ -3,7 +3,7 @@ from playwright.async_api import async_playwright
 jobs=[('our','http://localhost:8765/'),('lp','https://franmerpools.ru/lp/')]
 sizes=[(1920,945),(1440,900),(390,844)]
 async def main():
-    res={}
+    res={}; global allreq; allreq=set()
     async with async_playwright() as p:
         b=await p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])
         for name,url in jobs:
@@ -13,6 +13,8 @@ async def main():
                 pg.on('console',lambda m: errs.append(m.text) if m.type=='error' else None)
                 pg.on('pageerror',lambda e: errs.append('PAGEERR '+str(e)))
                 pg.on('requestfailed',lambda r: errs.append('FAIL '+r.url))
+                pg.on('response',lambda r: (errs.append('HTTP%d %s'%(r.status,r.url)) if r.status>=400 else None))
+                pg.on('request',lambda r: allreq.add(r.url) if '/lp/' in r.url else None)
                 await pg.route('**/envybox.io/**',lambda r: r.abort())
                 try: await pg.goto(url,wait_until='networkidle',timeout=120000)
                 except Exception as e: errs.append('GOTO '+str(e))
@@ -28,5 +30,6 @@ async def main():
                 res[f'{name}-{w}']={'height':hgt,'errors':errs[:40]}
                 await ctx.close()
         await b.close()
+    open('out/lp_requests.txt','w').write('\n'.join(sorted(allreq)))
     json.dump(res,open('out/report.json','w'),ensure_ascii=False,indent=1)
 asyncio.run(main())
