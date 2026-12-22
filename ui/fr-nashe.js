@@ -30,7 +30,7 @@
   if(s.parentNode!==sh){s.classList.add('fr-seo-desk');sh.appendChild(s)}
   s.style.top=(ft*sc)+'px';var H=s.offsetHeight;
   [].forEach.call(c.querySelectorAll('*'),function(el){if(el.offsetParent!==c)return;if((el.getBoundingClientRect().top-ct)/sc>=ft-1)el.classList.add('fr-foot-move')});
-  document.documentElement.style.setProperty('--fr-foot',(H/sc)+'px');sh.style.paddingBottom=H+'px';return true}
+  document.documentElement.style.setProperty('--fr-foot',(H/sc)+'px');var base=parseFloat(sh.style.height)||31348*sc;document.documentElement.style.setProperty('--fr-shell-h',(base+H)+'px');sh.classList.add('fr-grow');return true}
  function moveSeo(){if(innerWidth>=1200){var n=0,iv2=setInterval(function(){if(desk()||++n>40)clearInterval(iv2)},300);setTimeout(desk,2500);var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(desk,300)},{passive:true});return}
   var s=document.querySelector('.fr-seo'),foot=document.querySelector('#app > footer, #app .footer');if(s&&foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}
  var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id], #app footer, #app .footer')||tries>40){clearInterval(t);moveSeo()}},250);

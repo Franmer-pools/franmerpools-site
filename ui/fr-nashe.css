@@ -27,3 +27,4 @@
 .fr-seo.fr-seo-desk{position:absolute;left:0;right:0;background:#fff;z-index:2}
 #figma-desktop-shell{position:relative}
 #figma-desktop .fr-foot-move{translate:0 var(--fr-foot,0px)!important}
+#figma-desktop-shell.fr-grow{height:var(--fr-shell-h)!important}
