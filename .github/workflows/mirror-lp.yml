@@ -1,0 +1,27 @@
+name: mirror /lp landing
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/mirror-lp.yml']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: mirror
+        run: |
+          set -uo pipefail
+          mkdir -p /tmp/m && cd /tmp/m
+          wget -q -e robots=off --mirror --page-requisites --no-parent --adjust-extension --convert-links=off \
+               --domains franmerpools.ru -U "Mozilla/5.0" https://franmerpools.ru/lp/ ; echo wget=$?
+          find . -type f | sed 's|^\./||' | sort > list.txt; wc -l list.txt; du -sh franmerpools.ru
+          echo "== forms"; grep -rhoiE '<form[^>]*>' franmerpools.ru | sort | uniq -c
+          echo "== action/ajax urls"; grep -rhoiE '(action|url)\s*[:=]\s*["'"'"'][^"'"'"']+' franmerpools.ru | sort | uniq -c | head -40
+          echo "== php refs"; grep -rhoiE '[a-z0-9_/.-]+\.php' franmerpools.ru | sort | uniq -c | head
+          echo "== external hosts"; grep -rhoiE 'https?://[a-z0-9.-]+' franmerpools.ru | sort | uniq -c | sort -rn | head -30
+          echo "== root refs"; grep -rhoiE '(src|href)="/[^"]+' franmerpools.ru/lp | sed 's/.*="//' | cut -d/ -f2 | sort | uniq -c
+          tar czf /tmp/lp.tgz franmerpools.ru list.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: lp-mirror, path: /tmp/lp.tgz, retention-days: 7 }
