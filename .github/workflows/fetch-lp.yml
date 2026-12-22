@@ -1,17 +1,22 @@
-name: fetch full /lp extra
+name: shots our vs lp
 on:
   push:
     branches: [lp-fetch]
 permissions:
   contents: write
 jobs:
-  fetch:
+  shots:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: extra
+      - name: get site
+        run: git clone -q --depth 1 -b lp-identichno "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
+      - name: shots
         run: |
-          git clone -q -b lp-full "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" full
-          python3 extimg.py | tee extimg.log
-          cd full && cp ../extimg.log . && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Копия /lp: картинки с franmer.ru" && git push -q origin lp-full
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          (cd site && python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 2
+          mkdir -p out && python3 shots.py
+      - name: push
+        run: |
+          cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
