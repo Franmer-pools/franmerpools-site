@@ -18,7 +18,7 @@ B=$(cat $W/backup-dir 2>/dev/null)
 [ -n "$B" ] && [ -d $B/site.old ] && [ -f $B/fp-pull.old ] && [ -f $B/cron.old ] || { say "откат: пометка есть, но копии нет, ничего не менял"; rm -f $ME; exit 1; }
 say "откат: в GitHub новая пометка ${NOW:0:7}, возвращаю как было"
 rm -f $CRON $ME
-pkill -f "$BIN" 2>/dev/null; pkill -f "$BIN.github" 2>/dev/null; sleep 1
+pkill -f "^(/bin/|/usr/bin/)?(ba)?sh $BIN(\.github)?\$" 2>/dev/null; pkill -f "^$BIN(\.github)?\$" 2>/dev/null; sleep 1
 rm -rf $W/gh.tgz $WWW/franmerpools.*.t
 D=$WWW/franmerpools.hf; rm -rf $D; cp -al $B/site.old $D 2>/dev/null || cp -a $B/site.old $D
 ln -sfn $D $WWW/franmerpools.new && mv -Tf $WWW/franmerpools.new $WWW/franmerpools
