@@ -1,0 +1,53 @@
+/* Komanda: perenos bloka s /lp */
+.team-sec{background:var(--acc);color:#fff;overflow:hidden}
+.team-sec .team-head{text-align:center;margin-bottom:28px}
+.team-sec .eyebrow{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#bed1ff;margin-bottom:12px}
+.team-sec h2{color:#fff;margin:0}
+.team-sec h2 .h2b{color:#bed1ff}
+.team-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.team-opt{position:relative;flex:0 0 auto}
+.team-tabs [role=tab]{display:flex;align-items:center;gap:13px;height:58px;padding:10px 42px 10px 13px;border:1px solid rgba(255,255,255,.4);border-radius:18px;background:rgba(255,255,255,.086);color:#fff;font-family:inherit;font-weight:800;font-size:15px;line-height:1.2;cursor:pointer;transition:background .2s,color .2s}
+.team-tabs [role=tab][aria-selected=true]{background:#fff;color:#334cdb}
+.tchk{width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.tchk::before{content:"";width:9px;height:5px;border-left:2.2px solid #3449d4;border-bottom:2.2px solid #3449d4;transform:translateY(-1px) rotate(-45deg)}
+[aria-selected=true] .tchk{background:#3449d4}
+[aria-selected=true] .tchk::before{border-color:#fff}
+.team-info{position:absolute;bottom:8px;right:9px;display:grid;place-items:center;width:24px;height:24px;padding:0;border:1px solid #cad2ff;border-radius:50%;background:#fff;color:#3449d4;font:700 15px/1 Georgia,serif;cursor:pointer}
+.team-opt:has([aria-selected=true]) .team-info{background:#202020;color:#fff;border-color:#202020}
+.team-body{position:relative}
+.team-tip{position:absolute;z-index:20;top:-6px;left:50%;transform:translateX(-50%);width:min(440px,100%);padding:14px 18px;border-radius:16px;color:#202335;background:#fff;box-shadow:0 12px 36px rgba(9,20,55,.21);font-size:15px;line-height:1.45}
+.team-tip strong{display:block;margin-bottom:4px}
+.team-sum{margin:24px 0 20px;text-align:center}
+.team-sum strong{font-size:22px;font-weight:700}
+.team-sum p{margin:7px auto 0;max-width:620px;opacity:.86;line-height:1.5}
+.team-vp{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;margin:0 -32px;padding:2px 32px 10px;cursor:grab}
+.team-vp::-webkit-scrollbar{display:none}
+.team-vp.drag{cursor:grabbing;user-select:none}
+.team-grid{display:flex;gap:12px;width:max-content;margin:0 auto}
+.team-person{position:relative;isolation:isolate;overflow:hidden;flex:0 0 290px;width:290px;height:440px;border-radius:26px;background:radial-gradient(at 48% 32%,#3c6a91,#14243b 75%);margin:0}
+.team-person img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.team-person::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(12,23,52,.875))}
+.team-person>div{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:18px 22px}
+.team-person h3{margin:0 0 8px;font-size:21px;font-weight:650;line-height:1.14;color:#fff}
+.team-person p{margin:0 0 8px;font-size:15px;color:#fff}
+.team-person small{display:block;margin-top:4px;font-size:12px;line-height:1.45;color:#d8e2f3}
+.team-person small::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#88a8ff;vertical-align:3px;margin-right:6px}
+@media (max-width:1199px){
+.team-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.team-opt{min-width:0}
+.team-opt:last-child{grid-column:1/-1}
+.team-tabs [role=tab]{width:100%;height:88px;flex-direction:column;justify-content:center;gap:7px;font-size:14px;text-align:center;white-space:normal;padding:10px 7px 14px}
+.team-opt:last-child [role=tab]{height:60px;flex-direction:row}
+.team-info{right:7px;top:8px;bottom:auto}
+.team-opt:last-child .team-info{top:18px}
+.tchk{width:22px;height:22px;flex:0 0 22px}
+.team-tip{top:-6px}
+.team-sum{text-align:left;margin:20px 0}
+.team-sum strong{font-size:20px}
+.team-grid{gap:10px;margin:0}
+.team-person{flex:0 0 min(74vw,290px);width:min(74vw,290px);height:min(106vw,440px)}
+.team-person>div{padding:15px}
+.team-person p{font-size:13px}
+.team-person small{font-size:11px}
+}
+@media (max-width:960px){.team-vp{margin:0 -20px;padding:2px 20px 10px}}
