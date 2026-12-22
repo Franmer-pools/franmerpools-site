@@ -3,9 +3,6 @@
 .otz-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
 .otz-sum{font-size:15px;color:var(--mut)}
 .otz-sum b{font-size:22px;color:#1a1a1a;margin-right:6px}
-.otz-empty{background:#fff;border-radius:24px;padding:28px 24px;text-align:center;box-shadow:0 0 6px rgba(0,0,0,.05)}
-.otz-empty b{display:block;font-size:20px;margin-bottom:6px}
-.otz-empty p{margin:0 0 18px;color:var(--mut)}
 .otz-list{display:grid;gap:12px}
 .otz-item{background:#fff;border-radius:24px;padding:20px 22px;box-shadow:0 0 6px rgba(0,0,0,.05)}
 .otz-item .who{font-weight:700}
@@ -26,3 +23,7 @@
 .otz-ok{display:none;text-align:center}
 .otz-dlg.done .otz-form{display:none}
 .otz-dlg.done .otz-ok{display:block}
+.otz-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 auto 32px;color:var(--mut)}
+.otz-cta.center{justify-content:center;margin:0 0 24px}
+.otz-btn{padding:12px 22px;font-size:15px;background:#fff;color:#1a1a1a;box-shadow:0 0 6px rgba(0,0,0,.06)}
+.otz-btn:hover{background:var(--gray)}
