@@ -19,8 +19,12 @@ async def main():
                 await pg.wait_for_timeout(3000)
                 hgt=await pg.evaluate('document.documentElement.scrollHeight')
                 for y in range(0,hgt,h//2): await pg.evaluate(f'window.scrollTo(0,{y})'); await pg.wait_for_timeout(150)
-                await pg.evaluate('window.scrollTo(0,0)'); await pg.wait_for_timeout(1500)
-                await pg.screenshot(path=f'out/{name}-{w}.png',full_page=True)
+                n=0
+                for y in range(0,min(hgt,h*30),h):
+                    await pg.evaluate(f'window.scrollTo(0,{y})'); await pg.wait_for_timeout(700)
+                    try: await pg.screenshot(path=f'out/{name}-{w}-{n:02d}.png',timeout=60000,animations='disabled')
+                    except Exception as e: errs.append('SHOT '+str(e)[:80])
+                    n+=1
                 res[f'{name}-{w}']={'height':hgt,'errors':errs[:40]}
                 await ctx.close()
         await b.close()
