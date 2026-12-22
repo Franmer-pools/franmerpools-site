@@ -415,3 +415,8 @@ body .gx-row b{font-size:clamp(15px,.938vw,18px)}body .gx-row span{font-size:cla
 .sec>.wrap>h2:first-child,.wrap>h2:first-child{max-width:1600px}
 body main>.hero:first-child .btns .btn{max-width:none;width:auto;white-space:nowrap;padding:0 clamp(32px,2.5vw,48px);min-height:clamp(76px,4.6vw,88px)}
 }
+@media (min-width:1200px) and (max-width:1599px){
+.top .wrap{width:min(calc(100vw - 48px),1600px)}
+.top .tagline{display:none}
+.top .phone{font-size:18px;min-width:0}
+}
