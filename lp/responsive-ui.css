@@ -1,0 +1,408 @@
+/* Dialogs share the type, palette and controls of the Figma cards. */
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body :is(dialog, #lead-dialog) {
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c5c5c5 transparent;
+  scroll-padding-block: 20px;
+}
+
+body :is(dialog, #lead-dialog) > form[method="dialog"]:has(> .franmer-dialog-close-slot):not(.lead-form) {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+body :is(dialog, #lead-dialog) .franmer-dialog-close-slot {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  width: 100%;
+  height: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+body :is(dialog, #lead-dialog) .franmer-dialog-close-slot > .franmer-dialog-close {
+  position: absolute !important;
+  inset: 0 0 auto auto !important;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  float: none;
+  border: 1px solid #e8e8e8;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: var(--franmer-ink);
+  box-shadow: 0 2px 8px #1c1c1c14;
+  font: 400 28px/1 Manrope, Arial, sans-serif;
+  cursor: pointer;
+}
+
+body :is(dialog, #lead-dialog) .franmer-dialog-close:focus-visible {
+  outline: 2px solid var(--franmer-blue);
+  outline-offset: 3px;
+}
+
+body :is(#materials-dialog, #popular-dialog, #popular-inclusions-dialog, #quiz-terms,
+  .kamar-info-head, .case-breakdown-content, .lead-form) > :is(h2, h3):first-of-type {
+  padding-right: 52px;
+}
+
+body .hero-prime > h2 {
+  margin-right: 56px;
+}
+
+body :is(dialog, #lead-dialog) :is(h2, h3, p, li, label, strong, small) {
+  overflow-wrap: break-word;
+}
+
+body :is(dialog, #lead-dialog) .project-map-filters > *,
+body :is(dialog, #lead-dialog) .prime-layout > *,
+body :is(dialog, #lead-dialog) .project-map-layout > * {
+  min-width: 0;
+}
+
+@media (max-width: 1199px) {
+  #app .gydronix-mobile {
+    padding: 64px 0;
+    background: var(--franmer-blue) url('assets/374-330-imgMaskGroup-62482.svg') center / cover;
+    color: #fff;
+  }
+
+  .gydronix-mobile h2 {
+    margin: 0 0 22px;
+    font-size: clamp(30px, 5vw, 44px);
+    font-weight: 600;
+    line-height: 1.18;
+    text-align: center;
+  }
+
+  .gydronix-mobile > .container > p {
+    max-width: 620px;
+    margin: 0 auto 28px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .gydronix-mobile-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 0 28px;
+  }
+
+  .gydronix-mobile-tabs button {
+    flex: 0 1 220px;
+    min-height: 58px;
+    padding: 12px;
+    border: 1px solid #ffffff66;
+    border-radius: 16px;
+    background: #ffffff1a;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .gydronix-mobile-tabs button[aria-selected="true"] {
+    background: #fff;
+    color: var(--franmer-ink);
+  }
+
+  .gydronix-mobile-tabs button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+
+  .gydronix-mobile figure {
+    margin: 0 auto 34px;
+  }
+
+  .gydronix-mobile-phone {
+    position: relative;
+    width: min(100%, 340px);
+    aspect-ratio: 405 / 825;
+    margin: auto;
+    overflow: hidden;
+  }
+
+  .gydronix-mobile-hand {
+    position: absolute;
+    top: 0;
+    left: -30.864%;
+    width: 212.1%;
+    max-width: none;
+    height: 112.242%;
+  }
+
+  .gydronix-mobile-screen {
+    position: absolute;
+    left: 6.42%;
+    top: 4.485%;
+    width: 86.42%;
+    height: 90.545%;
+    border-radius: 9%;
+    object-fit: fill;
+  }
+
+  .gydronix-mobile-screen[hidden] {
+    display: none;
+  }
+
+  .gydronix-mobile figcaption {
+    max-width: 400px;
+    margin: 12px auto 0;
+    color: #ffffffb3;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .gydronix-mobile-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+    max-width: 680px;
+    margin: auto;
+  }
+
+  .gydronix-mobile-features img {
+    margin-bottom: 12px;
+  }
+
+  .gydronix-mobile-features h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .gydronix-mobile-features p {
+    margin: 0;
+    color: #ffffffcc;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .franmer-site-quiz,
+  #app :is(section, article, form, fieldset) {
+    min-width: 0;
+  }
+
+  #app :is(.site-catalog-tabs, .site-catalog-rail, .popular-grid, .equipment-cards,
+    .water-tabs, .team-departments-tabs, .path-stage-rail, .franmer-story-rail,
+    .showroom-loop-viewport) {
+    scrollbar-width: thin;
+    scrollbar-color: #838b9b #e8e8e8;
+    overscroll-behavior-x: contain;
+  }
+
+  #popular-pools .popular-capture-form fieldset {
+    min-width: 0;
+    margin: 0 0 20px;
+    padding: 0;
+    border: 0;
+  }
+
+  #popular-pools .popular-capture-form legend {
+    margin-bottom: 10px;
+  }
+
+  #pool-finishes .finish-swatch {
+    font-size: clamp(12px, 3.2vw, 14px);
+    line-height: 1.4;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  #pool-finishes :is(.finish-palette, #finish-extra-palette) {
+    grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  }
+
+  #pool-finishes .finish-swatch > span:last-child {
+    width: 100%;
+  }
+
+  #pool-equipment .equipment-chosen-wrap {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: #1c1c1c;
+  }
+
+  #pool-equipment .equipment-chosen-wrap::before {
+    content: '';
+    position: absolute;
+    inset: -20px;
+    z-index: -1;
+    background: linear-gradient(#0007, #0007), url('assets/265-96-img-8c1f3.webp') center / cover;
+    filter: blur(12px);
+    pointer-events: none;
+  }
+
+  #pool-equipment .equipment-chosen-wrap > button {
+    min-height: 56px;
+    background: #485dd9;
+    color: #fff;
+    box-shadow: inset 0 6px 20px #ffffff80;
+  }
+
+  #app .case-stages {
+    background: #eee;
+    color: var(--franmer-blue);
+  }
+
+  #app .team-person > div {
+    left: 12px;
+    right: 12px;
+  }
+
+  #app .team-person small {
+    line-height: 1.45;
+  }
+
+  #app .figma-hero-content :is(h1, .hero-prime-trigger, .hero-prime-trigger span) {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  #app .hero-prime-trigger {
+    padding-inline-end: 8px;
+  }
+
+  #app .water-types article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #app .water-types img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 740px) {
+  body :is(dialog, #lead-dialog) {
+    width: calc(100vw - 24px);
+    max-width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    border-radius: 28px;
+    font-size: 15px;
+  }
+
+  body :is(#materials-dialog, #popular-dialog, #popular-inclusions-dialog,
+    #quiz-terms, .case-breakdown-dialog, .kamar-info-dialog, .hero-prime,
+    .franmer-proof-dialog) {
+    padding: 22px;
+  }
+
+  body :is(dialog, #lead-dialog) :is(.lead-form, .path-dialog-content) {
+    padding: 22px;
+  }
+
+  body :is(dialog, #lead-dialog) h2 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  body :is(dialog, #lead-dialog) h3 {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  body :is(dialog, #lead-dialog) :is(input:not([type="checkbox"], [type="radio"], [type="range"]), select, textarea) {
+    min-width: 0;
+    min-height: 56px;
+    padding: 14px 18px;
+    font-size: 16px;
+  }
+
+  body :is(dialog, #lead-dialog) .prime-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body :is(dialog, #lead-dialog) .prime-tabs button {
+    min-height: 52px;
+    padding: 8px;
+    font-size: 12px;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  body :is(dialog, #lead-dialog) .prime-layout,
+  body :is(dialog, #lead-dialog) .kamar-info-body,
+  body :is(dialog, #lead-dialog) .project-map-layout,
+  body :is(dialog, #lead-dialog) .yandex-review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body :is(dialog, #lead-dialog) .project-nearby-card {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 20px;
+  }
+
+  body :is(dialog, #lead-dialog) .project-map-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body :is(dialog, #lead-dialog) .project-map-filters label {
+    font-size: 12px;
+  }
+
+  body :is(dialog, #lead-dialog) .project-map-filters select {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+
+  body .site-catalog-dialog {
+    padding: 10px;
+  }
+
+  body .site-catalog-dialog > div:not(.franmer-dialog-close-slot) {
+    padding: 20px;
+  }
+
+  body .site-catalog-dialog > img {
+    height: auto;
+    max-height: 240px;
+    aspect-ratio: 1.45;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  body .site-catalog-dialog .site-catalog-button,
+  body #quiz-terms form > button {
+    width: 100%;
+  }
+
+  body .franmer-story-dialog {
+    padding: 16px;
+  }
+
+  body .franmer-story-player {
+    margin-top: 56px;
+    aspect-ratio: 9 / 16;
+  }
+
+  body :is(dialog, #lead-dialog) .path-dialog-content > img {
+    height: auto;
+    aspect-ratio: 1.45;
+    object-fit: cover;
+  }
+}

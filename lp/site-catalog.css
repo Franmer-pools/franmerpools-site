@@ -1,0 +1,57 @@
+.site-catalog { background: #f9f9f9; color: #1c1c1c; padding: 75px 22px; overflow: hidden; }
+.site-catalog h2 { margin: 0; text-align: center; font-size: clamp(30px, 5vw, 60px); font-weight: 600; letter-spacing: -.025em; line-height: 1.16; }
+.site-catalog h2 span { color: #3448d6; }
+.site-catalog-tabs { display: flex; gap: 10px; width: min(100%, 1340px); margin: 38px auto 54px; overflow-x: auto; }
+.site-catalog-tabs button { position: relative; flex: 1 0 125px; min-width: 0; aspect-ratio: 1.53; padding: 0; border: 0; background: #24324e; overflow: hidden; }
+.site-catalog-tabs img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-catalog-tabs button::after { content: ''; position: absolute; inset: 25% 0 0; background: linear-gradient(transparent, #000a); pointer-events: none; }
+.site-catalog-tabs button span, .site-catalog-tabs button i { position: absolute; z-index: 1; font-size: clamp(11px, 1.3vw, 18px); }
+.site-catalog-tabs button span { inset: auto 4px 11%; text-align: center; color: #fff; text-transform: uppercase; font-weight: 750; }
+.site-catalog-tabs button i { top: 8%; left: 7%; border-radius: 50%; width: 30px; height: 30px; display: grid; place-items: center; font-style: normal; background: #fff; color: #aaa; }
+.site-catalog-tabs button[aria-selected="true"] i { background: #3448d6; color: #fff; }
+.site-catalog-panel { display: grid; grid-template-columns: minmax(225px, .95fr) minmax(0, 2fr); gap: 32px; max-width: 1600px; margin: auto; }
+.site-catalog-story h3 { margin: 0; font-size: clamp(25px, 4vw, 44px); font-weight: 600; line-height: 1.16; }
+.site-catalog-story ul { list-style: disc; padding-left: 18px; margin: 26px 0; font-size: clamp(15px, 2vw, 20px); line-height: 1.5; }
+.site-catalog-story li + li { margin-top: 16px; }
+.site-catalog-story li::marker { color: #3448d6; }
+.site-catalog-button { display: flex; align-items: center; justify-content: center; text-align: center; width: min(100%, 410px); min-height: 68px; padding: 14px 20px; border-radius: 100px; text-decoration: none; font-weight: 700; background: #3448d6; box-shadow: inset 0 4px 18px #c0caff66; color: #fff; }
+.site-catalog-button + .site-catalog-button { margin-top: 12px; background: #f0f0f0; box-shadow: none; color: #1c1c1c; }
+.site-catalog-rail { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.site-model { flex: 0 0 calc((100% - 20px)/2); min-width: 0; border-radius: 42px; background: #3c50d2; color: #fff; padding: 9px; scroll-snap-align: start; }
+.site-model figure { position: relative; margin: 0; aspect-ratio: 1.55; border-radius: 35px; overflow: hidden; background: #eaf0ff; }
+.site-model figure img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-model figure.is-diagram img { object-fit: contain; }
+.site-model figcaption { position: absolute; top: 15px; left: 15px; padding: 9px 12px; border-radius: 50px; background: white; color: #3448d6; }
+.site-model > div { display: grid; gap: 10px; padding: 20px; min-height: 245px; }
+.site-model h4 { margin: 0; font-size: clamp(23px, 3vw, 36px); font-weight: 600; }
+.site-model strong { font-size: clamp(16px, 2vw, 25px); }
+.site-model small { color: #dae2ff; }
+.site-model button { justify-self: start; align-self: end; color: #fff; padding: 0; border: 0; background: transparent; font-weight: 650; text-align: left; }
+.site-catalog-controls { display: flex; align-items: center; gap: 12px; margin-top: 23px; }
+.site-catalog-controls button { flex: 0 0 42px; height: 42px; border: 0; border-radius: 50%; color: white; background: #252525; font-size: 25px; }
+.site-catalog-controls button:disabled { background: #eee; color: #888; }
+.site-catalog-track { height: 8px; border-radius: 50px; background: #eee; flex: 1; }
+.site-catalog-track i { display: block; width: 30%; height: 100%; border-radius: inherit; background: #252525; }
+.site-catalog-dialog { width: min(560px, calc(100% - 24px)); margin: auto; background: white; color: #1c1c1c; }
+.site-catalog-dialog > div { padding: 22px; }
+.site-catalog-dialog h2 { margin: 8px 0; font-size: 30px; }
+.site-catalog-dialog img { display: block; width: 100%; height: min(250px, 35vh); object-fit: cover; }
+.site-catalog-dialog form button { position: absolute; right: 8px; top: 8px; padding: 6px 12px; border: 0; border-radius: 50%; background: white; font-size: 22px; }
+.site-catalog-dialog .site-model-tag { color: #3448d6; }
+@media (min-width: 1200px) {
+  #figma-desktop .site-catalog { position: absolute; top: 2807px; left: 0; width: 1920px; min-height: 1385px; border-radius: 60px; padding: 115px 160px 75px; z-index: 2; }
+  #figma-desktop .site-catalog-tabs { margin: 44px auto 79px; }
+  #figma-desktop .site-catalog-panel { grid-template-columns: 530px minmax(0, 1fr); gap: 50px; }
+  #figma-desktop .site-model { min-height: 650px; }
+  #figma-desktop .site-model > div { min-height: 305px; padding: 30px; font-size: 20px; }
+  #figma-desktop .site-model button { margin-top: 13px; }
+  #figma-desktop .site-catalog-button { min-height: 112px; font-size: 20px; }
+}
+@media (max-width: 760px) {
+  .site-catalog { padding: 62px 16px; border-radius: 28px 28px 0 0; }
+  .site-catalog-panel { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .site-catalog-tabs { margin: 27px auto; }
+  .site-model { flex-basis: min(81%,310px); border-radius: 24px; }
+  .site-model figure { border-radius: 18px; }
+  .site-model > div { min-height: 196px; }
+}

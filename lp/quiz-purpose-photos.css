@@ -1,0 +1,26 @@
+/* First-question photo composition from the supplied reference, shared by
+   the inline quiz and its dialog. These rules intentionally override old
+   desktop-only crops and the generic cover rule. */
+@media (min-width: 1200px) {
+  body .franmer-site-quiz #quiz-options[data-question="purpose"] .quiz-choice {
+    min-height: 0 !important;
+    height: auto !important;
+    aspect-ratio: 474 / 218 !important;
+  }
+  body .franmer-site-quiz #quiz-options[data-question="purpose"] .quiz-choice-media img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: fill !important;
+    transform: none !important;
+  }
+  body .franmer-site-quiz #quiz-options[data-question="purpose"] .quiz-choice:has(input[value="spa"]) .quiz-choice-media img {
+    inset: auto !important;
+    width: 104.833% !important;
+    height: 127.22% !important;
+    left: -4.814% !important;
+    top: -27.333% !important;
+  }
+}

@@ -1,0 +1,73 @@
+#popular-pools {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: #334cdb;
+  color: #fff;
+}
+#popular-pools .popular-header h2 { color: #fff; font-weight: 600; }
+#popular-pools .popular-grid { color: #1c1c1c; }
+#popular-pools .popular-card,
+#popular-pools .popular-selection { background: #fff; border: 0; border-radius: 40px; }
+#popular-pools .popular-card { overflow: hidden; }
+#popular-pools .popular-selection { color: #1c1c1c; }
+#popular-pools .popular-image { border-radius: 34px; }
+#popular-pools .popular-price strong,
+#popular-pools .popular-selection strong { color: #3448d6; }
+#popular-pools :is(.popular-select, .popular-calculate) { border-radius: 90px; background: #3448d6; color: #fff; box-shadow: inset 0 4px 18px #c0caff66; }
+#popular-pools .popular-card.is-selected .popular-select { background: #e1e1e5; color: #333; box-shadow: none; }
+#popular-pools .popular-capture-form { background: #3448d6; color: #fff; border-radius: 35px; }
+#popular-pools .popular-capture-form :is(label,legend,.quiz-consent a) { color: #fff; }
+#popular-pools .popular-capture-form .popular-calculate { background: #fff; color: #3448d6; }
+#popular-pools .popular-capture-form .popular-calculate:disabled { opacity: .55; }
+#popular-pools :is(.popular-contact-channels,.quiz-consent) input { appearance: auto; }
+#popular-pools #popular-selected { display: flex; flex-wrap: wrap; gap: 6px; }
+#popular-pools .popular-selected button { flex: 0 1 160px; }
+#popular-pools .popular-selection-copy .popular-capture-photo { display: none; }
+#popular-dialog,#popular-inclusions-dialog { margin: auto; padding: 26px; color: #171922; background: #fff; }
+#popular-dialog [data-close],#popular-inclusions-dialog [data-close] { position: absolute; right: 12px; top: 12px; }
+
+@media (min-width: 1200px) {
+  #figma-desktop #popular-pools { position: absolute; top: 4192px; left: 0; width: 1920px; padding: 120px 160px 70px; z-index: 2; }
+  #figma-desktop #popular-pools .popular-header { margin-bottom: 45px; }
+  #figma-desktop #popular-title { font-size: 60px; line-height: 1.16; }
+  #figma-desktop #popular-pools .popular-scroll-controls { position: absolute; top: 156px; right: 160px; }
+  #figma-desktop #popular-pools .popular-grid { gap: 20px; }
+  #figma-desktop #popular-pools .popular-image { height: 300px; }
+  #figma-desktop #popular-pools .popular-selection { margin-top: 28px; padding: 40px 70px; }
+  #figma-desktop #popular-pools .popular-capture-form { min-width: 430px; }
+}
+@media (max-width: 760px) {
+  #popular-pools { padding: 56px 16px; }
+  #popular-pools .popular-card,#popular-pools .popular-selection { border-radius: 24px; }
+  #popular-pools .popular-image { border-radius: 18px; height: 205px; }
+}
+
+#popular-pools .popular-selected button {
+  flex: 0 0 min(31%, 180px);
+  min-width: 0;
+  padding: 0 0 6px;
+  overflow: hidden;
+  text-align: left;
+}
+#popular-pools .popular-selected img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.48;
+  object-fit: cover;
+}
+#popular-pools .popular-selected button > span { display: block; padding: 3px 6px; }
+#popular-pools .popular-selected button :is(strong,small) { display: block; }
+#popular-pools .popular-card .popular-select { justify-content: center; }
+#popular-pools .popular-card .popular-select > span:last-child { margin-left: 0; }
+
+@media (min-width: 1200px) {
+  #figma-desktop #popular-pools { min-height: 2188px; }
+  #figma-desktop #popular-pools .popular-card { min-height: 925px; }
+  #figma-desktop #popular-pools .popular-card .popular-select { min-height: 95px; font-size: 20px; }
+  #figma-desktop #popular-pools .popular-price strong { font-size: 42px; }
+  #figma-desktop #popular-pools .popular-selection { gap: 48px; }
+  #figma-desktop #popular-pools .popular-selection-copy h3 { max-width: 570px; font-size: 42px; }
+  #figma-desktop #popular-pools .popular-capture-form { padding: 30px; }
+}

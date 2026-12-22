@@ -1,0 +1,82 @@
+@font-face {
+  font-family: Manrope;
+  src: url('fonts/manrope-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Manrope;
+  src: url('fonts/manrope-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: #202020;
+  background: #f4f6fb;
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.legal-width { width: min(1100px, calc(100% - 64px)); margin-inline: auto; }
+
+.legal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 28px;
+}
+
+.legal-brand img { display: block; width: 148px; height: auto; }
+.legal-back { display: inline-flex; gap: 14px; align-items: center; font-weight: 600; }
+
+a { color: #334cdb; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #334cdb; outline-offset: 5px; border-radius: 3px; }
+
+.legal-document {
+  padding: clamp(24px, 5vw, 64px);
+  border: 1px solid #e1e6f3;
+  border-radius: 32px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0 0 32px;
+  font-size: clamp(28px, 3.3vw, 44px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.legal-text p { margin: 0 0 18px; }
+.legal-text ol, .legal-text ul { padding-left: 26px; }
+.legal-text li { margin-bottom: 14px; }
+.legal-text li > ol, .legal-text li > ul { margin-top: 14px; }
+.legal-text strong { font-weight: 600; }
+.legal-text .ol-policy, .legal-text .ol-policy ol { list-style: none; counter-reset: policy-item; }
+.legal-text .ol-policy li::before { counter-increment: policy-item; content: counters(policy-item, ".") ". "; }
+
+.legal-footer { padding-block: 32px 44px; font-size: 13px; color: #637183; }
+.legal-footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-bottom: 18px; }
+.legal-footer [aria-current="page"] { color: #202020; text-decoration: none; }
+
+@media (max-width: 600px) {
+  body { font-size: 14px; line-height: 1.7; }
+  .legal-width { width: calc(100% - 24px); }
+  .legal-header { gap: 16px; padding: 20px 8px; }
+  .legal-brand img { width: 112px; }
+  .legal-back { font-size: 12px; gap: 7px; }
+  .legal-document { padding: 28px 20px; border-radius: 24px; }
+  h1 { margin-bottom: 24px; font-size: 28px; }
+  .legal-text ol, .legal-text ul { padding-left: 20px; }
+  .legal-footer { padding-inline: 8px; }
+  .legal-footer nav { flex-direction: column; }
+}

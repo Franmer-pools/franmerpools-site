@@ -1,0 +1,18 @@
+#figma-desktop [data-node-id="141:460"] { clip-path: inset(0 0 40px); }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-rail { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case { overflow: hidden; border-radius: 16px; background: #f2f4fd; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-photo { margin: 0; position: relative; color: white; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-photo > img { display: block; width: 100%; aspect-ratio: 16/11; object-fit: cover; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-photo figcaption { position: absolute; top: 8px; left: 8px; right: 8px; padding: 5px 9px; width: fit-content; border-radius: 10px; background: #181b26ce; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-photo-controls { position: absolute; bottom: 8px; left: 8px; display: flex; align-items: center; gap: 6px; border-radius: 12px; padding: 4px; background: #181b26ce; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-copy { display: grid; align-content: start; gap: 8px; padding: 16px; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-copy :is(h3,p) { margin: 0; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-tags span { padding: 4px 7px; border-radius: 5px; background: #e3e8fd; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-case-total strong { display: block; color: #3448d6; font-size: 23px; }
+.franmer-proof-dialog[data-kind="projects"] [data-turnkey-request] { background: #3448d6; color: white; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-breakdown-dialog { padding: 26px; color: #181b26; }
+.franmer-proof-dialog[data-kind="projects"] .estimate-breakdown-dialog [data-close] { float: right; }
+@media (max-width: 740px) {
+  .franmer-proof-dialog[data-kind="projects"] .estimate-case-rail { grid-template-columns: 1fr; }
+}

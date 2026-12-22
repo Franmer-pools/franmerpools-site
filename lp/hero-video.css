@@ -1,0 +1,17 @@
+.franmer-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 450ms ease;
+}
+
+.franmer-hero-video.is-playing {
+  opacity: 1;
+}
+

@@ -1,0 +1,61 @@
+<section class="pool-quiz" id="pool-quiz" aria-labelledby="quiz-title">
+      <div class="quiz-heading">
+        <div><p class="section-kicker"><span></span>ВАШ БАССЕЙН НАЧИНАЕТСЯ ЗДЕСЬ</p><h2 id="quiz-title">Подберите бассейн <br> под свой ритм жизни <br> за четыре шага</h2></div>
+        <div class="quiz-bonus quiz-bonus-header"><div class="quiz-bonus-top"><span class="quiz-gift" aria-hidden="true">✦</span><span>ВАША СКИДКА НА ОБОРУДОВАНИЕ</span></div><div class="quiz-bonus-value"><strong id="quiz-discount">0<span>%</span></strong><p id="quiz-bonus-caption">Соберите до 5% <br> за четыре ответа</p></div><div class="quiz-bonus-track" aria-hidden="true"><i data-label="1%"></i><i data-label="2%"></i><i data-label="3%"></i><i data-label="5%"></i></div><div class="quiz-bonus-footer"><p id="quiz-bonus-next">Первый ответ откроет скидку 1%</p></div></div>
+      </div>
+      <div class="quiz-layout">
+        <div class="quiz-workspace">
+          <div class="quiz-progress-top"><span id="quiz-step-label">Шаг 1 из 4 · Ваш сценарий</span><span><span class="quiz-mobile-discount" id="quiz-mobile-discount">Скидка 0% · </span><span id="quiz-percent">0%</span></span></div>
+          <div class="quiz-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <form id="pool-quiz-form" novalidate>
+            <fieldset><legend id="quiz-question">Как вы хотите пользоваться бассейном?</legend><p class="quiz-question-note" id="quiz-question-note">Начнём с того, что важно именно вам</p><div class="quiz-options" id="quiz-options"></div></fieldset>
+            <p class="quiz-tip" id="quiz-tip" role="status">Выберите свой сценарий — подскажем, на что обратить внимание</p>
+            <p class="quiz-error" id="quiz-error" role="alert"></p>
+            <div class="quiz-controls"><button class="quiz-back" id="quiz-back" type="button" hidden>← Назад</button><button class="quiz-next" id="quiz-next" type="submit">Далее <span aria-hidden="true">↗</span></button></div>
+          </form>
+          <section id="quiz-loading" class="quiz-loading" hidden aria-labelledby="quiz-loading-title"><p class="quiz-eyebrow">СОБИРАЕМ ВАШ ПРОЕКТ</p><div class="quiz-loading-ring" id="quiz-loading-progress" role="progressbar" aria-label="Подготовка подбора" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><strong id="quiz-loading-percent" aria-hidden="true">0<span>%</span></strong></div><h3 id="quiz-loading-title" tabindex="-1">Анализируем ваши ответы</h3><p id="quiz-loading-phase" role="status">Учитываем сценарий, размещение и размер</p><div class="quiz-loading-track" aria-hidden="true"><span id="quiz-loading-fill"></span></div><p class="quiz-loading-note">Подбираем чаши и оснащение по вашему выбору</p></section>
+          <section id="quiz-result" class="quiz-result" hidden aria-labelledby="quiz-result-title">
+            <div class="quiz-result-header">
+              <div><p class="quiz-eyebrow">ВАШ ПРЕДВАРИТЕЛЬНЫЙ ПОДБОР</p><h3 id="quiz-result-title" tabindex="-1">Вот что подходит<br> под ваши пожелания</h3></div>
+              <div id="quiz-recommendations"></div>
+            </div>
+            <div class="quiz-result-grid">
+              <div class="quiz-budget">
+                <h4>Теперь рассчитаем ваш бассейн под ключ</h4>
+                <p class="quiz-budget-intro">Оставьте свои контакты:</p>
+                <ul>
+                  <li><span>01</span>Подготовим подробную смету под ваш участок</li>
+                  <li><span>02</span>Укажем сроки производства и установки</li>
+                  <li><span>03</span><div>Зафиксируем скидку <strong id="quiz-result-discount">5%</strong> на оборудование за вашим номером телефона</div></li>
+                </ul>
+              </div>
+              <form class="quiz-lead-card quiz-unified-form" id="quiz-consult-form" novalidate>
+                <fieldset class="quiz-calculation-mode">
+                  <legend>Как вам удобнее получить расчёт?</legend>
+                  <div>
+                    <label><input type="radio" name="calculation_mode" value="С консультацией" checked><span>С консультацией</span></label>
+                    <label><input type="radio" name="calculation_mode" value="Без звонка"><span>Без звонка</span></label>
+                  </div>
+                </fieldset>
+                <p id="quiz-capture-description">Свяжемся с вами, уточним условия участка и подготовим смету со сроками и скидкой</p>
+                <label for="quiz-consult-phone">Ваш телефон</label>
+                <input id="quiz-consult-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+                <label for="quiz-consult-budget">Желаемый бюджет под ключ</label>
+                <input id="quiz-consult-budget" name="budget" type="text" maxlength="120" placeholder="До 3 млн ₽">
+                <p class="quiz-error" id="quiz-consult-error" role="alert"></p>
+                <button class="quiz-next" type="submit" id="quiz-capture-submit">Получить расчёт с консультацией <span aria-hidden="true">↗</span></button>
+                <label class="quiz-consent"><input id="quiz-consult-consent" type="checkbox" required><span>Согласен на <a href="/lp/personal-agreement/" target="_blank" rel="noopener">обработку персональных данных</a></span></label>
+              </form>
+            </div>
+            <div class="quiz-result-actions"><button class="quiz-edit" type="button" id="quiz-edit">← Изменить параметры подбора</button></div>
+          </section>
+          <section id="quiz-complete" class="quiz-complete" hidden aria-labelledby="quiz-complete-title"><span class="quiz-complete-icon" aria-hidden="true">✓</span><p class="quiz-eyebrow">ПОДБОР ГОТОВ</p><h3 id="quiz-complete-title" tabindex="-1">Сохраните ваш проект</h3><p id="quiz-complete-description"></p><div class="quiz-extra"><p>Можно дополнить подбор — это необязательно</p><label for="quiz-timing">Когда планируете установку?</label><select id="quiz-timing"><option value="">Пока не определились</option><option>В ближайшее время</option><option>В этом сезоне</option><option>В следующем сезоне</option><option>Пока изучаю варианты</option></select><label for="quiz-budget-preference">Комфортный бюджет под ключ</label><input id="quiz-budget-preference" type="text" placeholder="Можно указать приблизительно"></div><button class="quiz-next" id="quiz-download" type="button">Скачать мой подбор <span aria-hidden="true">↓</span></button><button class="quiz-edit" id="quiz-complete-back" type="button">← Вернуться к подбору</button></section>
+        </div>
+        <aside class="quiz-project" aria-label="Ваш будущий бассейн">
+          <div class="quiz-project-cover quiz-project-board" id="quiz-project-board" data-stage="empty"><p class="quiz-board-heading">ВАШ БУДУЩИЙ БАССЕЙН</p><div class="quiz-board-tiles" id="quiz-board-tiles"></div></div>
+          <section class="quiz-carousel" id="quiz-carousel" hidden aria-label="Подобранные модели бассейнов"><div class="quiz-models" id="quiz-models"></div></section>
+          <div class="quiz-board-equipment" id="quiz-board-equipment" aria-label="Выбранное оборудование" hidden></div>
+
+        </aside>
+      </div>
+    </section>

@@ -1,0 +1,264 @@
+/* Mobile layout from the November 10 review recording. */
+@media (max-width: 1199px) {
+  body { --mobile-gutter: 16px; --mobile-title: clamp(28px, 7.6vw, 40px); }
+  body #app .section { padding-top: 56px; padding-bottom: 56px; }
+  body #app .container { width: 100%; padding-inline: var(--mobile-gutter); }
+  body #app :is(.section-head, .compact-head, .showroom-head, .production-intro, .installed-head) { text-align: center; }
+  body #app :is(.section-head, .compact-head, .showroom-head, .production-intro, .installed-head) h2,
+  body #app :is(#site-catalog-title, #popular-title, #equipment-title, .franmer-reviews-wrap h2) {
+    font-size: var(--mobile-title) !important; line-height: 1.14 !important; letter-spacing: -.8px; font-weight: 600;
+  }
+  body #app :is(.section-head, .compact-head, .showroom-head, .production-intro, .installed-head) > p {
+    font-size: 16px; line-height: 1.5; margin-top: 18px;
+  }
+  body #app :is(button[aria-label^="Предыдущ"], button[aria-label^="Следующ"], .catalog-rail-controls > button,
+    .popular-controls > button, .equipment-controls > button, .team-departments-instruction) { display: none !important; }
+  body #app :is(.btn, .site-catalog-button, .equipment-add, .case-calculate, .design-button),
+  body :is(.franmer-request-dialog, #materials-dialog, .mobile-nearby-dialog) button[type="submit"] {
+    justify-content: center; text-align: center; min-height: 48px;
+  }
+  body #app :is(.btn, .case-calculate, .design-button) > [aria-hidden="true"],
+  body :is(.quiz-next, .franmer-request-dialog button[type="submit"]) > [aria-hidden="true"] { display: none; }
+
+  body #app .hero-figma { min-height: 0; padding: 0; }
+  body #app .hero-stage { min-height: 720px; padding-bottom: 210px; height: auto; }
+  body #app .figma-header {
+    display: grid; grid-template-columns: 84px 1fr; gap: 8px 16px;
+    align-items: center; position: relative; inset: auto; padding: 20px var(--mobile-gutter) 0;
+  }
+  body #app .figma-logo { grid-row: 1 / 3; width: 84px !important; height: auto; }
+  body #app .figma-logo img { width: 100%; height: auto; }
+  body #app .figma-phone { grid-row: 1; grid-column: 2; justify-self: end; font-size: 18px !important; white-space: nowrap; }
+  body #app .figma-socials { grid-row: 2; grid-column: 2; justify-self: end; gap: 9px; }
+  body #app .figma-socials a { width: 40px !important; height: 40px !important; }
+  body #app .figma-socials img { width: 100%; height: 100%; }
+  body #app .figma-hero-content { position: relative; inset: auto; width: auto; max-width: none !important; margin: 0 !important; padding: 28px var(--mobile-gutter) 0; }
+  body #app .figma-hero-content h1 { font-size: clamp(28px, 7.9vw, 40px) !important; line-height: 1.1 !important; letter-spacing: -1px; margin: 0; }
+  body #app .figma-hero-content h1 > span { display: inline; }
+  body #app .hero-prime-trigger { display: inline !important; font: inherit !important; letter-spacing: inherit; line-height: inherit !important; }
+  body #app .hero-prime-trigger span { display: inline; }
+  body #app .figma-hero-content :is(h1, .hero-prime-trigger, .hero-prime-trigger span) { font-size: clamp(28px, 7.9vw, 40px) !important; line-height: 1.1 !important; }
+  body #app .hero-prime-trigger img { display: none; }
+  body #app .figma-promise { font-size: 18px; line-height: 1.4; margin-top: 18px; }
+  body #app .figma-hero-list { margin: 22px 0; gap: 11px; }
+  body #app .figma-hero-list li { font-size: 14px; line-height: 1.4; }
+  body #app .figma-hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  body #app .figma-hero-actions > :is(a, button) {
+    min-width: 0; width: auto; min-height: 104px; height: auto; padding: 16px 10px;
+    border-radius: 24px; font-size: 14px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center;
+  }
+  body #app .figma-secondary span { display: none; }
+  body #app .figma-hero-photo { height: 100%; object-fit: cover; object-position: 52% 50%; }
+  body #app .mobile-hero-proof {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+    padding: 24px var(--mobile-gutter); background: white;
+  }
+  body #app .mobile-hero-proof .figma-hero-cards { display: contents; }
+  body #app .mobile-hero-proof :is(.figma-stat, .figma-rating) {
+    position: relative; inset: auto; width: auto; height: auto; min-height: 132px; padding: 16px 10px;
+    border-radius: 20px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 7px; color: white; grid-column: auto !important;
+  }
+  body #app .mobile-hero-proof .figma-stat strong { font-size: 26px; line-height: 1; }
+  body #app .mobile-hero-proof .figma-stat :is(span, small, b) { font-size: 9px; line-height: 1.35; margin: 0; }
+  body #app .mobile-hero-proof .figma-rating { background: #202020; }
+  body #app .mobile-hero-proof .figma-rating .ya { width: 25px; height: 25px; }
+  body #app .mobile-hero-proof .figma-rating > strong { font-size: 25px; line-height: 1; }
+  body #app .mobile-hero-proof .figma-rating-detail { display: flex; flex-direction: column; gap: 4px; }
+  body #app .mobile-hero-proof .figma-rating-detail b { font-size: 11px; }
+  body #app .mobile-hero-proof .figma-rating-detail small { font-size: 9px; }
+  body #app .mobile-hero-proof .figma-rating i { display: none; }
+  body #app .franmer-photo-rail { margin: 0 !important; padding-block: 44px !important; background: white; }
+  body .franmer-gallery-lightbox { padding: 12px !important; }
+  body #app :is(.franmer-mobile-rail, .site-catalog-rail, .equipment-cards, .popular-grid, .path-stage-rail, .franmer-story-rail, .franmer-review-cards, .water-types, .promo-grid, .team-departments-viewport) {
+    overflow-anchor: none; scroll-padding-inline: 16px; padding-inline: 16px !important;
+  }
+  body #app .production-stats { padding: 0 !important; }
+
+  body #app #pool-finishes { display: none !important; }
+  body #app .compact-section { padding-bottom: 28px; }
+  body #app .compact-stat span { font-size: 13px; line-height: 1.45; }
+  body #app #pool-equipment { padding-top: 40px; }
+  body #app #equipment-title { text-align: center; }
+  body #app .equipment-image > span { display: none; }
+  body #app .equipment-add {
+    display: flex; width: 100%; padding: 14px 18px; border: 1px solid #374cd7;
+    border-radius: 22px; background: #374cd7; color: white; font-size: 15px; line-height: 1.3;
+  }
+  body #app .equipment-add[aria-pressed="true"] { background: white; color: #374cd7; }
+  body #app .equipment-detail :is(p, ul, li) { font-size: 16px; line-height: 1.45; }
+  body #app .site-model p, body #app .case-body > p { font-size: 16px; line-height: 1.45; }
+
+  body .franmer-site-quiz :is(.quiz-progress-top, .quiz-track, .quiz-question-note, .quiz-tip, .quiz-choice-text small,
+    .quiz-project, .quiz-bonus-header) { display: none !important; }
+  body .franmer-site-quiz .quiz-heading { display: block; margin-bottom: 26px; }
+  body .franmer-site-quiz .quiz-heading h2 { font-size: var(--mobile-title, 30px); line-height: 1.15; text-align: center; letter-spacing: -.8px; }
+  body .franmer-site-quiz .mobile-quiz-discount { margin: 16px 0 0; font-size: 18px; color: white; text-align: center; }
+  body .franmer-site-quiz .pool-quiz { padding: 52px var(--mobile-gutter, 16px); }
+  body .franmer-site-quiz .quiz-layout { display: block; }
+  body .franmer-site-quiz .quiz-workspace { min-height: 0; padding: 24px 16px; }
+  body .franmer-site-quiz #pool-quiz-form { display: block !important; min-height: 0; margin: 0; }
+  body .franmer-site-quiz #pool-quiz-form[hidden] { display: none !important; }
+  body .franmer-site-quiz #quiz-question { font-size: 23px !important; line-height: 1.2 !important; text-align: center; margin: 0 0 20px !important; }
+  body .franmer-site-quiz #quiz-options { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px; }
+  body .franmer-site-quiz #quiz-options .quiz-choice-visual { display: flex; flex-direction: column !important; min-height: 140px !important; aspect-ratio: auto !important; padding: 0 !important; background: white !important; }
+  body .franmer-site-quiz #quiz-options .quiz-choice-media { position: relative !important; inset: auto !important; width: 100% !important; height: 96px !important; min-height: 0; }
+  body .franmer-site-quiz .quiz-choice-media img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+  body .franmer-site-quiz #quiz-options .quiz-choice-text { position: static !important; padding: 10px 8px; color: #202020 !important; justify-content: center; }
+  body .franmer-site-quiz #quiz-options .quiz-choice-text strong { font-size: 13px !important; line-height: 1.25; font-weight: 600; color: #202020 !important; }
+  body .franmer-site-quiz .quiz-choice-visual::after { display: none; }
+  body .franmer-site-quiz .quiz-choice-visual input { top: 8px !important; right: 8px !important; bottom: auto !important; width: 19px !important; height: 19px !important; }
+  body .franmer-site-quiz .quiz-error:empty { display: none; }
+  body .franmer-site-quiz .quiz-controls { padding-top: 20px; gap: 12px; justify-content: center; }
+  body .franmer-site-quiz .quiz-next { min-height: 48px !important; height: 48px !important; padding: 10px 14px !important; min-width: 0; flex: 1; justify-content: center; font-size: 15px !important; }
+  body .franmer-site-quiz .quiz-back { font-size: 15px; padding: 12px 8px; }
+  body .franmer-site-quiz .quiz-controls:has(.quiz-back[hidden]) .quiz-next { max-width: 240px; margin-inline: auto; }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] { gap: 8px; }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-visual { min-height: 0 !important; border-radius: 14px; }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-media {
+    width: clamp(58px, 9dvh, 84px) !important; height: clamp(58px, 9dvh, 84px) !important; margin: 5px auto 0; border-radius: 8px;
+  }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-text { padding: 6px; text-align: center; }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-text strong { font-size: 12px; }
+  body .franmer-site-quiz .quiz-result-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  body .franmer-site-quiz .quiz-budget { padding: 20px; }
+  body .franmer-site-quiz .quiz-budget h4 { font-size: 23px; line-height: 1.2; }
+  body .franmer-site-quiz .quiz-budget-intro { display: none; }
+  body .franmer-site-quiz .quiz-budget li { font-size: 16px; }
+  body .franmer-site-quiz #quiz-capture-description { display: none; }
+  body .franmer-site-quiz .quiz-result h3 { font-size: 27px; line-height: 1.15; }
+  body .franmer-site-quiz :is(.quiz-consult-form, .quiz-lead-card) { min-width: 0; padding: 20px; }
+  body .franmer-site-quiz .quiz-capture-title { font-size: 21px; }
+  body .franmer-site-quiz .quiz-channels label,
+  body :is(.franmer-channels, .installed-channels) label { border: 1px solid #b9c5ee; border-radius: 16px; }
+  body :is(.franmer-channels, .installed-channels) label:has(input:checked) { background: #374cd7; color: white; }
+  body :is(.franmer-request-dialog, #materials-dialog, .mobile-nearby-dialog) h2 { font-size: 27px !important; line-height: 1.2 !important; }
+  body :is(.franmer-request-dialog, #materials-dialog, .mobile-nearby-dialog) input:not([type="radio"]):not([type="checkbox"]) { font-size: 16px; }
+  body .quiz-calculation-mode label { font-size: 14px !important; }
+  body #app .popular-contact-channels label > span { border: 1px solid #a3b2ec; border-radius: 16px; font-size: 13px !important; }
+  body #app .popular-contact-channels label:has(input:checked) > span { background: #374cd7; color: white; }
+  body .franmer-quiz-dialog { padding: 0; }
+  body .franmer-quiz-dialog .quiz-workspace { padding: 62px 14px 20px !important; }
+  body .franmer-quiz-dialog .pool-quiz { padding: 0 !important; }
+
+  body #app .shuttle-main { overflow: hidden; border-radius: 24px; height: auto !important; min-height: 0 !important; }
+  body #app .shuttle-main video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  body #app .shuttle-features article::after,
+  body #app .shuttle-features article::before { background: linear-gradient(135deg, #0009, #0002 60%, #0004) !important; }
+  body #app .shuttle-features article > img { object-position: 55% center; }
+  body #app .shuttle-features article > div { display: block !important; height: auto !important; inset: auto 0 0 !important; background: transparent; padding: 20px !important; text-shadow: 0 1px 6px #0009; }
+  body #app .shuttle-features article > div b { position: absolute; left: 20px; top: 20px; }
+  body #app .shuttle-features article > div h3 { font-size: 21px; line-height: 1.2; margin: 0 0 10px 36px; }
+  body #app .shuttle-features article > div p { font-size: 15px; line-height: 1.4; margin-left: 36px; }
+  body #app .shuttle-features article { min-height: 380px; }
+  body #app .shuttle-banner { margin-top: 24px; }
+  body #app .promo-card h3 { font-size: 27px; line-height: 1.15; }
+  body #app .promo-card h3 .mobile-offer-saving { display: block; }
+  body #app :is(.advantage-card, .service-card) { position: relative; height: 410px !important; min-height: 410px !important; isolation: isolate; overflow: hidden; }
+  body #app :is(.advantage-card, .service-card) > img { position: absolute; inset: 0; width: 100%; height: 100% !important; object-fit: cover; z-index: -2; }
+  body #app :is(.advantage-card, .service-card)::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 15%, #0005 45%, #000e); z-index: -1; }
+  body #app :is(.advantage-card, .service-card) > div { position: absolute; inset: auto 0 0 !important; background: none; padding: 24px; color: white; }
+  body #app :is(.advantage-card, .service-card) h3 { font-size: 25px; line-height: 1.2; color: white; }
+  body #app :is(.advantage-card, .service-card) p { font-size: 16px; line-height: 1.5; color: #fff; }
+  body #app .water-types { display: flex !important; width: calc(100% + 32px); margin-inline: -16px; padding-inline: 16px; overflow-x: auto; gap: 16px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  body #app .water-types > article { flex: 0 0 90%; min-width: 0; scroll-snap-align: start; }
+  body #app .gydronix-mobile-hand { display: none; }
+  body #app .gydronix-mobile-phone { width: min(100%, 310px); aspect-ratio: 9 / 18.5; border: 8px solid #202020; border-radius: 40px; background: #202020; box-shadow: 0 18px 45px #10216a40; }
+  body #app .gydronix-mobile-screen { inset: 0; width: 100%; height: 100%; border-radius: 30px; object-fit: cover; }
+  body #app .team-departments-tabs { justify-content: safe center; }
+  body #app .team-departments-viewport.is-compact-team { overflow-x: auto !important; }
+  body #app .team-departments-viewport.is-compact-team .team-departments-grid { width: max-content; min-width: 100%; justify-content: safe center; }
+  body #app .production-stats { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px 14px; width: 100% !important; margin: 0 !important; padding: 0 !important; overflow: visible !important; }
+  body #app .production-stats > div { min-width: 0; width: auto; text-align: center; }
+  body #app .production-stats > div:last-child { grid-column: 1 / -1; max-width: 340px; justify-self: center; }
+  body #app .production-stats strong { font-size: 32px; line-height: 1.15; }
+  body #app .production-stats span { font-size: 14px; line-height: 1.5; }
+  body #app .installed-filters { padding: 0; border: 0; background: none; box-shadow: none; }
+  body #app .installed-filters label { background: none; padding: 0; border: 0; box-shadow: none; }
+  body #app .installed-filters select { background-color: transparent; border: 0; border-bottom: 1px solid #cad0e2; border-radius: 0; padding: 10px 28px 10px 0; font-size: 16px; }
+  body #app .mobile-nearby-trigger { width: 100%; margin-top: 24px; padding: 18px; border-radius: 24px; background: #374cd7; color: white; font: 600 16px/1.35 Manrope, sans-serif; }
+  body .mobile-nearby-dialog { padding: 60px 18px 24px; border: 0; border-radius: 28px; width: min(480px, calc(100vw - 24px)); }
+  body .mobile-nearby-dialog .installed-form { display: grid; padding: 0; margin: 0; width: 100%; box-shadow: none; background: white; color: #202020; }
+  body .mobile-nearby-dialog h3 { font-size: 27px; line-height: 1.2; }
+  body .mobile-nearby-dialog input:not([type="checkbox"]):not([type="radio"]) { width: 100%; min-width: 0; }
+  body #app .showroom-grid { display: block; }
+  body #app .showroom-head { margin-bottom: 28px; }
+  body #app .showroom-photos { display: grid !important; grid-template-columns: 1fr; width: 100% !important; margin: 0 !important; padding: 0 !important; gap: 16px; }
+  body #app .showroom-photos figure { position: relative; min-width: 0; width: 100% !important; margin: 0; height: 260px; }
+  body #app .showroom-photos img { width: 100%; height: 100%; object-fit: cover; }
+  body #app .showroom-action { margin-top: 24px; }
+  body #app .contacts-section { display: flex; flex-direction: column; padding-bottom: 32px; }
+  body #app .contacts-map { position: relative; inset: auto; height: 310px; width: 100%; }
+  body #app .contacts-card { position: relative; inset: auto; width: auto; max-width: none; margin: 24px 16px 0; padding: 28px 22px; transform: none; }
+  body #app .contacts-card h2 { font-size: 29px; line-height: 1.2; }
+  body #app .contacts-card p { font-size: 16px; line-height: 1.5; }
+  body #app .footer { background: #334cdb; color: white; padding: 32px 16px; }
+  body #app .footer-inner { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 0; text-align: left; }
+  body #app .mobile-footer-brand { display: flex; align-items: center; gap: 18px; }
+  body #app .mobile-footer-brand img { width: 112px; height: auto; }
+  body #app .mobile-footer-brand p { font-size: 12px; line-height: 1.5; margin: 0; }
+  body #app .footer :is(a, p, small) { color: white; }
+  body #app .footer-inner > p { display: block; font-size: 12px; line-height: 1.5; opacity: .8; }
+  body #app .footer .contacts-phone { font-size: 22px; line-height: 1.3; color: white; }
+  body #app .mobile-footer-nav { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 16px 22px; }
+  body #app .footer nav[aria-label="Правовая информация"] { display: grid; gap: 10px; }
+  body #app .footer nav[aria-label="Правовая информация"] a { font-size: 12px; line-height: 1.5; }
+  body #app .mobile-footer-credit { display: flex; gap: 12px; align-items: center; font: 12px/1.4 Manrope, sans-serif; }
+  body #app .mobile-footer-credit img { width: 52px; max-height: 24px; }
+}
+
+@media (max-width:1199px) {
+  body #app :is(#q4-water-types-title h2, .gydronix-mobile h2, .cases > .section-head h2, #cases h2) {font-size:var(--mobile-title)!important;line-height:1.14!important;}
+  body #app .popular-photo-controls {display:none!important;}
+  body #app .popular-view-bowl {display:block!important;min-height:38px;padding:9px 14px;font-size:13px;}
+}
+
+@media(max-width:1199px) {
+  body .franmer-site-quiz #quiz-options .quiz-choice-visual {height:auto!important;}
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-text {flex:0 0 auto;min-height:42px;}
+}
+
+@media(max-width:1199px) {
+  body .popular-contact-channels label > span {border:1px solid #b9c5ee!important;border-radius:16px;}
+  body #popular-pools .popular-contact-channels label:has(input:checked) > span {background:#fff!important;color:#374cd7!important;}
+  body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-selection {padding-inline:14px;}
+  body :is(#figma-desktop,#app) #popular-pools .popular-selection-dialog .popular-capture-form {padding:24px 12px;}
+}
+
+@media(max-width:1199px) {
+  body #app .team-departments-tabs {width:calc(100% + 32px)!important;max-width:none;margin-left:-16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none;}
+  body #app .team-departments-tabs::-webkit-scrollbar {display:none;}
+}
+
+@media(max-width:1199px) {
+  body #app .installed-filters label > span {background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;min-height:0!important;text-align:left;}
+}
+
+@media(max-width:1199px) {
+  body .franmer-quiz-dialog .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-media {width:clamp(50px,8dvh,76px)!important;height:clamp(50px,8dvh,76px)!important;}
+  body .franmer-quiz-dialog .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-text {min-height:36px;}
+}
+
+/* Keep all eight equipment options and both controls visible in short mobile windows, inline and in the dialog. */
+@media (max-width:1199px) and (max-height:640px) {
+  body .franmer-quiz-dialog .quiz-workspace:has(#quiz-options[data-question="equipment"]) {
+    padding: 62px 14px 14px !important;
+  }
+  body .franmer-site-quiz:has(#quiz-options[data-question="equipment"]) #quiz-question {
+    font-size: 20px !important;
+    margin-bottom: 12px !important;
+  }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] { gap: 6px; }
+  body :is(.franmer-quiz-dialog .franmer-site-quiz, .franmer-site-quiz) #quiz-options[data-question="equipment"] .quiz-choice-media {
+    width: clamp(28px, 6dvh, 38px) !important;
+    height: clamp(28px, 6dvh, 38px) !important;
+    margin-top: 4px;
+  }
+  body :is(.franmer-quiz-dialog .franmer-site-quiz, .franmer-site-quiz) #quiz-options[data-question="equipment"] .quiz-choice-text {
+    min-height: 34px;
+    padding: 4px;
+  }
+  body .franmer-site-quiz #quiz-options[data-question="equipment"] .quiz-choice-text strong {
+    font-size: 12px !important;
+    line-height: 1.25;
+  }
+}
