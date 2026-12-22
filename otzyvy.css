@@ -1,0 +1,28 @@
+/* Отзывы, оставленные на сайте franmerpools.ru */
+.otz{max-width:860px}
+.otz-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.otz-sum{font-size:15px;color:var(--mut)}
+.otz-sum b{font-size:22px;color:#1a1a1a;margin-right:6px}
+.otz-empty{background:#fff;border-radius:24px;padding:28px 24px;text-align:center;box-shadow:0 0 6px rgba(0,0,0,.05)}
+.otz-empty b{display:block;font-size:20px;margin-bottom:6px}
+.otz-empty p{margin:0 0 18px;color:var(--mut)}
+.otz-list{display:grid;gap:12px}
+.otz-item{background:#fff;border-radius:24px;padding:20px 22px;box-shadow:0 0 6px rgba(0,0,0,.05)}
+.otz-item .who{font-weight:700}
+.otz-item .meta{font-size:14px;color:var(--mut);margin:2px 0 8px}
+.otz-item p{margin:0}
+.stars{color:#f5a623;letter-spacing:2px}
+.otz-dlg{border:0;border-radius:40px;padding:32px;max-width:480px;width:calc(100% - 32px)}
+.otz-dlg::backdrop{background:rgba(0,0,0,.6)}
+.otz-dlg .x{position:absolute;right:16px;top:12px;background:none;border:0;font-size:30px;cursor:pointer;color:var(--mut)}
+.otz-form{display:grid;gap:10px}
+.otz-form input,.otz-form select,.otz-form textarea{font:inherit;border:0;background:var(--gray);border-radius:16px;padding:14px 16px;width:100%;box-sizing:border-box}
+.otz-form textarea{min-height:120px;resize:vertical}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px;border:0;padding:0;margin:0}
+.rate legend{width:100%;font-size:14px;color:var(--mut);margin-bottom:4px}
+.rate input{position:absolute;opacity:0;width:1px;height:1px}
+.rate label{font-size:32px;line-height:1;color:#d6d6d6;cursor:pointer}
+.rate input:checked~label,.rate label:hover,.rate label:hover~label{color:#f5a623}
+.otz-ok{display:none;text-align:center}
+.otz-dlg.done .otz-form{display:none}
+.otz-dlg.done .otz-ok{display:block}
