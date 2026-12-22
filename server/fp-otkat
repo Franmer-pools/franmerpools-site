@@ -1,0 +1,27 @@
+#!/bin/bash
+# FRANMER fp-otkat: кнопка отката franmerpools.ru. Раз в минуту смотрит, есть ли в публичном GitHub
+# Franmer-pools/franmerpools-site, на каком коммите стоит ветка «otkat». Других команд из GitHub не берёт и не выполняет.
+# Если ветка сдвинулась (новый коммит в ней) с момента перехода: возвращает прежнюю версию сайта и прежнюю программу обновлений (Hugging Face)
+# из копии, сделанной при переходе, и выключает сам себя (повторов по кругу нет).
+# GitHub не ответил: ничего не делает.
+set -u
+FLAG=${FP_FLAG:-otkat}; GH=${FP_GH:-https://github.com}
+WWW=${FP_WWW:-/var/www}; BIN=${FP_BIN:-/usr/local/sbin/fp-pull}; CRON=${FP_CRON:-/etc/cron.d/franmer-fp-pull}
+ME=${FP_MECRON:-/etc/cron.d/franmer-fp-otkat}; W=${FP_W:-/var/lib/franmer-fp}; ST=$W/status.txt
+say(){ echo "$(date -u +%FT%TZ) $*" >> $ST; }
+[ -f $ME ] || exit 0
+R=$(curl -fsS --max-time 20 "$GH/Franmer-pools/franmerpools-site.git/info/refs?service=git-upload-pack" | tr -d '\000') || exit 0
+echo "$R" | grep -q 'refs/heads/main' || exit 0
+NOW=$(echo "$R" | grep -oE "[0-9a-f]{40} refs/heads/$FLAG( |\$)" | cut -c1-40); NOW=${NOW:-none}
+[ "$NOW" = "$(cat $W/otkat-armed 2>/dev/null)" ] && exit 0
+B=$(cat $W/backup-dir 2>/dev/null)
+[ -n "$B" ] && [ -d $B/site.old ] && [ -f $B/fp-pull.old ] && [ -f $B/cron.old ] || { say "откат: пометка есть, но копии нет, ничего не менял"; rm -f $ME; exit 1; }
+say "откат: в GitHub новая пометка ${NOW:0:7}, возвращаю как было"
+rm -f $CRON $ME
+pkill -f "$BIN" 2>/dev/null; pkill -f "$BIN.github" 2>/dev/null; sleep 1
+rm -rf $W/gh.tgz $WWW/franmerpools.*.t
+D=$WWW/franmerpools.hf; rm -rf $D; cp -al $B/site.old $D 2>/dev/null || cp -a $B/site.old $D
+ln -sfn $D $WWW/franmerpools.new && mv -Tf $WWW/franmerpools.new $WWW/franmerpools
+cp -a $B/fp-pull.old $BIN; [ -f $B/version.old ] && cp -a $B/version.old $W/version; rm -f $W/commit $W/bad
+cp -a $B/cron.old $CRON
+say "откат: готово, сайт на прежней версии, обновления снова через Hugging Face"
