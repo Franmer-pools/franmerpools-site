@@ -11,11 +11,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: mirror
+        shell: bash {0}
         run: |
-          set -uo pipefail
+          set -u
           mkdir -p /tmp/m && cd /tmp/m
           wget -q -e robots=off --mirror --page-requisites --no-parent --adjust-extension --convert-links=off \
-               --domains franmerpools.ru -U "Mozilla/5.0" https://franmerpools.ru/lp/ ; echo wget=$?
+               --domains franmerpools.ru -U "Mozilla/5.0" https://franmerpools.ru/lp/ ; echo wget=$?; grep -h "" /dev/null
           find . -type f | sed 's|^\./||' | sort > list.txt; wc -l list.txt; du -sh franmerpools.ru
           echo "== forms"; grep -rhoiE '<form[^>]*>' franmerpools.ru | sort | uniq -c
           echo "== action/ajax urls"; grep -rhoiE '(action|url)\s*[:=]\s*["'"'"'][^"'"'"']+' franmerpools.ru | sort | uniq -c | head -40
