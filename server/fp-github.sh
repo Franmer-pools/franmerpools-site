@@ -3,11 +3,11 @@
 # Меняет только программу fp-pull (откуда берутся страницы сайта). nginx, лендинг /lp/,
 # /css/, /js/, домен и сертификат не трогает. При любой ошибке возвращает всё как было.
 set -u
-SRC=${FP_SRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/6596686e71ed913becf0105e93af8d28a4bc0aeb/server/fp-pull-github}
+SRC=${FP_SRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/bb325e3eb923d80750e0b19c36940ca4848d5573/server/fp-pull-github}
 PULL_SHA=973d84094a9031bc6d239412362de1b578e276f4d7a624d6547252a730ea816f
-OSRC=${FP_OSRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/6596686e71ed913becf0105e93af8d28a4bc0aeb/server/fp-otkat}
-OTKAT_SHA=133f6df94196a417c8754fdc277da54c0d4333f72727b595de41b0f2737dbf69
-BSRC=${FP_BSRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/6596686e71ed913becf0105e93af8d28a4bc0aeb/server/fp-back.sh}
+OSRC=${FP_OSRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/bb325e3eb923d80750e0b19c36940ca4848d5573/server/fp-otkat}
+OTKAT_SHA=abe4589eb6131c1b84a250d3750a35182445690eccab3fb152f4c0e5d30c21dc
+BSRC=${FP_BSRC:-https://raw.githubusercontent.com/Franmer-pools/franmerpools-site/bb325e3eb923d80750e0b19c36940ca4848d5573/server/fp-back.sh}
 BACK_SHA=c50dda9a4a17df448f156add7ec1383e8dd4e66450025ef6c2f3532df1d4639e; BBIN=${FP_BBIN:-/usr/local/sbin/fp-back}
 GH=${FP_GH:-https://github.com}; OBIN=${FP_OBIN:-/usr/local/sbin/fp-otkat}; ME=${FP_MECRON:-/etc/cron.d/franmer-fp-otkat}
 CHK=${FP_CHK:-https://franmerpools.ru}; RES=${FP_RESOLVE-franmerpools.ru:443:127.0.0.1}
