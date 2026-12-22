@@ -1,0 +1,97 @@
+#pool-finishes, #pool-equipment { padding: 70px 22px; color: #181818; }
+#pool-finishes { background: #f5f5f5; }
+#pool-equipment { background: #3448d6; color: #fff; }
+#pool-finishes h2, #pool-equipment h2 { margin: 0; font-size: clamp(30px, 5vw, 60px); letter-spacing: -.026em; font-weight: 600; line-height: 1.18; }
+#pool-finishes h2 span:first-child { color: #3448d6; }
+#pool-finishes .appearance-heading { text-align: center; }
+#pool-finishes .appearance-counts { display: flex; justify-content: center; gap: 36px; margin: 26px auto 40px; }
+#pool-finishes .appearance-counts > div { display: flex; gap: 10px; align-items: center; text-align: left; }
+#pool-finishes .appearance-counts strong { color: #3448d6; font-size: clamp(38px, 6vw, 78px); line-height: 1; }
+#pool-finishes .appearance-layout { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0; }
+#pool-finishes .appearance-layout > div { border-radius: 28px; padding: clamp(18px, 2.3vw, 42px); }
+#pool-finishes .appearance-preview { background: #3448d6; color: white; }
+#pool-finishes .appearance-combination, #pool-finishes .appearance-capture-shuttle { margin: 0; }
+#pool-finishes .appearance-preview-label { display: flex; justify-content: space-between; gap: 8px; font-weight: 750; }
+#pool-finishes .appearance-preview-label span + span { opacity: .65; }
+#pool-finishes .appearance-combination svg { display: block; width: 100%; height: auto; margin: 18px 0 14px; }
+#pool-finishes .appearance-combination figcaption, #pool-finishes .appearance-samples { display: flex; justify-content: space-between; gap: 12px; }
+#pool-finishes .appearance-combination figcaption > div { display: grid; gap: 5px; }
+#pool-finishes .appearance-samples { padding: 14px; margin-top: 16px; border-radius: 16px; background: #fff; color: #1c1c1c; }
+#pool-finishes .appearance-samples figure { margin: 0; width: 47%; display: flex; flex-direction: column-reverse; gap: 8px; }
+#pool-finishes .appearance-samples img { width: 100%; aspect-ratio: 1.7; object-fit: cover; border-radius: 8px; }
+#pool-finishes .appearance-samples figcaption span, #pool-finishes .appearance-samples figcaption strong { display: block; }
+#pool-finishes .appearance-color-control { background: #fff; }
+#pool-finishes .appearance-stone-control { background: #1c1c1c; color: #fff; }
+#pool-finishes .appearance-control h3 { margin: 0 0 8px; font-size: 25px; }
+#pool-finishes .appearance-control > p { margin: 0 0 15px; }
+#pool-finishes .finish-palette, #pool-finishes .border-samples { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px 7px; }
+#pool-finishes .finish-swatch, #pool-finishes .border-swatch { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: inherit; overflow-wrap: anywhere; }
+#pool-finishes .finish-swatch-image { display: block; width: min(100%,68px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 1px solid #bbb; }
+#pool-finishes .finish-swatch-image img, #pool-finishes .border-swatch img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#pool-finishes .finish-swatch[aria-pressed="true"] .finish-swatch-image, #pool-finishes .border-swatch[aria-pressed="true"] img { outline: 2px solid #8094ff; outline-offset: 2px; }
+#pool-finishes .finish-more { margin-top: 18px; padding-top: 15px; border-top: 1px solid #ddd; }
+#pool-finishes #finish-extra-palette { margin-top: 12px; max-height: 220px; overflow: auto; padding: 4px; }
+#pool-finishes .border-groups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; }
+#pool-finishes .border-groups button { padding: 8px; border: 1px solid #ffffff3d; border-radius: 6px; color: #eee; background: none; text-align: left; }
+#pool-finishes .border-groups button[aria-pressed="true"] { background: #3448d6; border-color: transparent; color: #fff; }
+#pool-finishes .border-swatch img { aspect-ratio: 1.56; height: auto; border-radius: 8px; }
+#pool-finishes .border-selection-info { display: flex; gap: 8px; justify-content: space-between; margin-top: 20px; padding-top: 12px; border-top: 1px solid #fff3; font-size: 13px; }
+#pool-finishes .appearance-capture { margin-top: 38px; border-radius: 35px; padding: clamp(22px,5vw,85px); background: #3448d6; color: white; display: grid; grid-template-columns: 1.15fr .95fr; align-items: center; gap: 24px; }
+#pool-finishes .appearance-capture h3 { font-size: clamp(25px,4vw,42px); margin: 0 0 14px; }
+#pool-finishes .appearance-capture-choice { display: inline-block; margin: 16px 0; padding: 9px 13px; border-radius: 7px; background: #fff2; font-weight: 750; text-transform: uppercase; }
+#pool-finishes .appearance-capture-shuttle img { display: block; width: 100%; height: auto; aspect-ratio: 1.28; object-fit: cover; border-radius: 30px; }
+#pool-finishes .appearance-capture-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+#pool-finishes .appearance-capture-actions button, #pool-equipment .equipment-chosen-wrap > button { border: 0; border-radius: 100px; padding: 13px 18px; background: #fff; color: #181818; font-weight: 700; }
+#pool-equipment .equipment-scroll-controls { display: flex; justify-content: flex-end; margin: 12px 0; }
+#pool-equipment .equipment-scroll-controls button { width: 45px; height: 45px; border-radius: 50%; background: #fff; border: 0; color: #3448d6; font-size: 22px; }
+#pool-equipment .equipment-scroll-controls button:disabled { opacity: .5; }
+#pool-equipment .equipment-cards { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; }
+#pool-equipment .equipment-card { flex: 0 0 calc((100% - 36px)/3); min-width: 0; display: flex; flex-direction: column; border: 0; overflow: hidden; border-radius: 27px; background: white; color: #181818; scroll-snap-align: start; }
+#pool-equipment .equipment-image { position: relative; }
+#pool-equipment .equipment-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.78; object-fit: cover; }
+#pool-equipment .equipment-image > span { position: absolute; left: 12px; top: 12px; border-radius: 32px; padding: 6px 10px; background: #3448d6; color: #fff; }
+#pool-equipment .equipment-detail { display: flex; flex-direction: column; flex: 1; padding: 21px; }
+#pool-equipment h3 { font-size: clamp(21px,3vw,32px); margin: 0 0 8px; }
+#pool-equipment .equipment-detail ul { list-style: disc; padding-left: 18px; margin: 12px 0 20px; }
+#pool-equipment .equipment-add { text-align: left; color: #3448d6; background: none; border: 0; padding: 8px 0; margin-top: auto; font-weight: 750; }
+#pool-equipment .equipment-add[aria-pressed="true"] { color: #21472b; }
+#pool-equipment .equipment-chosen-wrap { margin-top: 34px; min-height: 172px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 28px; border-radius: 28px; background: #1c1c1c; color: #fff; }
+#pool-equipment .equipment-chosen-wrap p { margin: 0 0 8px; font-size: clamp(21px,3vw,36px); font-weight: 600; }
+#pool-equipment .equipment-chosen { display: flex; flex-wrap: wrap; gap: 6px; }
+#pool-equipment .equipment-chosen button { border-radius: 8px; border: 1px solid #fff4; padding: 7px 9px; background: #fff2; color: #fff; }
+#materials-dialog { width: min(570px,calc(100% - 24px)); margin: auto; padding: 26px; background: #fff; color: #1c1c1c; }
+#materials-dialog [data-close] { float: right; padding: 6px 12px; border-radius: 50%; border: 0; color: #3448d6; }
+#materials-dialog form { display: grid; gap: 8px; }
+#materials-dialog :is(input:not([type="checkbox"]),select) { width: 100%; min-height: 42px; padding: 7px 10px; border: 1px solid #dbe1fc; border-radius: 8px; background: #fff; }
+#materials-dialog .design-button { border: 0; border-radius: 100px; padding: 10px 14px; color: #fff; background: #3448d6; }
+#pool-finishes [hidden],#pool-equipment [hidden],#materials-dialog [hidden] { display: none !important; }
+
+@media (min-width: 1200px) {
+  #figma-desktop #pool-finishes,#figma-desktop #pool-equipment { position: absolute; left: 0; width: 1920px; z-index: 2; padding: 0 160px; }
+  #figma-desktop #pool-finishes { top: 7756px; min-height: 2094px; padding-top: 74px; border-radius: 0 0 60px 60px; }
+  #figma-desktop #pool-finishes .appearance-layout > div { min-height: 795px; font-size: 18px; }
+  #figma-desktop #pool-finishes .appearance-capture { min-height: 635px; }
+  #figma-desktop #pool-finishes .appearance-capture-actions button { min-height: 76px; font-size: 17px; }
+  #figma-desktop #pool-equipment { top: 9850px; min-height: 1610px; padding-top: 105px; font-size: 19px; }
+  #figma-desktop #pool-equipment .equipment-card { min-height: 690px; }
+  #figma-desktop #pool-equipment .equipment-detail { padding: 36px; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap { min-height: 290px; }
+}
+
+@media (max-width: 850px) {
+  #pool-finishes .appearance-layout { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
+  #pool-finishes .appearance-preview { grid-column: 1/-1; }
+  #pool-equipment .equipment-card { flex-basis: calc((100% - 18px)/2); }
+}
+@media (max-width: 600px) {
+  #pool-finishes,#pool-equipment { padding: 56px 16px; }
+  #pool-finishes .appearance-layout,#pool-finishes .appearance-capture { grid-template-columns: 1fr; }
+  #pool-equipment .equipment-card { flex-basis: min(82vw,310px); }
+}
+
+/* Actual factory samples: dry finish and the same finish under water. */
+#pool-finishes .appearance-coating-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+#pool-finishes .appearance-coating-pair>div { min-width:0; }
+#pool-finishes .appearance-coating-pair small { display:block; margin-top:4px; font-size:12px; line-height:1.25; color:#5f6670; text-align:center; }
+#pool-finishes .appearance-coating-pair img { display:block; opacity:1; background:none; }
+@media(min-width:1200px) { #figma-desktop #pool-finishes .appearance-coating-figure figcaption strong { font-size:18px; line-height:24px; } }

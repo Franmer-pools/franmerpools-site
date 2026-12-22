@@ -1,0 +1,494 @@
+/* Dimensions and treatments from FRANMER Figma, frame 141:2. */
+:root { --franmer-blue:#334cdb; --franmer-ink:#1c1c1c; --franmer-paper:#f4f4f4; }
+.franmer-site-quiz .quiz-choice { overflow:hidden; padding:0; border:0; border-radius:20px; background:#243b66; color:#fff; isolation:isolate; }
+.franmer-site-quiz .quiz-choice::after { content:''; position:absolute; inset:30% 0 0; z-index:-1; background:linear-gradient(transparent,#000b); pointer-events:none; }
+.franmer-site-quiz .quiz-choice-media { position:absolute; inset:0; z-index:-2; width:100%; height:100%; min-height:0; }
+.franmer-site-quiz fieldset { margin:0; padding:0; border:0; }
+.franmer-site-quiz .quiz-choice-media img { width:100%; height:100%; object-fit:cover; }
+.franmer-site-quiz .quiz-choice-text { padding:0; position:absolute; left:30px; right:75px; bottom:26px; gap:0; }
+.franmer-site-quiz .quiz-choice-text strong { color:#fff; font-size:20px; font-weight:400; line-height:28px; }
+.franmer-site-quiz .quiz-choice-text small { color:#fff; font-size:16px; line-height:24px; }
+.franmer-site-quiz .quiz-choice input { appearance:none; position:absolute; top:auto; right:20px; bottom:20px; width:45px; height:45px; margin:0; border:0; border-radius:50%; background:url('assets/141-3-img7-d85ad.svg') center/contain no-repeat; cursor:pointer; }
+.franmer-site-quiz .quiz-choice input:checked { background-image:url('assets/141-3-img4-0dd16.svg'); }
+.franmer-site-quiz .quiz-choice:has(input:checked) { background:#243b66; border:0; box-shadow:inset 0 0 0 3px #334cdb; }
+.franmer-site-quiz .quiz-choice:has(input:focus-visible) { outline:3px solid #334cdb; outline-offset:4px; }
+.franmer-site-quiz .quiz-choice-symbol { display:none; }
+.franmer-site-quiz .quiz-choice-badge { align-self:flex-start; margin-bottom:5px; border-radius:6px; background:#fff; color:#334cdb; font-size:13px; padding:3px 7px; }
+.franmer-site-quiz .quiz-next { background:#485dd9; box-shadow:inset 0 6px 20px #ffffff80; font-family:Manrope,Arial,sans-serif; font-weight:700; }
+.franmer-site-quiz .quiz-next:hover { background:#334cdb; }
+.franmer-site-quiz .quiz-project-board { height:auto; background:transparent; border:0; border-radius:0; }
+.franmer-site-quiz .quiz-project-board::before { display:none; }
+.franmer-site-quiz .quiz-board-heading { margin:0 0 10px; padding:0; color:#fff; font-size:20px; line-height:30px; font-weight:700; letter-spacing:.8px; }
+.franmer-site-quiz .quiz-board-tiles { display:grid; gap:10px; }
+.franmer-site-quiz .quiz-project-board[data-stage] .quiz-board-tiles { grid-template-columns:1fr; }
+.franmer-site-quiz .quiz-board-tile { height:189px; border-radius:0; }
+.franmer-site-quiz .quiz-board-caption { left:30px; bottom:22px; right:15px; }
+.franmer-site-quiz .quiz-board-caption strong { font-size:20px!important; font-weight:400; line-height:28px; }
+.franmer-site-quiz .quiz-board-caption small { color:#fff; font-size:14px; line-height:22px; }
+.franmer-site-quiz .quiz-bonus.quiz-bonus-header { border:0; border-radius:0; box-shadow:none; background:url('assets/141-3-imgRectangle4651-e5b13.svg') center/100% 100% no-repeat; }
+.franmer-site-quiz .quiz-bonus-header::before { color:#fff; opacity:.3; }
+.franmer-site-quiz .quiz-bonus-header .quiz-gift { display:none; }
+.franmer-site-quiz .quiz-bonus-header .quiz-bonus-top { color:#fff; font-weight:400; letter-spacing:-.4px; }
+.franmer-site-quiz .quiz-bonus-header .quiz-bonus-value>strong>span { font-size:inherit; color:inherit; }
+.franmer-site-quiz .quiz-bonus-header .quiz-bonus-track i { border-radius:0; background:#ffffff4d; }
+.franmer-site-quiz .quiz-bonus-header .quiz-bonus-track i.done { background:#fff; box-shadow:none; }
+.franmer-site-quiz .quiz-bonus-header .quiz-bonus-track i::after { font-size:12px; line-height:18px; top:5px; letter-spacing:-.24px; }
+.franmer-site-quiz .franmer-quiz-terms { border:0; font:400 16px/1.4 Manrope,Arial,sans-serif; text-decoration:none; }
+.franmer-site-quiz .quiz-lead-card { background:#f4f4f4; border:0; color:#1c1c1c; }
+.franmer-site-quiz .quiz-lead-card :is(h5,p,label,legend,small) { color:#1c1c1c; }
+.franmer-site-quiz .quiz-lead-card input:not([type=checkbox],[type=radio]) { border-radius:100px; background:#fff; border:1px solid #ddd; color:#1c1c1c; }
+.franmer-site-quiz .quiz-budget { background:#f4f4f4; border-color:#ddd; color:#1c1c1c; }
+.franmer-site-quiz .quiz-budget :is(h4,p,li) { color:#1c1c1c; }
+.franmer-site-quiz .quiz-budget li>span,.franmer-site-quiz .quiz-eyebrow { color:#334cdb; }
+.franmer-site-quiz .quiz-carousel { background:#fff; color:#1c1c1c; border:0; border-radius:30px; }
+.franmer-site-quiz .quiz-carousel-heading,.franmer-site-quiz .quiz-model-copy :is(h4,p) { color:#1c1c1c; }
+
+/* New dialogs use the same white cards, inset border, pill controls and type scale. */
+body :is(dialog,#lead-dialog) { box-sizing:border-box; margin:auto; border:0; border-radius:40px; background:#fff; color:#1c1c1c; font:400 16px/1.5 Manrope,Arial,sans-serif; max-height:calc(100dvh - 40px); box-shadow:0 24px 90px #0b173644; }
+body :is(dialog,#lead-dialog)::backdrop { background:#111b40b3; backdrop-filter:blur(5px); }
+body :is(dialog,#lead-dialog) :is(h2,h3,h4,h5) { color:#1c1c1c; font-weight:600; letter-spacing:-.02em; }
+body :is(dialog,#lead-dialog) h2 { font-size:36px; line-height:1.2; }
+body :is(dialog,#lead-dialog) :is(p,li,small,label,legend) { color:inherit; }
+body :is(dialog,#lead-dialog) :is(.eyebrow,.path-dialog-kicker,.kamar-info-head>span,.site-model-tag) { color:#334cdb; }
+body :is(dialog,#lead-dialog) :is(.lead-form,.path-dialog-content) { padding:42px; }
+body :is(#materials-dialog,#popular-dialog,#popular-inclusions-dialog,.case-breakdown-dialog,.kamar-info-dialog,.hero-prime,.franmer-proof-dialog) { padding:42px; }
+body :is(dialog,#lead-dialog) :is(input:not([type=checkbox],[type=radio],[type=range]),select,textarea) { box-sizing:border-box; width:100%; min-height:58px; padding:16px 22px; border:1px solid #dedede; border-radius:100px; background:#fff; color:#1c1c1c; font:400 16px/1.5 Manrope,Arial,sans-serif; }
+body :is(dialog,#lead-dialog) textarea { border-radius:24px; min-height:100px; }
+body :is(dialog,#lead-dialog) :is(input,select,textarea):focus-visible { outline:2px solid #334cdb; outline-offset:2px; }
+body :is(dialog,#lead-dialog) :is(.quiz-next,.design-button,.btn-primary,.site-catalog-button,button[type=submit]:not([aria-label])) { border:0; border-radius:100px; background:#485dd9; box-shadow:inset 0 6px 20px #ffffff80; min-height:58px; padding:14px 24px; color:#fff; font:700 16px/1.4 Manrope,Arial,sans-serif; }
+body :is(dialog,#lead-dialog) :is(.quiz-lead-card,.popular-dialog-models,.prime-panel,.kamar-info-body figure,.yandex-review-card,.estimate-case) { background:#f4f4f4; border:0; border-radius:24px; color:#1c1c1c; }
+body :is(dialog,#lead-dialog) :is(.quiz-channels label,.prime-tabs button,.prime-thickness button) { border:1px solid #d6d6d6; border-radius:10px; background:#fff; color:#1c1c1c; }
+body :is(dialog,#lead-dialog) :is(.quiz-channels label:has(input:checked),.prime-tabs button[aria-selected=true],.prime-thickness button[aria-pressed=true]) { border-color:#334cdb; background:#334cdb; color:#fff; }
+body :is(dialog,#lead-dialog) :is(.dialog-close,.close-button,.hero-prime-close,.path-dialog-close,.kamar-info-close,[data-close],form[method=dialog]>button[aria-label]) { width:44px; height:44px; padding:0; border:0; border-radius:50%; background:#f4f4f4; color:#1c1c1c; font:400 28px/1 Manrope,Arial,sans-serif; box-shadow:none; z-index:20; }
+body :is(dialog,#lead-dialog) :is(.quiz-consent,.franmer-lead-consent) { display:flex; gap:10px; align-items:flex-start; font-size:12px; line-height:18px; font-weight:400; }
+body :is(dialog,#lead-dialog) input[type=checkbox] { appearance:auto; flex:0 0 18px; width:18px; height:18px; min-height:0; margin:0; accent-color:#334cdb; }
+body :is(dialog,#lead-dialog) a { color:#334cdb; }
+body :is(dialog,#lead-dialog) :is(.prime-visual,.project-nearby-card) { background:#334cdb; color:#fff; border-radius:24px; }
+body :is(dialog,#lead-dialog) :is(.prime-detail,.popular-package-note) { background:#f4f4f4; color:#1c1c1c; border-radius:24px; }
+body :is(dialog,#lead-dialog) .project-nearby-card { padding:28px; }
+body :is(dialog,#lead-dialog) .project-nearby-card :is(h3,p,label,legend) { color:#fff; }
+body :is(dialog,#lead-dialog) .project-nearby-channels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+body :is(dialog,#lead-dialog) .project-nearby-channels legend { float:left; grid-column:1/-1; width:100%; margin-bottom:8px; }
+body :is(dialog,#lead-dialog) .project-nearby-channels label { position:relative; }
+body :is(dialog,#lead-dialog) .project-nearby-channels input { position:absolute; opacity:0; }
+body :is(dialog,#lead-dialog) .project-nearby-channels span { display:grid; place-items:center; min-height:42px; border:1px solid #ffffff70; border-radius:6px; font-size:13px; }
+body :is(dialog,#lead-dialog) .project-nearby-channels input:checked+span { background:#ffffff26; border-color:#fff; }
+body :is(dialog,#lead-dialog) .project-nearby-consent { display:flex; align-items:flex-start; gap:10px; font-size:12px; line-height:18px; margin-top:12px; }
+body :is(dialog,#lead-dialog)[open] :is(.quiz-lead-card,.popular-complete) :is(p,label,legend,small,h3,h5) { color:#1c1c1c; }
+body :is(dialog,#lead-dialog)[open] :is(.close-button,.dialog-close,.hero-prime-close,.kamar-info-close,[data-close],form[method=dialog]>button[aria-label]) { position:absolute; top:18px; right:18px; float:none; }
+body :is(dialog,#lead-dialog) .quiz-error,body :is(dialog,#lead-dialog) .franmer-lead-status:not(.is-success) { color:#a52b38; }
+body .kamar-info-dialog :is(.kamar-info-head h2,.kamar-info-body li p,.kamar-info-body figcaption) { color:#1c1c1c; }
+body .site-catalog-dialog { padding:10px; }
+body .site-catalog-dialog>img { border-radius:30px; }
+body .site-catalog-dialog>div { padding:25px 30px 30px; }
+body .franmer-story-dialog { padding:10px; background:#1c1c1c; border-radius:30px; }
+body #quiz-terms { padding:42px; }
+
+@media (min-width:1200px) {
+  #figma-desktop .franmer-site-quiz .quiz-result h3 { font-size:42px; line-height:50px; margin:10px 0 25px; }
+  #figma-desktop .franmer-site-quiz :is(.quiz-budget h4,.quiz-delivery h4) { font-size:26px; line-height:34px; margin-bottom:16px; }
+  #figma-desktop .franmer-site-quiz .quiz-budget :is(p,li) { font-size:18px; line-height:28px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card { padding:30px; border-radius:30px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card h5 { font-size:24px; line-height:32px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card>p:not(.quiz-error) { font-size:18px; line-height:26px; margin:12px 0 20px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card input:not([type=checkbox],[type=radio]) { min-height:76px; font-size:18px; padding:18px 24px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card .quiz-next { min-height:76px; font-size:18px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card :is(label,legend) { font-size:14px; line-height:22px; }
+  #figma-desktop .franmer-site-quiz .quiz-lead-card .quiz-consent { font-size:12px; line-height:18px; }
+  #figma-desktop .franmer-site-quiz .quiz-channels label:has(input:checked) { background:#334cdb; color:#fff; border-color:#334cdb; }
+  #figma-desktop .franmer-site-quiz .quiz-carousel :is(a,.quiz-model-copy strong) { color:#334cdb; }
+  #figma-desktop [data-node-id="447:359"] [data-node-id] { z-index:5; }
+  #figma-desktop .franmer-site-quiz { height:1554px; min-height:1554px; }
+  #figma-desktop .franmer-site-quiz .pool-quiz { padding:119px 160px 0; }
+  #figma-desktop .franmer-site-quiz .pool-quiz::before { content:''; position:absolute; left:722px; top:53px; width:662px; height:552px; background:url('assets/141-3-imgGroup1-55b21.svg') center/contain no-repeat; pointer-events:none; }
+  #figma-desktop .franmer-site-quiz .quiz-heading { position:relative; display:grid; grid-template-columns:986px 554px; gap:60px; height:218px; margin:0 0 50px; }
+  #figma-desktop .franmer-site-quiz .quiz-heading h2 { font-size:60px; line-height:70px; font-weight:600; letter-spacing:-1.2px; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus.quiz-bonus-header { width:554px; height:205px; padding:0; margin:11px 0 0; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-header::before { right:0; top:105px; font-size:120px; line-height:70px; transform:none; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-top { position:absolute; left:32px; top:32px; width:290px; font-size:20px; line-height:28px; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-top>span:last-child { font-size:0; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-top>span:last-child::after { content:'Скидка на оборудование'; font-size:20px; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-value { position:static; margin:0; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-value>strong { position:absolute; top:70px; left:30px; font-size:60px; line-height:70px; font-weight:600; letter-spacing:-1.2px; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-value>p { position:absolute; top:80px; left:145px; margin:0; font-size:20px; line-height:28px; font-weight:600; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-track { position:absolute; top:156px; left:38px; width:276px; gap:4px; }
+  #figma-desktop .franmer-site-quiz .quiz-bonus-track i { height:3px; }
+  #figma-desktop .franmer-site-quiz #quiz-bonus-next { position:absolute; left:352px; top:32px; width:176px; color:#fff; font-size:18px; line-height:26px; }
+  #figma-desktop .franmer-site-quiz .franmer-quiz-terms { position:absolute; left:352px; top:117px; width:180px; padding:0 0 0 25px; text-align:left; font-size:18px; line-height:28px; }
+  #figma-desktop .franmer-site-quiz .franmer-quiz-terms::before { content:''; position:absolute; left:0; top:6px; width:16px; height:19px; background:url('assets/141-3-imgPolygon5-f9c41.svg') center/contain no-repeat; }
+  #figma-desktop .franmer-site-quiz .quiz-layout { grid-template-columns:1170px 380px; gap:50px; }
+  #figma-desktop .franmer-site-quiz .quiz-workspace { position:relative; height:950px; min-height:950px; padding:46px 95px 70px; border-radius:50px; box-shadow:none; }
+  #figma-desktop .franmer-site-quiz .quiz-workspace::before { content:''; position:absolute; inset:10px; border:1px solid #334cdb1a; border-radius:40px; pointer-events:none; }
+  #figma-desktop .franmer-site-quiz .quiz-progress-top { justify-content:center; margin:0; height:28px; font-size:20px; font-weight:400; line-height:28px; letter-spacing:-.4px; color:#1c1c1c; }
+  #figma-desktop .franmer-site-quiz .quiz-progress-top>span:last-child { display:none; }
+  #figma-desktop .franmer-site-quiz .quiz-track { width:594px; margin:18px auto 43px; height:9px; gap:0; overflow:hidden; border-radius:30px; background:#f4f4f4; }
+  #figma-desktop .franmer-site-quiz .quiz-track i { height:9px; border-radius:0; background:transparent; }
+  #figma-desktop .franmer-site-quiz .quiz-track i.done { background:#334cdb; }
+  #figma-desktop .franmer-site-quiz #pool-quiz-form { display:block; }
+  #figma-desktop .franmer-site-quiz #quiz-question { font-size:42px; line-height:50px; font-weight:600; letter-spacing:-.84px; margin:0 0 0 5px; }
+  #figma-desktop .franmer-site-quiz #quiz-question-note { font-size:20px; line-height:42px; color:#1c1c1c; margin:10px 0 30px 5px; }
+  #figma-desktop .franmer-site-quiz .quiz-options { grid-template-columns:repeat(2,1fr); gap:15px; margin:0; }
+  #figma-desktop .franmer-site-quiz .quiz-choice { height:218px; min-height:218px; }
+  #figma-desktop .franmer-site-quiz .quiz-tip { position:absolute; left:128px; bottom:91px; width:385px; padding:0; margin:0; font-size:20px; line-height:28px; color:#999; background:none; border:0; }
+  #figma-desktop .franmer-site-quiz .quiz-tip::before { content:'*'; position:absolute; left:-33px; top:0; font-size:32px; color:#aaa; }
+  #figma-desktop .franmer-site-quiz .quiz-controls { position:absolute; right:110px; bottom:73px; padding:0; margin:0; gap:30px; }
+  #figma-desktop .franmer-site-quiz .quiz-controls .quiz-next { min-width:347px; width:347px; height:101px; font-size:20px; line-height:24px; justify-content:center; gap:28px; }
+  #figma-desktop .franmer-site-quiz .quiz-controls .quiz-back { color:#1c1c1c; font-size:20px; }
+  #figma-desktop .franmer-site-quiz #quiz-error:not(:empty) { position:absolute; bottom:44px; left:95px; width:900px; font-size:17px; }
+  #figma-desktop .franmer-site-quiz .quiz-project { position:static; }
+  #figma-desktop .franmer-site-quiz .quiz-project-board .quiz-board-tile { height:189px; }
+  #figma-desktop .franmer-site-quiz .quiz-options { grid-template-columns:474px 475px; }
+  #figma-desktop .franmer-site-quiz .quiz-options[data-question=equipment] .quiz-choice { height:110px; min-height:110px; }
+  #figma-desktop .franmer-site-quiz .quiz-options[data-question=equipment] .quiz-choice-text { bottom:18px; left:24px; }
+  #figma-desktop .franmer-site-quiz .quiz-options[data-question=equipment] .quiz-choice-text strong { font-size:18px; line-height:25px; }
+  #figma-desktop .franmer-site-quiz .quiz-options[data-question=equipment] .quiz-choice-text small { font-size:14px; line-height:20px; }
+  #figma-desktop .franmer-site-quiz .quiz-workspace:has(#quiz-result:not([hidden]),#quiz-complete:not([hidden])) { overflow:auto; max-height:950px; padding:50px; }
+  #figma-desktop .franmer-site-quiz .quiz-workspace:has(#quiz-result:not([hidden]),#quiz-complete:not([hidden]))>.quiz-progress-top,
+  #figma-desktop .franmer-site-quiz .quiz-workspace:has(#quiz-result:not([hidden]),#quiz-complete:not([hidden]))>.quiz-track { display:none; }
+
+  #figma-desktop .site-catalog { padding:110px 160px 75px; background:#fff; }
+  #figma-desktop .site-catalog-tabs { height:190px; width:1340px; margin:35px auto 65px; }
+  #figma-desktop .site-catalog-tabs button span { font-size:16px; line-height:24px; font-weight:700; }
+  #figma-desktop .site-catalog-panel { grid-template-columns:530px 1020px; gap:50px; }
+  #figma-desktop .site-catalog-story h3 { font-size:42px; line-height:50px; }
+  #figma-desktop .site-catalog-story ul { margin:20px 0 40px; line-height:42px; }
+  #figma-desktop .site-catalog-story li+li { margin-top:7px; }
+  #figma-desktop .site-catalog-button { height:115px; line-height:28px; }
+  #figma-desktop .site-model { flex:0 0 500px; height:662px; min-height:662px; padding:10px; border-radius:50px; background:#334cdb; }
+  #figma-desktop .site-model figure { height:310px; aspect-ratio:auto; border-radius:40px; }
+  #figma-desktop .site-model figcaption { top:20px; left:20px; font-size:16px; padding:8px 15px; }
+  #figma-desktop .site-model>div { padding:20px 30px 30px; gap:10px; min-height:0; }
+  #figma-desktop .site-model h4 { font-size:32px; line-height:42px; margin-bottom:10px; }
+  #figma-desktop .site-model strong { font-size:24px; line-height:32px; font-weight:400; }
+  #figma-desktop .site-model small { font-size:16px; line-height:24px; }
+  #figma-desktop .site-model p { font-size:20px; line-height:28px; margin:8px 0; }
+  #figma-desktop .site-model button { margin-top:4px; font-size:20px; line-height:28px; }
+
+  #figma-desktop #popular-pools { height:2214px; min-height:2214px; padding:120px 160px 110px; }
+  #figma-desktop #popular-pools .popular-header { height:140px; margin:0 0 40px; }
+  #figma-desktop #popular-pools .popular-header h2 { max-width:none; margin:0; text-align:left; }
+  #figma-desktop #popular-pools .popular-grid { gap:20px; padding:0 0 0; height:949px; scrollbar-width:none; }
+  #figma-desktop #popular-pools .popular-card { flex:0 0 520px; height:949px; min-height:949px; border-radius:50px; box-shadow:none; }
+  #figma-desktop #popular-pools .popular-image { height:310px; flex:0 0 310px; margin:10px 10px 0; border-radius:40px; }
+  #figma-desktop #popular-pools .popular-image>span { top:20px; left:30px; border-radius:100px; padding:9px 15px; font-size:16px; line-height:22px; color:#334cdb; }
+  #figma-desktop #popular-pools .popular-body { position:relative; padding:20px 40px 58px; }
+  #figma-desktop #popular-pools .popular-model-heading h3 { margin:0 0 20px; font-size:32px; line-height:42px; }
+  #figma-desktop #popular-pools .popular-model-heading>strong { font-size:24px; line-height:32px; color:#1c1c1c; }
+  #figma-desktop #popular-pools .popular-specs { border:0; padding:20px 0 0; gap:20px; }
+  #figma-desktop #popular-pools .popular-specs dt { color:#999; font-size:14px; line-height:22px; text-transform:uppercase; }
+  #figma-desktop #popular-pools .popular-specs dd { color:#1c1c1c; font-weight:400; font-size:18px; line-height:24px; }
+  #figma-desktop #popular-pools .popular-description { margin:20px 0; font-size:20px; line-height:28px; color:#1c1c1c; min-height:84px; }
+  #figma-desktop #popular-pools .popular-features { gap:10px; margin:0; }
+  #figma-desktop #popular-pools .popular-features li { padding:8px 14px; font-size:16px; line-height:22px; background:none; border:1px solid #ddd; color:#1c1c1c; border-radius:6px; }
+  #figma-desktop #popular-pools .popular-price { display:flex; align-items:baseline; gap:15px; margin:auto 0 26px; padding:0; border:0; }
+  #figma-desktop #popular-pools .popular-price>span { font-size:14px; text-transform:uppercase; color:#999; }
+  #figma-desktop #popular-pools .popular-price>strong { font-size:42px; line-height:42px; font-weight:500; }
+  #figma-desktop #popular-pools .popular-price>p { display:none; }
+  #figma-desktop #popular-pools .popular-select { flex-shrink:0; height:100px; min-height:100px; font-size:20px; }
+  #figma-desktop #popular-pools .popular-select-box { display:none; }
+  #figma-desktop #popular-pools .popular-selection { position:relative; bottom:auto; height:797px; padding:104px 132px 80px 130px; margin:48px 0 0; border-radius:50px; gap:50px; box-shadow:none; align-items:flex-start; }
+  #figma-desktop #popular-pools .popular-selection-copy { flex:0 0 787px; }
+  #figma-desktop #popular-pools .popular-selection-copy h3 { width:480px; margin:0 0 20px; font-size:42px; line-height:50px; }
+  #figma-desktop #popular-pools .popular-selection-copy>p { max-width:460px; margin:0; font-size:20px; line-height:28px; color:#1c1c1c; }
+  #figma-desktop #popular-pools #popular-selection-count { display:inline-block; margin-top:30px; padding:10px 15px; border:1px solid #ddd; border-radius:6px; color:#1c1c1c; font-size:16px; font-weight:400; }
+  #figma-desktop #popular-pools #popular-selection-hint { margin-top:18px; font-size:16px; text-transform:uppercase; }
+  #figma-desktop #popular-pools #popular-selected { position:absolute; top:505px; left:130px; gap:10px; margin:0; }
+  #figma-desktop #popular-pools #popular-selected>button { flex:0 0 220px; width:220px; height:190px; border:0; border-radius:20px; background:#f4f4f4; color:#1c1c1c; }
+  #figma-desktop #popular-pools #popular-selected img { width:220px; height:150px; border-radius:20px; }
+  #figma-desktop #popular-pools .popular-capture-form { position:absolute; right:132px; top:79px; width:500px; min-width:500px; height:638px; padding:60px 45px 50px 49px; border-radius:50px; background:#334cdb; gap:0; }
+  #figma-desktop #popular-pools .popular-capture-form::before { content:''; position:absolute; inset:10px; border:1px solid #ffffff4d; border-radius:40px; pointer-events:none; }
+  #figma-desktop #popular-pools .popular-capture-form>label:not(.quiz-consent),
+  #figma-desktop #popular-pools .popular-contact-channels legend { font-size:14px; line-height:22px; text-transform:uppercase; font-weight:400; margin:0 0 10px; }
+  #figma-desktop #popular-pools .popular-contact-channels { margin:0 0 20px; }
+  #figma-desktop #popular-pools .popular-contact-channels>div { gap:10px; }
+  #figma-desktop #popular-pools .popular-contact-channels label { height:42px; border:1px solid #ffffff80; border-radius:6px; padding:10px; font-size:14px; font-weight:400; }
+  #figma-desktop #popular-pools .popular-capture-form>input { height:90px; min-height:90px; border-radius:100px; padding:0 40px; font-size:18px; margin:0 0 20px; }
+  #figma-desktop #popular-pools .popular-capture-form>.popular-calculate { height:90px; min-height:90px; font-size:18px; margin:10px 0 20px; justify-content:center; gap:14px; }
+  #figma-desktop #popular-pools .popular-capture-form>.quiz-consent { font-size:12px; line-height:18px; }
+  #figma-desktop #popular-pools #popular-capture-error:empty { display:none; }
+
+  #figma-desktop #pool-finishes { top:7756px; min-height:1972px; height:1972px; padding:131px 160px 0; border-radius:0; }
+  #figma-desktop #pool-finishes h2 { font-size:60px; line-height:70px; letter-spacing:-1.2px; }
+  #figma-desktop #pool-finishes .appearance-counts { margin:30px auto 50px; height:90px; gap:60px; }
+  #figma-desktop #pool-finishes .appearance-counts strong { font-size:80px; line-height:90px; font-weight:600; }
+  #figma-desktop #pool-finishes .appearance-counts span { max-width:105px; font-size:20px; line-height:28px; }
+  #figma-desktop #pool-finishes .appearance-layout>div { height:836px; min-height:836px; padding:40px; border-radius:30px; font-size:20px; }
+  #figma-desktop #pool-finishes .appearance-preview-label { font-size:16px; line-height:24px; font-weight:400; }
+  #figma-desktop #pool-finishes .appearance-preview-label span+span { opacity:1; }
+  #figma-desktop #pool-finishes .appearance-preview-label span+span { opacity:.4; text-transform:uppercase; }
+  #figma-desktop #pool-finishes .appearance-combination svg { width:100%; height:314px; margin:20px 0 30px; }
+  #figma-desktop #pool-finishes .appearance-combination figcaption small { font-size:14px; line-height:22px; text-transform:uppercase; }
+  #figma-desktop #pool-finishes .appearance-combination figcaption strong { font-size:24px; line-height:32px; font-weight:400; }
+  #figma-desktop #pool-finishes .appearance-samples { margin-top:25px; padding:20px 40px; height:205px; border-radius:20px; }
+  #figma-desktop #pool-finishes .appearance-samples figure { gap:8px; }
+  #figma-desktop #pool-finishes .appearance-samples figcaption span { font-size:12px; line-height:22px; text-transform:uppercase; }
+  #figma-desktop #pool-finishes .appearance-samples figcaption strong { font-size:22px; line-height:32px; font-weight:400; }
+  #figma-desktop #pool-finishes .appearance-samples img { height:65px; }
+  #figma-desktop #pool-finishes .appearance-control h3 { font-size:24px; line-height:32px; margin:0 0 10px; }
+  #figma-desktop #pool-finishes .appearance-control>p { font-size:20px; line-height:26px; margin:0 0 20px; }
+  #figma-desktop #pool-finishes .finish-palette { gap:26px 10px; margin-top:40px; }
+  #figma-desktop #pool-finishes .finish-swatch { height:118px; font-size:16px; line-height:24px; gap:10px; }
+  #figma-desktop #pool-finishes .finish-swatch-image { width:70px; flex:0 0 70px; border:0; }
+  #figma-desktop #pool-finishes .finish-more { margin-top:30px; padding-top:16px; font-size:20px; }
+  #figma-desktop #pool-finishes .border-groups { gap:10px; }
+  #figma-desktop #pool-finishes .border-groups button { min-height:42px; font-size:16px; line-height:22px; }
+  #figma-desktop #pool-finishes #border-material-name { font-size:24px; line-height:32px; margin:24px 0 10px; }
+  #figma-desktop #pool-finishes #border-description { margin:0 0 20px; font-size:20px; line-height:28px; }
+  #figma-desktop #pool-finishes .border-samples { gap:20px 10px; font-size:16px; }
+  #figma-desktop #pool-finishes .border-swatch { align-items:flex-start; gap:10px; }
+  #figma-desktop #pool-finishes .border-swatch img { height:90px; border-radius:10px; }
+  #figma-desktop #pool-finishes .border-selection-info { font-size:14px; margin-top:25px; }
+  #figma-desktop #pool-finishes .appearance-capture { height:654px; min-height:654px; margin-top:41px; padding:100px 114px 100px 130px; grid-template-columns:702px 577px; gap:77px; border-radius:50px; }
+  #figma-desktop #pool-finishes .appearance-capture h3 { max-width:480px; font-size:42px; line-height:50px; margin:0 0 20px; }
+  #figma-desktop #pool-finishes .appearance-capture p { max-width:500px; font-size:20px; line-height:28px; margin:0; }
+  #figma-desktop #pool-finishes .appearance-capture-choice { font-size:16px; line-height:24px; padding:9px 15px; font-weight:400; margin:26px 0; border:1px solid #ffffff70; }
+  #figma-desktop #pool-finishes .appearance-capture-actions { gap:10px; margin-top:30px; }
+  #figma-desktop #pool-finishes .appearance-capture-actions button { width:346px; height:100px; min-height:100px; font-size:18px; line-height:26px; padding:20px 45px; }
+  #figma-desktop #pool-finishes .appearance-capture-shuttle img { width:577px; height:454px; border-radius:50px; }
+
+  #figma-desktop #pool-equipment { top:9728px; height:1732px; min-height:1732px; padding:218px 160px 0; background:#334cdb url('assets/265-96-imgMaskGroup-23716.svg') center top/1921px 1764px no-repeat; }
+  #figma-desktop #pool-equipment h2 { font-size:60px; line-height:70px; max-width:1320px; }
+  #figma-desktop #pool-equipment .equipment-scroll-controls { position:absolute; right:160px; top:276px; margin:0; }
+  #figma-desktop #pool-equipment .equipment-scroll-controls>div { display:flex; gap:10px; padding:10px; border-radius:100px; background:#ffffff1a; }
+  #figma-desktop #pool-equipment .equipment-scroll-controls button { width:62px; height:62px; font-size:30px; }
+  #figma-desktop #pool-equipment .equipment-cards { gap:20px; height:884px; margin-top:62px; scrollbar-width:none; }
+  #figma-desktop #pool-equipment .equipment-card { flex:0 0 520px; height:884px; min-height:884px; border-radius:50px; }
+  #figma-desktop #pool-equipment .equipment-image { margin:10px 10px 0; padding:0; border-radius:40px; overflow:hidden; }
+  #figma-desktop #pool-equipment .equipment-image img { width:500px; height:310px; border-radius:40px; }
+  #figma-desktop #pool-equipment .equipment-image>span { top:20px; left:30px; font-size:16px; line-height:24px; padding:8px 15px; }
+  #figma-desktop #pool-equipment .equipment-detail { padding:20px 40px 60px; }
+  #figma-desktop #pool-equipment h3 { font-size:32px; line-height:42px; margin:0 0 20px; }
+  #figma-desktop #pool-equipment .equipment-detail>p { font-size:20px; line-height:28px; margin:0 0 24px; }
+  #figma-desktop #pool-equipment .equipment-detail ul { list-style:none; padding:0; margin:0 0 28px; font-size:20px; line-height:28px; }
+  #figma-desktop #pool-equipment .equipment-detail li { position:relative; padding-left:30px; margin:0 0 20px; }
+  #figma-desktop #pool-equipment .equipment-detail li::before { content:'✓'; color:#334cdb; position:absolute; left:0; }
+  #figma-desktop #pool-equipment .equipment-add { height:100px; min-height:100px; padding:20px; border-radius:100px; color:#fff; background:#485dd9; box-shadow:inset 0 6px 20px #ffffff80; font-size:20px; text-align:center; }
+  #figma-desktop #pool-equipment .equipment-add[aria-pressed=true] { background:#dedede; box-shadow:none; color:#1c1c1c; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap { height:200px; min-height:200px; margin-top:123px; padding:40px 80px; border-radius:30px; background:linear-gradient(#0006,#0006),url('assets/265-96-img-8c1f3.webp') center/cover; position:relative; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap::before { content:''; position:absolute; inset:10px; border:1px solid #ffffff4d; border-radius:25px; pointer-events:none; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap p { font-size:24px; line-height:42px; text-transform:uppercase; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap>button { width:370px; height:100px; font-size:20px; box-shadow:inset 0 -5px 38px #ffffff1a; }
+
+  #figma-desktop .path-stage-desktop .path-stage-details { align-self:stretch; height:101px; flex-shrink:0; border-radius:100px; background:#485dd9; box-shadow:inset 0 6px 20px #ffffff80; font-size:20px; font-weight:700; }
+  #figma-desktop .path-stage-desktop .path-stage-body { padding:20px 40px 40px; }
+  #figma-desktop .path-stage-desktop .path-stage-body h3 { line-height:42px; font-weight:500; }
+  #figma-desktop .path-stage-desktop .path-stage-body>p { min-height:84px; margin-bottom:20px; color:#1c1c1c; }
+  #figma-desktop .path-stage-desktop .path-stage-result { padding-top:20px; }
+  #figma-desktop .path-stage-desktop .path-stage-result small { font-size:20px; line-height:28px; font-weight:500; }
+  #figma-desktop .path-stage-desktop .path-stage-result p { font-size:20px; line-height:28px; color:#999; }
+  #figma-desktop .team-departments-desktop { height:890px; background:transparent; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs { width:1340px; margin:0 auto; gap:10px; justify-content:stretch; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button { min-width:260px; height:98px; font-size:16px; line-height:24px; font-weight:400; padding:15px 38px 15px 65px; border-radius:20px; position:relative; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::before { content:'✓'; position:absolute; left:20px; top:29px; width:40px; height:40px; line-height:40px; border:1px solid #ffffff70; border-radius:50%; color:#fff; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true] { background:#ffffff1a; color:#fff; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true]::before { background:#fff; color:#334cdb; }
+  #figma-desktop .team-departments-desktop .team-departments-summary { position:absolute; top:812px; height:66px; width:1300px; margin:0; }
+  #figma-desktop .team-departments-desktop .team-departments-summary strong { font-size:18px; }
+  #figma-desktop .team-departments-desktop .team-departments-summary p { font-size:15px; }
+  #figma-desktop .team-departments-desktop .team-departments-viewport { margin-top:40px; width:1760px; }
+  #figma-desktop .team-departments-desktop .team-departments-grid { transform:translateX(calc(-460px * var(--team-page,0))); }
+  #figma-desktop .team-departments-desktop .team-person { flex:0 0 440px; width:440px; height:660px; border-radius:40px; }
+  #figma-desktop .team-departments-desktop .team-person>div { left:50px; right:30px; bottom:50px; }
+  #figma-desktop .team-departments-desktop .team-person h3 { font-size:24px; line-height:32px; font-weight:400; }
+  #figma-desktop .team-departments-desktop .team-person p { font-size:18px; line-height:26px; }
+  #figma-desktop .team-departments-desktop .team-person small { font-size:16px; line-height:24px; }
+  #figma-desktop .team-departments-desktop .team-departments-controls { position:absolute; right:0; bottom:0; }
+}
+
+#pool-finishes .finish-swatch[aria-pressed=true] .finish-swatch-image { position:relative; outline:0; box-shadow:0 8px 14px #334cdb20; }
+#pool-finishes .finish-swatch[aria-pressed=true] .finish-swatch-image::after { content:'✓'; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:30px; height:30px; border-radius:50%; background:#fff; color:#42aaff; line-height:30px; text-align:center; font-size:18px; }
+#pool-finishes .appearance-color-sample { border-radius:10px; overflow:hidden; }
+@media (min-width:1200px) {
+  #figma-desktop #pool-finishes { background:transparent url('assets/258-19-imgGroup1-4fcce.svg') 672px 0/575px 480px no-repeat; }
+  #figma-desktop #pool-finishes .appearance-capture { position:relative; isolation:isolate; }
+  #figma-desktop #pool-finishes .appearance-capture::before { content:''; position:absolute; z-index:-1; width:575px; height:480px; left:550px; top:90px; background:url('assets/258-19-imgGroup2-afe63.svg') center/contain no-repeat; pointer-events:none; }
+  #figma-desktop .franmer-reviews-desktop { background:#334cdb url('assets/figma-reviews-337e0.svg') center/100% 100% no-repeat; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-texts { position:relative; isolation:isolate; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-texts::before { content:''; position:absolute; z-index:-1; left:135px; top:-138px; width:575px; height:480px; background:url('assets/figma-reviews-11219.svg') center/contain no-repeat; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button { position:relative; text-align:left; padding-left:97px; font-weight:600; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button::before { content:''; position:absolute; left:30px; top:14px; width:52px; height:52px; background:url('assets/figma-reviews-e5a47.svg') center/contain no-repeat; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button[data-review-tab=otzovik]::before { background-image:url('assets/figma-reviews-a14d3.svg'); }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button::after { content:''; position:absolute; right:35px; top:25px; width:30px; height:30px; background:url('assets/figma-reviews-ba574.svg') center/contain no-repeat; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button[aria-selected=true]::after { background-image:url('assets/374-330-img-68d0e.svg'); }
+}
+
+/* Preserve Figma's image-fill transforms without changing photo proportions. */
+@media (min-width:1200px) {
+  #figma-desktop .quiz-options[data-question=purpose] .quiz-choice-media img {
+    position:absolute;
+    inset:auto;
+    width:var(--quiz-photo-width);
+    height:auto;
+    left:var(--quiz-photo-left);
+    top:var(--quiz-photo-top);
+    transform:none;
+  }
+  #figma-desktop .quiz-options[data-question=purpose] .quiz-choice:has(input[value=family]) {
+    --quiz-photo-width:121.941%;
+    --quiz-photo-left:-15.733%;
+    --quiz-photo-top:-29.278%;
+  }
+  #figma-desktop .quiz-options[data-question=purpose] .quiz-choice:has(input[value=sport]) {
+    --quiz-photo-width:107.991%;
+    --quiz-photo-left:.0085%;
+    --quiz-photo-top:-7.667%;
+  }
+  #figma-desktop .quiz-options[data-question=purpose] .quiz-choice:has(input[value=spa]) {
+    --quiz-photo-width:104.833%;
+    --quiz-photo-left:-4.814%;
+    --quiz-photo-top:-27.333%;
+  }
+  #figma-desktop .quiz-options[data-question=purpose] .quiz-choice:has(input[value=unknown]) {
+    --quiz-photo-width:125.078%;
+    --quiz-photo-left:-25%;
+    --quiz-photo-top:-31.884%;
+  }
+  #figma-desktop #popular-pools .popular-selection {
+    background:#fff url('assets/179-112-imgGroup1-301e1.svg') 579px 57px/575px 480px no-repeat;
+  }
+}
+#popular-pools .popular-contact-channels>div {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+#popular-pools .popular-contact-channels label { position:relative; }
+#popular-pools .popular-contact-channels input { position:absolute; opacity:0; width:1px; height:1px; }
+#popular-pools .popular-contact-channels label:has(input:focus-visible) { outline:2px solid #fff; outline-offset:3px; }
+#popular-pools .popular-contact-channels span { display:flex; align-items:center; justify-content:center; gap:8px; }
+#popular-pools .popular-contact-channels span::after { content:''; display:block; width:16px; height:18px; background:center/contain no-repeat; }
+#popular-pools .popular-contact-channels input[value="СМС"]+span::after { background-image:url('assets/179-112-img1-7a7bf.svg'); }
+#popular-pools .popular-contact-channels input[value="MAX"]+span::after { background-image:url('assets/179-112-imgVector2-ff356.svg'); }
+#popular-pools .popular-contact-channels input[value="Telegram"]+span::after { background-image:url('assets/179-112-img2-4d97e.svg'); }
+
+@media (max-width:1199px) {
+  .franmer-site-quiz .quiz-choice { min-height:180px; }
+  .franmer-site-quiz .quiz-choice-text { left:18px; right:55px; bottom:18px; }
+  .franmer-site-quiz .quiz-choice-text strong { font-size:16px; line-height:22px; }
+  .franmer-site-quiz .quiz-choice-text small { font-size:13px; line-height:19px; }
+  .franmer-site-quiz .quiz-choice input { width:30px; height:30px; right:15px; bottom:18px; }
+  .franmer-site-quiz .quiz-bonus.quiz-bonus-header { padding:24px; border-radius:24px; }
+  .franmer-site-quiz .quiz-board-heading { font-size:16px; line-height:24px; }
+  .franmer-site-quiz .quiz-board-tiles { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .franmer-site-quiz .quiz-project-board .quiz-board-tile { height:180px; }
+  .franmer-site-quiz .quiz-board-caption { left:16px; bottom:16px; }
+  .franmer-site-quiz .quiz-board-caption strong { font-size:16px!important; line-height:22px; }
+  .franmer-site-quiz .quiz-board-caption small { font-size:12px; line-height:18px; }
+  .path-stage-details,.equipment-add { border-radius:100px; background:#485dd9; color:#fff; box-shadow:inset 0 6px 20px #ffffff80; padding:17px 22px; align-self:stretch; text-align:center; }
+  .path-stage-result p { color:#999; }
+}
+@media (max-width:600px) {
+  body :is(dialog,#lead-dialog) { border-radius:26px; max-height:calc(100dvh - 24px); }
+  body :is(#materials-dialog,#popular-dialog,#popular-inclusions-dialog,.case-breakdown-dialog,.kamar-info-dialog,.hero-prime,.franmer-proof-dialog,#quiz-terms) { padding:26px 20px; }
+  body :is(dialog,#lead-dialog) :is(.lead-form,.path-dialog-content) { padding:30px 20px; }
+  body :is(dialog,#lead-dialog) h2 { font-size:27px; padding-right:26px; }
+  body :is(dialog,#lead-dialog) .quiz-lead-grid { grid-template-columns:1fr; }
+  .franmer-site-quiz .quiz-options { grid-template-columns:1fr; }
+  .franmer-site-quiz .quiz-choice { height:190px; min-height:190px; }
+  .franmer-site-quiz .quiz-choice-text strong { font-size:18px; line-height:26px; }
+  .franmer-site-quiz .quiz-choice-text small { font-size:14px; line-height:20px; }
+  .franmer-site-quiz .quiz-board-tiles { grid-template-columns:1fr; }
+}
+
+@media (min-width:1200px) {
+  #figma-desktop [data-node-id="468:1194"],
+  #figma-desktop [data-node-id="468:1201"],
+  #figma-desktop [data-node-id="468:1208"],
+  #figma-desktop [data-node-id="468:1216"] { display:none; }
+  #figma-desktop .team-departments-desktop { top:23848px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button { height:80px; text-transform:uppercase; font-weight:700; letter-spacing:.64px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::before { top:25px; width:30px; height:30px; line-height:30px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true] { background:#eee; color:#1c1c1c; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true]::before { background:#334cdb; color:#fff; }
+  #figma-desktop .team-departments-desktop .team-departments-summary { width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  #figma-desktop .team-departments-desktop .team-departments-viewport { margin-top:50px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-texts h2 { margin:0 auto; max-width:1120px; text-align:center; font:600 60px/70px Manrope,Arial,sans-serif; letter-spacing:-1.2px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-stories h2 { margin:0 auto; font:600 60px/70px Manrope,Arial,sans-serif; letter-spacing:-1.2px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-tabs button { font-size:24px; line-height:32px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-cards h3 { margin:30px 0 15px; font-size:32px; line-height:42px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-cards p { font-size:20px; line-height:28px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-cards article:has(a) { height:auto; min-height:470px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-cards article:has(a)>small { position:static; order:3; margin-top:20px; font-size:16px; }
+  #figma-desktop .franmer-reviews-desktop .franmer-review-cards article:has(a)>a { order:4; margin-top:20px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs { scrollbar-width:none; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs::-webkit-scrollbar { display:none; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button { flex:0 0 260px; width:260px; white-space:normal; text-align:left; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::after { content:''; position:absolute; right:14px; bottom:12px; width:18px; height:18px; background:url('assets/432-83-imgInfoFill-e22c7.svg') center/contain no-repeat; }
+
+}
+
+/* Interactive states share the native Figma geometry. */
+#pool-finishes .appearance-color-control:has(.finish-more[open]) > .finish-palette { display:none; }
+#pool-finishes .finish-more[open] #finish-extra-palette { max-height:580px; margin-top:20px; overflow-y:auto; overscroll-behavior:contain; padding:8px 6px 16px; }
+#pool-finishes .finish-more summary { cursor:pointer; }
+.gydronix-parameter-screen { position:absolute; z-index:2; left:151px; top:37px; width:350px; height:747px; border-radius:34px; object-fit:fill; pointer-events:none; }
+.gydronix-parameter-screen[hidden] { display:none; }
+.path-stage-desktop-viewport,.team-departments-viewport,.showroom-loop-viewport,.showroom-loop-desktop { overflow-x:auto!important; overflow-y:hidden!important; overscroll-behavior-x:contain; scrollbar-width:none; scroll-snap-type:x proximity; }
+.path-stage-desktop-rail,.team-departments-desktop .team-departments-grid,.showroom-loop-track { transform:none!important; transition:none!important; }
+.path-stage-card,.team-person,.showroom-loop-card { scroll-snap-align:start; }
+.showroom-loop-viewport .showroom-loop-track { width:max-content; }
+.showroom-loop-viewport figure { flex-basis:calc(100vw - 32px); width:calc(100vw - 32px); }
+@media (min-width:1200px) {
+  #figma-desktop #pool-finishes .appearance-capture-shuttle img { height:auto; aspect-ratio:auto; object-fit:contain; }
+  #figma-desktop #pool-equipment { top:9850px; height:1610px; min-height:1610px; padding-top:96px; background-position:center -154px; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap { overflow:hidden; isolation:isolate; background:#1b1b1b; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap::after { content:''; position:absolute; inset:-20px; z-index:-2; background:linear-gradient(#0005,#0005),url('assets/265-96-img-8c1f3.webp') center 65%/cover no-repeat; filter:blur(14px); }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap::before { z-index:-1; background:url('assets/265-96-imgVector2-4c770.svg') center/cover no-repeat; }
+  #figma-desktop [data-node-id="326:274"] { top:16096px; }
+  #figma-desktop .team-departments-desktop { padding-top:8px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs { margin-left:123px; overflow:visible; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button { height:80px; min-width:260px; padding:12px 28px 12px 65px; font-weight:700; text-transform:uppercase; border:1.7px solid #ffffff40; background:transparent; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::before { top:24px; width:30px; height:30px; line-height:30px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true] { background:#eee; color:#1c1c1c; border-color:transparent; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true]::before { color:#fff; background:#334cdb; }
+  #figma-desktop .team-departments-desktop .team-departments-viewport { margin-top:50px; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::after { content:'i'; position:absolute; right:13px; bottom:13px; width:18px; height:18px; border-radius:50%; background:#fff; color:#334cdb; font:700 13px/18px Georgia,serif; text-transform:none; }
+  #figma-desktop .kamar-info-desktop-trigger { top:22303px; font-size:20px; line-height:28px; font-weight:600; }
+  #figma-desktop :is([data-node-id="447:517"],[data-node-id="447:521"],[data-node-id="448:627"],[data-node-id="448:631"],[data-node-id="448:663"],[data-node-id="448:667"]) { display:none!important; }
+  #figma-desktop .case-gallery-controls { left:30px; bottom:30px; gap:8px; }
+  #figma-desktop .case-gallery-controls button { width:45px; height:45px; font-size:22px; }
+  #figma-desktop .case-gallery-controls span { font-size:14px; }
+  #figma-desktop .showroom-loop-desktop { left:0; width:1920px; padding:0 160px; }
+}
+@media (min-width:1200px) {
+  #figma-desktop [data-node-id="326:276"] { display:block; position:absolute; left:0; top:60px; width:1920px; height:0; }
+  #figma-desktop [data-node-id="326:274"] { top:16036px; }
+}
+
+/* Final comparison against the complete Figma page, 2026-11-09. */
+@media (min-width:1200px) {
+  #figma-desktop .site-catalog { background:#fff url('assets/141-101-imgGroup1-309bb.svg') 132px 756px/662px 552px no-repeat; }
+  #figma-desktop .site-catalog-products { width:1180px; }
+  #figma-desktop .site-catalog-controls { width:1020px; }
+  #figma-desktop #popular-pools .popular-grid,
+  #figma-desktop #pool-equipment .equipment-cards,
+  #figma-desktop .path-stage-desktop-viewport { width:1760px; }
+  #figma-desktop #pool-equipment .equipment-scroll-controls { top:154px; }
+  #figma-desktop #pool-equipment h2 { max-width:1320px; }
+  #figma-desktop #pool-equipment .equipment-chosen-wrap>button { background:#485dd9; color:#fff; box-shadow:inset 0 6px 20px #ffffff80; }
+  #figma-desktop #popular-pools .popular-scroll-controls>div { display:flex; gap:10px; padding:10px; border-radius:100px; background:#ffffff26; }
+  #figma-desktop #popular-pools .popular-scroll-controls button { width:62px; height:62px; font-size:30px; background:#1c1c1c; color:#fff; }
+  #figma-desktop #popular-pools .popular-scroll-controls button:disabled { background:#fff; color:#aaa; }
+  #figma-desktop #pool-finishes .appearance-stone-control { background:#1c1c1c url('assets/258-19-imgGroup2-afe63.svg') center 260px/575px 480px no-repeat; }
+  #figma-desktop [data-node-id="374:319"] { z-index:2; pointer-events:none; }
+  #figma-desktop [data-node-id="431:68"]::before { content:''; position:absolute; left:-80px; top:21460px; width:720px; height:600px; background:url('assets/362-200-imgGroup1-cff58.svg') center/contain no-repeat; pointer-events:none; }
+  #figma-desktop [data-node-id="326:276"] { isolation:isolate; }
+  #figma-desktop [data-node-id="326:276"]::before { content:''; position:absolute; left:0; top:15866px; width:1920px; height:990px; border-radius:60px 60px 0 0; background:#f6f6f6; z-index:-1; pointer-events:none; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button::before { background:#fff; color:#aaa; border-color:#fff; }
+  #figma-desktop .team-departments-desktop .team-departments-tabs button[aria-selected=true]::before { background:#334cdb; color:#fff; border-color:transparent; }
+  #figma-desktop .team-departments-desktop .team-departments-controls { bottom:32px; }
+  #figma-desktop [data-node-id="473:1274"] { display:none; }
+  #figma-desktop .franmer-reviews-desktop .franmer-stories h2 { max-width:1400px; }
+  .franmer-slider-progress { appearance:none; -webkit-appearance:none; position:absolute; display:block; width:1600px; height:13px; margin:0; padding:0; border:0; border-radius:70px; background:#fff; cursor:pointer; z-index:9; }
+  .franmer-slider-progress::-webkit-slider-thumb { appearance:none; -webkit-appearance:none; width:264px; height:13px; border:0; border-radius:70px; background:#1c1c1c; }
+  .franmer-slider-progress::-moz-range-thumb { width:264px; height:13px; border:0; border-radius:70px; background:#1c1c1c; }
+  .franmer-slider-progress:focus-visible { outline:3px solid #92a1ff; outline-offset:5px; }
+  .franmer-slider-progress:disabled { opacity:.5; cursor:default; }
+  .franmer-slider-progress-equipment { left:160px; top:1228px; }
+  .franmer-slider-progress-process { left:160px; top:21436px; background:#fff; }
+  .franmer-slider-progress-team { left:0; top:841px; }
+}
+
+@media (max-width:1199px) { .franmer-desktop-break { display:none; } }
+
+@media (min-width:1200px) { #figma-desktop #pool-equipment .equipment-image { flex:0 0 310px; height:310px; } #figma-desktop #pool-equipment .equipment-detail { min-height:0; padding-bottom:40px; } }

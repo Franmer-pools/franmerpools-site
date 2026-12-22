@@ -1,0 +1,176 @@
+/* Corrections requested on 11 November. Shared rules cover inline and modal forms. */
+body { --franmer-validation-color: #b52268; }
+body :is(.quiz-unified-form,.popular-capture-form,.desktop-nearby-form,.installed-form,.project-nearby-card) {
+  --franmer-validation-color: #ffd1dc;
+}
+body .mobile-nearby-dialog .installed-form { --franmer-validation-color: #b52268; }
+body :is(.quiz-error,#form-status) { color:var(--franmer-validation-color)!important; }
+body form .franmer-lead-status:not(:empty){color:var(--franmer-validation-color)!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;min-height:0!important;font-weight:500!important}
+body .franmer-review-enlarge{background:transparent!important;box-shadow:none!important}
+body [data-node-id="459:1008"],body .mobile-footer-brand img{background:transparent;border-radius:0;box-shadow:none}
+body form :is(input,textarea,select).is-invalid:not([type=radio]):not([type=checkbox]){border:2px solid #e74f63!important;outline:0!important;box-shadow:0 0 0 1px #e74f6333!important}
+body form input[type=checkbox].is-invalid{border:2px solid #e74f63!important;outline:2px solid #e74f63!important;outline-offset:1px;box-shadow:none!important}
+body form input[type=radio].is-invalid+span{border-color:#e74f63!important;box-shadow:inset 0 0 0 1px #e74f63!important}
+body form input[type=radio].is-invalid{outline:none!important;box-shadow:none!important}
+body form label:has(input[type=radio].is-invalid){box-shadow:inset 0 0 0 2px #e74f63!important;border-radius:30px}
+.consent-error-bounce{animation:consent-error-bounce .4s ease 1}
+@keyframes consent-error-bounce{0%,100%{translate:0 0}35%{translate:0 -5px}65%{translate:0 2px}}
+@media(prefers-reduced-motion:reduce){.consent-error-bounce{animation:none}}
+body .team-departments-tabs [role=tab]{padding-right:42px!important;padding-left:13px!important}
+body .team-departments .team-departments-tabs .team-department-info{top:auto!important;bottom:8px!important;right:9px!important;translate:none!important;transform:none!important;background:#ffffff!important;color:#3449d4!important;border:1px solid #cad2ff!important;box-shadow:none!important}
+body .team-department-option:has([aria-selected=true]) .team-department-info{background:#202020!important;color:#fff!important;border-color:#202020!important}
+body :is(#project-map-reset,.project-map-desktop-filters button,.project-filter-reset)::after{display:none!important}
+body .project-map-reset{display:flex!important;align-items:center;justify-content:center;gap:12px!important}
+body .project-map-reset .reset-label{position:relative;display:inline!important;width:auto!important;height:auto!important;background:none!important}
+body .project-map-reset .reset-label::after{content:'';position:absolute;bottom:-3px;height:1px;left:0;right:0;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+body .project-map-reset:is(:hover,:focus-visible) .reset-label::after{transform:scaleX(1)}
+body .project-map-reset i{position:static!important;display:block!important;flex:0 0 16px;width:16px!important;height:16px!important;margin:0!important}
+body .review-extra-author{font-size:20px!important;line-height:1.25!important;font-weight:700!important;margin:12px 0 8px!important}
+body .review-extra-meta{display:flex;align-items:center;justify-content:space-between;gap:12px}
+body .review-screenshot-card>p{margin:8px 0 0!important;line-height:1.45!important}
+body .franmer-proof-dialog[data-kind=reviews] h2{text-align:center!important;font-size:clamp(30px,3.2vw,54px)!important;line-height:1.18!important}
+body .case-card [data-case]{margin-top:28px!important}
+body .case-project-button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 60px;
+  border:0;
+  border-radius:100px;
+  background:#3750d7;
+  color:#fff;
+  font:700 20px/1.2 Manrope,Arial,sans-serif!important;
+  box-shadow:inset 0 6px 20px rgba(255,255,255,.5);
+  cursor:pointer;
+  transition:outline-color .2s ease;
+}
+body .case-project-label {display:block;font:inherit!important;}
+body .case-project-arrow {
+  position:absolute;
+  right:34px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:30px!important;
+  line-height:1!important;
+}
+body :is(.case-project-button,.case-card [data-case]):is(:hover,:focus-visible) {
+  outline:2px solid #aebaff!important;
+  outline-offset:3px;
+  filter:none!important;
+  box-shadow:inset 0 6px 20px rgba(255,255,255,.5)!important;
+}
+body .case-card [data-case] {display:flex;align-items:center;justify-content:center;line-height:1.2;}
+body .review-screenshot-card>.franmer-review-enlarge,
+body :is(dialog,#lead-dialog).franmer-proof-dialog[data-kind=reviews] .review-screenshot-card>.franmer-review-enlarge {
+  margin:24px 0 0!important;
+  padding-top:0!important;
+}
+@media(min-width:1200px){
+  #figma-desktop .franmer-offers-desktop .promo-card:first-child h3 .winter-reduction{display:block}
+  #figma-desktop .desktop-nearby-form>button[type=submit]{font-size:18px!important;line-height:1.2!important}
+  #figma-desktop .desktop-nearby-form:has(.franmer-lead-status:not(:empty)) .desktop-nearby-consent{translate:0 -12px!important}
+  #figma-desktop .desktop-nearby-form .franmer-lead-status{translate:0 -24px!important;font-size:13px!important;line-height:17px!important}
+  #figma-desktop .franmer-slider-progress-process{top:19265px!important}
+  #figma-desktop [data-node-id="459:1020"]{left:650.602px!important;top:31186px!important;width:48px!important;height:19.2px!important}
+  #figma-desktop [data-node-id="459:1019"]{left:713px!important;top:31186px!important}
+}
+@media(max-width:1199px){
+ body .franmer-proof-dialog[data-kind=reviews] h2{font-size:24px!important}
+ body .review-extra-author{font-size:18px!important}
+ body .mobile-nearby-trigger{font-size:16px!important;line-height:1.2!important}
+}
+@media(max-width:1199px) and (max-height:640px){
+ body .franmer-proof-dialog[data-kind=reviews] h2{font-size:20px!important}
+ body .franmer-proof-dialog[data-kind=reviews] .hero-review-design{padding-top:48px!important}
+ body .franmer-proof-dialog[data-kind=reviews] .yandex-review-card>p{font-size:13px!important;line-height:1.35!important}
+ body .franmer-proof-dialog[data-kind=reviews] .yandex-review-card{overflow-y:auto!important}
+ body .franmer-proof-dialog[data-kind=reviews] .yandex-review-card>.franmer-review-enlarge,
+ body .franmer-proof-dialog[data-kind=reviews] .yandex-review-card>div:last-child:not(.yandex-review-meta){min-height:150px!important;flex:0 0 150px!important}
+}
+
+body .franmer-proof-dialog[data-kind=reviews] #hero-reviews-title{margin-inline:auto!important;text-align:center!important;}
+body .franmer-footer-credit-link{display:contents;cursor:pointer;}
+
+/* The compact-pool promotion has no percentage badge. */
+#app .compact-stat,
+#figma-desktop [data-node-id="213:72"] {
+  display: none !important;
+}
+
+#app #shuttle .section-head h2,
+#figma-desktop [data-node-id="303:29"] {
+  color: #334cdb;
+}
+
+#app #shuttle .section-head .eyebrow {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  #figma-desktop [data-node-id="303:29"] {
+    width: 1500px;
+    line-height: 70px;
+    white-space: normal;
+  }
+}
+
+/* All department choices stay visible on a small screen. */
+@media (max-width:1199px) {
+  body #app .team-departments-tabs {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    width:100%!important;
+    max-width:100%;
+    margin:0;
+    padding:0;
+    overflow:visible;
+  }
+  body #app .team-department-option { min-width:0; }
+  body #app .team-department-option:last-child { grid-column:1 / -1; }
+  body #app .team-departments-tabs [role=tab] {
+    width:100%;
+    height:88px;
+    min-width:0;
+    justify-content:center;
+    flex-direction:column;
+    gap:7px;
+    padding:10px 7px 14px!important;
+    border-radius:18px;
+    font-size:14px;
+    line-height:1.2;
+    text-align:center;
+    white-space:normal;
+  }
+  body #app .team-department-option:last-child [role=tab] {
+    height:60px;
+    flex-direction:row;
+  }
+  body #app .team-departments-tabs .team-department-info {
+    right:7px!important;
+    top:8px!important;
+    bottom:auto!important;
+    min-width:24px!important;
+    width:24px!important;
+    height:24px!important;
+  }
+  body #app .team-department-option:last-child .team-department-info { top:18px!important; }
+  body #app .team-departments-tabs .franmer-check {
+    width:22px;
+    height:22px;
+    flex:0 0 22px;
+  }
+}
+body :is(#figma-desktop,#app) img[src*="project-leads-originals66"] {
+  object-position:50% 0%!important;
+}
+
+/* Keep the agency credit in the footer flow directly below the privacy link. */
+body .franmer-footer-policy-group { display:flex; flex-direction:column; align-items:flex-start; gap:16px; }
+body .franmer-footer-credit-link.franmer-footer-credit-below-policy { display:inline-flex; width:max-content; max-width:100%; color:#fff; text-decoration:none; }
+body .franmer-footer-credit-below-policy .franmer-footer-credit-content { position:static!important; inset:auto!important; display:flex!important; align-items:center; gap:12px; width:auto!important; height:auto!important; opacity:1!important; overflow:visible; font:16px/1.4 Manrope,Arial,sans-serif; }
+body .franmer-footer-credit-below-policy .franmer-footer-credit-content img { position:static; width:59px; height:22px; max-width:none; opacity:1; }
+body .franmer-footer-credit-below-policy .franmer-footer-credit-content span { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+body .franmer-footer-credit-below-policy:focus-visible { outline:2px solid white; outline-offset:5px; border-radius:3px; }
+@media(min-width:1200px) { #figma-desktop .franmer-desktop-legal { align-items:flex-start; } }
+@media(max-width:1199px) { body #app .footer .franmer-footer-credit-content { font-size:13px; } body #app .footer .franmer-footer-policy-group { gap:14px; } }

@@ -1,0 +1,99 @@
+@media (min-width:1200px) {
+  .franmer-desktop-drag-rail {
+    cursor:grab;
+    touch-action:pan-x pan-y;
+  }
+  .franmer-desktop-drag-rail img {
+    -webkit-user-drag:none;
+    user-select:none;
+  }
+  .franmer-desktop-drag-rail.is-desktop-rail-dragging {
+    scroll-behavior:auto!important;
+    scroll-snap-type:none!important;
+    cursor:grabbing;
+    user-select:none;
+  }
+  .franmer-desktop-drag-rail.is-desktop-rail-dragging * {
+    cursor:grabbing!important;
+    user-select:none;
+  }
+  .desktop-carousel-controls {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    z-index:12;
+  }
+  .desktop-carousel-controls[hidden] {
+    display:none;
+  }
+  body .desktop-carousel-button {
+    display:grid;
+    place-items:center;
+    flex:0 0 62px;
+    width:62px;
+    height:62px;
+    padding:0;
+    border:1px solid #ffffff80;
+    border-radius:50%;
+    color:#fff;
+    background:#1c1c1c;
+    box-shadow:0 3px 12px #0002;
+    font:400 36px/1 Arial,sans-serif;
+    cursor:pointer;
+  }
+  body .desktop-carousel-button:disabled {
+    color:#a5a5ad;
+    background:#fff;
+    cursor:default;
+  }
+  body .desktop-carousel-button:focus-visible,
+  .franmer-desktop-drag-rail:focus-visible {
+    outline:3px solid #91caff;
+    outline-offset:4px;
+  }
+  #figma-desktop .desktop-carousel-gallery {
+    position:absolute;
+    inset:50% 160px auto;
+    justify-content:space-between;
+    transform:translateY(-50%);
+    pointer-events:none;
+  }
+  .desktop-carousel-gallery button {
+    pointer-events:auto;
+  }
+  #figma-desktop .site-catalog-controls.desktop-carousel-catalog {
+    gap:16px;
+    min-height:62px;
+    margin-top:20px;
+  }
+  .desktop-carousel-catalog .site-catalog-scrollbar {
+    flex:1;
+    min-width:0;
+  }
+  #figma-desktop .desktop-carousel-stories {
+    position:absolute;
+    right:160px;
+    top:1025px;
+  }
+  #figma-desktop .desktop-carousel-reviews {
+    position:absolute;
+    right:160px;
+    top:190px;
+  }
+  #figma-desktop :is(#popular-grid,.franmer-story-rail,.franmer-review-cards).franmer-desktop-drag-rail::-webkit-scrollbar {
+    display:block;
+    height:10px;
+  }
+  #figma-desktop :is(#popular-grid,.franmer-story-rail,.franmer-review-cards).franmer-desktop-drag-rail::-webkit-scrollbar-track {
+    background:#ffffff60;
+    border-radius:20px;
+  }
+  #figma-desktop :is(#popular-grid,.franmer-story-rail,.franmer-review-cards).franmer-desktop-drag-rail::-webkit-scrollbar-thumb {
+    background:#1c1c1c;
+    border-radius:20px;
+  }
+  #figma-desktop :is(#popular-grid,.franmer-story-rail,.franmer-review-cards).franmer-desktop-drag-rail {
+    scrollbar-width:thin;
+    scrollbar-color:#1c1c1c #ffffff60;
+  }
+}
