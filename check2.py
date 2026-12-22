@@ -11,7 +11,7 @@ EXTRACT='''() => {
  const root=document.getElementById('app'); const out=[]; const seen=new Set();
  root.querySelectorAll('h1,h2,h3,h4,p,li').forEach(el=>{
    if(el.closest('form,dialog,[hidden],button,.fr-seo,nav,footer,script,style')) return;
-   const tag=el.tagName.toLowerCase(); let txt=(el.innerText||'').replace(/\\s+/g,' ').trim();
+   const tag=el.tagName.toLowerCase(); const parts=[];const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){if(!n.parentElement.closest('button,[hidden],[aria-hidden="true"]'))parts.push(n.nodeValue)} let txt=parts.join(' ').replace(/\\s+/g,' ').replace(/\\s+([,.!?:;»)%])/g,'$1').replace(/([«(])\\s+/g,'$1').trim();
    if(!txt||txt.length<3||seen.has(tag+txt)) return;
    if(tag!=='li' && el.closest('li')) return;
    if(['p','li'].includes(tag) && el.querySelector('h1,h2,h3,h4,p')) return;
