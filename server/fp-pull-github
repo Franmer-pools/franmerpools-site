@@ -1,0 +1,45 @@
+#!/bin/bash
+# FRANMER fp-pull (GitHub). Раз в 10 минут смотрит последний коммит ветки main
+# в публичном GitHub Franmer-pools/franmerpools-site. Если он новый: скачивает архив,
+# проверяет, что в нём есть index.html, 404.html и не меньше 150 страниц,
+# раскладывает в /var/www/franmerpools.<номер> и переключает ссылку.
+# После переключения проверяет главную; если она не открылась, сам возвращает прошлую версию.
+# nginx, лендинг /lp/, /css/, /js/, домен и сертификат не трогает.
+set -u
+REPO=Franmer-pools/franmerpools-site; BR=main
+API=${FP_API:-https://api.github.com}; CL=${FP_CODELOAD:-https://codeload.github.com}
+CHK=${FP_CHK:-https://franmerpools.ru}; RES=${FP_RESOLVE-franmerpools.ru:443:127.0.0.1}
+WWW=${FP_WWW:-/var/www}
+W=${FP_W:-/var/lib/franmer-fp}; ST=$W/status.txt
+say(){ echo "$(date -u +%FT%TZ) $*" >> $ST; }
+code(){ curl -s -o /dev/null -w '%{http_code}' --max-time 20 ${RES:+--resolve $RES} "$CHK$1"; }
+exec 9>$W/lock; flock -n 9 || exit 0
+SHA=$(curl -fsS --max-time 30 -H 'Accept: application/vnd.github.sha' "$API/repos/$REPO/commits/$BR") || { say "pull: GitHub не ответил"; exit 1; }
+echo "$SHA" | grep -qE '^[0-9a-f]{40}$' || { say "pull: GitHub ответил не то"; exit 1; }
+[ "$SHA" = "$(cat $W/commit 2>/dev/null)" ] && exit 0
+[ "$SHA" = "$(cat $W/bad 2>/dev/null)" ] && exit 0
+FREE=$(df -Pm $WWW | awk 'NR==2{print $4}')
+[ "${FREE:-0}" -ge 1200 ] || { say "pull: мало места на диске (${FREE} МБ)"; exit 1; }
+rm -f $W/gh.tgz
+curl -fsSL --max-time 900 --retry 3 -o $W/gh.tgz "$CL/$REPO/tar.gz/$SHA" || { rm -f $W/gh.tgz; say "pull: архив с GitHub не скачался"; exit 1; }
+V=$(cat $W/version 2>/dev/null || echo 0)
+for d in $WWW/franmerpools.[0-9]*; do x=${d##*.}; [[ "$x" =~ ^[0-9]+$ ]] && [ "$x" -gt "$V" ] && V=$x; done
+V=$((V+1)); D=$WWW/franmerpools.$V
+rm -rf $D.t; mkdir -p $D.t
+tar -C $D.t -xzf $W/gh.tgz --strip-components=1 || { rm -rf $D.t $W/gh.tgz; say "pull: архив не распаковался"; exit 1; }
+rm -f $W/gh.tgz
+find $D.t -mindepth 1 -name '.*' -prune -exec rm -rf {} +
+rm -rf $D.t/Dockerfile $D.t/deploy $D.t/README.md $D.t/CLAUDE.md
+n=$(find $D.t -name '*.html' | wc -l)
+[ -f $D.t/index.html ] && [ -f $D.t/404.html ] && [ "$n" -ge 150 ] || { rm -rf $D.t; echo $SHA > $W/bad; say "pull: в архиве не хватает страниц ($n)"; exit 1; }
+chmod -R a+rX $D.t; rm -rf $D; mv $D.t $D
+OLD=$(readlink -f $WWW/franmerpools)
+ln -sfn $D $WWW/franmerpools.new && mv -Tf $WWW/franmerpools.new $WWW/franmerpools
+sleep 2
+if [ "$(code /)" != 200 ]; then
+  ln -sfn $OLD $WWW/franmerpools.new && mv -Tf $WWW/franmerpools.new $WWW/franmerpools
+  rm -rf $D; echo $SHA > $W/bad; say "pull: после выкладки ${SHA:0:7} главная не открылась, вернул прошлую версию"; exit 1
+fi
+echo $V > $W/version; echo $SHA > $W/commit
+ls -1d $WWW/franmerpools.[0-9]* 2>/dev/null | sort -t. -k2 -n | head -n -2 | xargs -r rm -rf
+say "pull: выложена версия $V из GitHub ${SHA:0:7}, $n страниц"
