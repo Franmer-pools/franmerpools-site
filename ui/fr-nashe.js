@@ -22,8 +22,13 @@
  addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
  var n=0,iv=setInterval(function(){place();if(++n>20)clearInterval(iv)},250);place();
  /* блоки «коротко» и «вопросы»: на компьютере после лендинга, на телефоне перед подвалом */
+ var FT=33199,shift=0;
+ function fitShell(){var sh=document.getElementById('figma-desktop-shell'),c=document.getElementById('figma-desktop');if(!sh||!c||!shift)return;var sc=innerWidth/1920;c.style.height=(33638+shift)+'px';sh.style.height=((33638+shift)*sc)+'px'}
  function moveSeo(){var s=document.querySelector('.fr-seo');if(!s)return;
-  if(innerWidth>=1200){var sh=document.getElementById('figma-desktop-shell');if(sh&&sh.nextSibling!==s)sh.parentNode.insertBefore(s,sh.nextSibling)}
+  if(innerWidth>=1200){var c=document.getElementById('figma-desktop');if(!c||s.parentNode===c)return;
+   s.classList.add('fr-seo-desk');c.appendChild(s);s.style.top=FT+'px';var H=s.offsetHeight;
+   [].forEach.call(c.querySelectorAll('*'),function(el){if(el===s||s.contains(el)||el.offsetParent!==c)return;if(el.offsetTop>=FT-1){el.style.top=(el.offsetTop+H)+'px'}});
+   shift=H;fitShell();addEventListener('resize',fitShell,{passive:true})}
   else{var foot=document.querySelector('#app > footer, #app .footer');if(foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}}
  var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id], #app footer, #app .footer')||tries>40){clearInterval(t);moveSeo()}},250);
 })();

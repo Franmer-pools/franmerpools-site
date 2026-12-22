@@ -28,7 +28,7 @@
     "visualization": true,
     "marshall": {
       "name": "Монблан",
-      "price": null,
+      "price": 723037,
       "source": "/katalog/"
     }
   },
@@ -50,7 +50,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Памир",
-      "price": null,
+      "price": 853104,
       "source": "/katalog/"
     }
   },
@@ -72,7 +72,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Эйгер",
-      "price": null,
+      "price": 1096806,
       "source": "/katalog/"
     }
   },
@@ -111,7 +111,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Люберон",
-      "price": null,
+      "price": 1231440,
       "source": "/katalog/"
     }
   },
@@ -133,7 +133,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Олимп",
-      "price": null,
+      "price": 1317663,
       "source": "/katalog/"
     }
   },
@@ -190,7 +190,7 @@
     "photoIsBowl": false,
     "marshall": {
       "name": "Эверест",
-      "price": null,
+      "price": 1747877,
       "source": "/katalog/"
     }
   }
