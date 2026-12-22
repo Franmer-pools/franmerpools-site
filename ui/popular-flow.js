@@ -21,7 +21,7 @@
       "Встроенная лестница",
       "Подводные сиденья"
     ],
-    "price": 933538,
+    "price": 1037265,
     "photo": "assets/model-photo49-alen.webp",
     "bowl": "assets/selection-model-86.webp",
     "photoIsBowl": false,
@@ -44,13 +44,13 @@
       "Подводные сиденья",
       "Встроенный столик"
     ],
-    "price": 1071343,
+    "price": 1190382,
     "photo": "assets/selection-model-56.webp",
     "bowl": "assets/selection-bowl-56.webp",
     "photoIsBowl": false,
     "marshall": {
       "name": "Памир",
-      "price": 853103,
+      "price": 853104,
       "source": "/katalog/"
     }
   },
@@ -66,13 +66,13 @@
       "Встроенная лестница",
       "Подводные сиденья"
     ],
-    "price": 1343976,
+    "price": 1493307,
     "photo": "assets/selection-model-111.webp",
     "bowl": "assets/selection-bowl-111.webp",
     "photoIsBowl": false,
     "marshall": {
       "name": "Эйгер",
-      "price": 1096805,
+      "price": 1096806,
       "source": "/katalog/"
     }
   },
@@ -88,7 +88,7 @@
       "Встроенная лестница",
       "Подводные сиденья"
     ],
-    "price": 1292001,
+    "price": 1435557,
     "photo": "assets/selection-model-58.webp",
     "bowl": "assets/selection-bowl-58.webp",
     "photoIsBowl": false
@@ -105,13 +105,13 @@
       "Встроенная лестница",
       "Подводные сиденья"
     ],
-    "price": 1528299,
+    "price": 1698110,
     "photo": "assets/selection-model-107.webp",
     "bowl": "assets/selection-bowl-107.webp",
     "photoIsBowl": false,
     "marshall": {
       "name": "Люберон",
-      "price": 1231439,
+      "price": 1231440,
       "source": "/katalog/"
     }
   },
@@ -127,7 +127,7 @@
       "Переменная глубина",
       "Подводный диван и сиденья"
     ],
-    "price": 1602389,
+    "price": 1780433,
     "photo": "assets/selection-model-106.webp",
     "bowl": "assets/selection-bowl-106.webp",
     "photoIsBowl": false,
@@ -149,7 +149,7 @@
       "Переменная глубина",
       "Встроенная лестница"
     ],
-    "price": 1902654,
+    "price": 2114060,
     "photo": "assets/model-photo59-savoy.webp",
     "bowl": "assets/selection-model-48.webp",
     "photoIsBowl": false,
@@ -167,7 +167,7 @@
       "Переменная глубина",
       "Встроенная лестница"
     ],
-    "price": 2646655,
+    "price": 2940728,
     "photo": "assets/selection-model-108.webp",
     "bowl": "assets/selection-bowl-108.webp",
     "photoIsBowl": false
@@ -184,7 +184,7 @@
       "Переменная глубина",
       "Подводный диван"
     ],
-    "price": 2367290,
+    "price": 2630323,
     "photo": "assets/selection-model-101.webp",
     "bowl": "assets/selection-bowl-101.webp",
     "photoIsBowl": false,
@@ -432,7 +432,7 @@
   $('popular-consult-form').addEventListener('submit',e=>{e.preventDefault();finish('consult');});
   $('popular-silent-form').addEventListener('submit',e=>{e.preventDefault();finish('silent');});
   $('popular-download').addEventListener('click',()=>{
-    const lines=['СРАВНЕНИЕ МОДЕЛЕЙ FRANMER И MARSHALL','',...selected.flatMap(id=>{const m=currentModel(models.find(x=>x.id===id));return [modelLabel(m),`${m.size} · глубина ${m.depth} · объём ${m.volume}`,m.description,m.features.join('; '),`Цена чаши: от ${money(m.price)}`,m.source,''];}),'Цены Marshall — официальный каталог marshallpools.ru/catalog/, проверены 11.11.2026. Цены FRANMER — калькулятор московской команды на 12.10.2026, белая чаша, заявленная скидка 10%. Доставка, работы и оборудование отдельно. Условия и стоимость уточняются при расчёте.','','СРАВНИВАЕМ В ОДИНАКОВОЙ КОМПЛЕКТАЦИИ','Чаша: модель, серия, покрытие','Оборудование: фильтрация, водоподготовка, освещение, согласованный подогрев','Доставка и разгрузка','Земляные работы','Основание и дренаж по проекту','Монтаж, коммуникации, подключение и запуск','Дополнительные решения: камень, противоток, автоматика, покрытие и павильон','','После обследования отдельно учитываются сложный грунт, дополнительный дренаж, нестандартная разгрузка и кран, длинные коммуникации, вывоз грунта, дополнительные системы и благоустройство.','','Индивидуальную смету, сроки производства и установки нужно согласовать по вашему участку.',`Предпочтение связи: ${delivery}`];
+    const lines=['СРАВНЕНИЕ МОДЕЛЕЙ FRANMER И MARSHALL','',...selected.flatMap(id=>{const m=currentModel(models.find(x=>x.id===id));return [modelLabel(m),`${m.size} · глубина ${m.depth} · объём ${m.volume}`,m.description,m.features.join('; '),`Цена чаши: от ${money(m.price)}`,m.source,''];}),'Цены чаш — прайс FRANMER, цвет Бланже. Доставка, работы и оборудование отдельно. Условия и стоимость уточняются при расчёте.','','СРАВНИВАЕМ В ОДИНАКОВОЙ КОМПЛЕКТАЦИИ','Чаша: модель, серия, покрытие','Оборудование: фильтрация, водоподготовка, освещение, согласованный подогрев','Доставка и разгрузка','Земляные работы','Основание и дренаж по проекту','Монтаж, коммуникации, подключение и запуск','Дополнительные решения: камень, противоток, автоматика, покрытие и павильон','','После обследования отдельно учитываются сложный грунт, дополнительный дренаж, нестандартная разгрузка и кран, длинные коммуникации, вывоз грунта, дополнительные системы и благоустройство.','','Индивидуальную смету, сроки производства и установки нужно согласовать по вашему участку.',`Предпочтение связи: ${delivery}`];
     if(budget)lines.push(`Желаемый бюджет: ${budget}`);
     lines.push('','Контактные данные в файл не включены.');
     const blob=new Blob(['\uFEFF'+lines.join('\n')],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='FRANMER_сравнение_моделей.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
