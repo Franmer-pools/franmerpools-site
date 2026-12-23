@@ -39,7 +39,7 @@
 @media(max-width:480px){.pv-gal{grid-template-columns:1fr 1fr;gap:8px}.pv-gal img{border-radius:14px}.pv-tech,.pv-models{gap:14px}.pv-pools{grid-template-columns:1fr 1fr}.pv-pool{padding:12px 14px}.pv-pool b{font-size:15px}.pv-ral{grid-template-columns:repeat(3,1fr)}}
 
 /* фото бассейна в плашке подбора */
-.pv-pimg{display:block;width:calc(100% + 36px);margin:-16px -18px 10px;aspect-ratio:4/3;object-fit:cover;background:#f3f4f6}
+.pv-pimg{display:block;width:calc(100% + 36px);max-width:none;height:auto;margin:-16px -18px 10px;aspect-ratio:4/3;object-fit:cover;background:#f3f4f6}
 .pv-pimg-ris{object-fit:contain;background:#fff;padding:8px}
 .pv-pimg-no{background:#f3f4f6}
 @media(max-width:480px){.pv-pimg{width:calc(100% + 28px);margin:-12px -14px 8px}}
