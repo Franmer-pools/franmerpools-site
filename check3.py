@@ -14,7 +14,7 @@ async def main():
             pg=await ctx.new_page(); errs=[]
             pg.on('pageerror',lambda e: errs.append('PAGEERR '+str(e)))
             pg.on('response',lambda r: errs.append('HTTP%d %s'%(r.status,r.url)) if r.status>=400 else None)
-            await pg.goto('http://localhost:8765/',wait_until='networkidle',timeout=120000); await pg.wait_for_timeout(4000)
+            await pg.goto('http://localhost:8765/',wait_until='load',timeout=120000); await pg.wait_for_timeout(6000)
             await pg.evaluate("()=>{const c=[...document.querySelectorAll('button')].find(b=>/Понятно/.test(b.textContent));if(c)c.click()}")
             r={'closed':await pg.evaluate(FOOT)}
             r['linksInCode']=await pg.evaluate("()=>document.querySelectorAll('#fr-more-models a.mcard[href^=\"/katalog/\"]').length")
