@@ -9,7 +9,7 @@
 .pv-chips li{background:#fff;border-radius:100px;padding:8px 14px;font-weight:700;font-size:14px;box-shadow:0 0 12px rgba(0,0,0,.05)}
 .pv-btns{display:flex;flex-wrap:wrap;gap:12px}.pv-btns .btn{width:auto;margin:0}
 .pv-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.pv-models img,.pv-tech img,.pv-var img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pv-models img,.pv-tech img,.pv-var img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .pv-b{padding:18px 20px 22px}.pv-b h3{margin:0 0 6px;font-weight:700}.pv-b h3 small{font-weight:500;color:var(--mut);font-size:15px}
 .pv-b p{margin:0 0 12px;color:var(--mut);font-size:15px}
 .pv-pr{font-size:21px;font-weight:800;color:var(--dark);white-space:nowrap}
@@ -25,7 +25,7 @@
 .pv-why{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .pv-why div{padding:20px 22px 20px 46px;position:relative;font-weight:600}
 .pv-why div:before{content:"";position:absolute;left:22px;top:28px;width:10px;height:10px;border-radius:50%;background:var(--red)}
-.pv-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}.pv-gal img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r)}
+.pv-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}.pv-gal img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r)}
 .pv-faq details{padding:18px 22px;margin-bottom:12px}.pv-faq summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;padding-right:28px;position:relative}
 .pv-faq summary::-webkit-details-marker{display:none}.pv-faq summary:after{content:"+";position:absolute;right:0;top:-2px;color:var(--acc);font-weight:800;font-size:22px}
 .pv-faq details[open] summary:after{content:"–"}.pv-faq p{margin:12px 0 0;color:var(--mut)}
@@ -36,4 +36,4 @@
 .pv-vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-bottom:28px}
 .pv-row{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.pv-row .btn{width:100%;margin:0;display:inline-flex}
 @media(max-width:900px){.pv-herobox{grid-template-columns:1fr;padding:14px}.pv-ctabox{flex-direction:column;align-items:flex-start;padding:24px}}
-@media(max-width:480px){.pv-pools{grid-template-columns:1fr 1fr}.pv-pool{padding:12px 14px}.pv-pool b{font-size:15px}.pv-ral{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.pv-gal{grid-template-columns:1fr 1fr;gap:8px}.pv-gal img{border-radius:14px}.pv-tech,.pv-models{gap:14px}.pv-pools{grid-template-columns:1fr 1fr}.pv-pool{padding:12px 14px}.pv-pool b{font-size:15px}.pv-ral{grid-template-columns:repeat(3,1fr)}}
