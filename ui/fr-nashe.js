@@ -33,5 +33,8 @@
   document.documentElement.style.setProperty('--fr-foot',(H/sc)+'px');var base=parseFloat(sh.style.height)||31348*sc;document.documentElement.style.setProperty('--fr-shell-h',(base+H)+'px');sh.classList.add('fr-grow');return true}
  function moveSeo(){if(innerWidth>=1200){var n=0,iv2=setInterval(function(){if(desk()||++n>40)clearInterval(iv2)},300);setTimeout(desk,2500);var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(desk,300)},{passive:true});return}
   var s=document.querySelector('.fr-seo'),foot=document.querySelector('#app > footer, #app .footer');if(s&&foot&&foot.parentNode)foot.parentNode.insertBefore(s,foot)}
+ /* закрытый каталог и отзывы: синяя кнопка раскрывает и сворачивает */
+ document.addEventListener('click',function(e){var b=e.target.closest('.fr-open');if(b){var box=document.getElementById(b.getAttribute('aria-controls'));if(!box)return;var open=box.hidden;box.hidden=!open;b.setAttribute('aria-expanded',open?'true':'false');b.textContent=open?b.dataset.c:b.dataset.o;if(!open){var sec=b.closest('section');if(sec&&sec.getBoundingClientRect().top<0)sec.scrollIntoView({block:'start'})}if(innerWidth>=1200)setTimeout(desk,60);return}
+  var v=e.target.closest('.fr-more .vid[data-rutube]');if(v&&!v.querySelector('iframe')){v.innerHTML='<iframe src="https://rutube.ru/play/embed/'+encodeURIComponent(v.dataset.rutube)+'?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>'}});
  var tries=0,t=setInterval(function(){tries++;if(document.querySelector('#figma-desktop [data-node-id], #app footer, #app .footer')||tries>40){clearInterval(t);moveSeo()}},250);
 })();
