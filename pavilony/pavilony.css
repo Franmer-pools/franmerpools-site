@@ -1,0 +1,39 @@
+/* Раздел «Павильоны»: плашки без обводок, лёгкая тень по периметру */
+.pv-card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 0 16px rgba(0,0,0,.05)}
+.gray .pv-card{box-shadow:0 0 16px rgba(0,0,0,.04)}
+.pv-hero{padding-top:12px}
+.pv-herobox{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;background:var(--gray);border-radius:var(--r);padding:20px}
+.pv-herobox>img{width:100%;height:100%;max-height:560px;object-fit:cover;border-radius:calc(var(--r) - 8px)}
+.pv-heroin h1{margin:12px 0 14px}.pv-heroin .answer{margin:0 0 18px}
+.pv-chips{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.pv-chips li{background:#fff;border-radius:100px;padding:8px 14px;font-weight:700;font-size:14px;box-shadow:0 0 12px rgba(0,0,0,.05)}
+.pv-btns{display:flex;flex-wrap:wrap;gap:12px}.pv-btns .btn{width:auto;margin:0}
+.pv-models{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.pv-models img,.pv-tech img,.pv-var img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pv-b{padding:18px 20px 22px}.pv-b h3{margin:0 0 6px;font-weight:700}.pv-b h3 small{font-weight:500;color:var(--mut);font-size:15px}
+.pv-b p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.pv-pr{font-size:21px;font-weight:800;color:var(--dark);white-space:nowrap}
+.pv-pools{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.pv-pool{display:flex;flex-direction:column;gap:2px;padding:16px 18px;text-decoration:none;color:var(--dark);transition:transform .2s,box-shadow .2s}
+.pv-pool:hover{transform:translateY(-2px);box-shadow:0 0 22px rgba(0,0,0,.09)}
+.pv-pool b{font-size:17px;font-weight:700}.pv-pool span{color:var(--mut);font-size:14px}.pv-pool em{font-style:normal;font-weight:800;color:var(--acc);margin-top:6px}
+.pv-note{color:var(--mut);font-size:14px;margin:16px 0 0}
+.pv-tech{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.pv-ral{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:16px}
+.pv-ral div{text-align:center;font-size:14px}.pv-ral i{display:block;aspect-ratio:1;border-radius:20px;box-shadow:0 0 12px rgba(0,0,0,.07);margin-bottom:8px}
+.pv-ral b{display:block;font-weight:600}.pv-ral span{color:var(--mut)}
+.pv-why{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.pv-why div{padding:20px 22px 20px 46px;position:relative;font-weight:600}
+.pv-why div:before{content:"";position:absolute;left:22px;top:28px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.pv-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}.pv-gal img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r)}
+.pv-faq details{padding:18px 22px;margin-bottom:12px}.pv-faq summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;padding-right:28px;position:relative}
+.pv-faq summary::-webkit-details-marker{display:none}.pv-faq summary:after{content:"+";position:absolute;right:0;top:-2px;color:var(--acc);font-weight:800;font-size:22px}
+.pv-faq details[open] summary:after{content:"–"}.pv-faq p{margin:12px 0 0;color:var(--mut)}
+.pv-ctabox{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--dark);color:#fff;border-radius:var(--r);padding:32px}
+.pv-ctabox h2{margin:0 0 8px}.pv-ctabox p{margin:0;color:#ccc}.pv-ctabox .btn{width:auto;margin:0;flex:none}
+.pv-pooltop{padding-bottom:12px}.pv-poollink{color:var(--mut)}
+.pv-cfg{margin-top:8px}
+.pv-vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-bottom:28px}
+.pv-row{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.pv-row .btn{width:100%;margin:0;display:inline-flex}
+@media(max-width:900px){.pv-herobox{grid-template-columns:1fr;padding:14px}.pv-ctabox{flex-direction:column;align-items:flex-start;padding:24px}}
+@media(max-width:480px){.pv-pools{grid-template-columns:1fr 1fr}.pv-pool{padding:12px 14px}.pv-pool b{font-size:15px}.pv-ral{grid-template-columns:repeat(3,1fr)}}

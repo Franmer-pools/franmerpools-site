@@ -17,8 +17,21 @@ addEventListener('storage',function(e){if(e.key===KEY){badge();if(root)draw()}})
 addEventListener('pageshow',badge);
 
 var root=document.querySelector('[data-cart]'),info={};
+function url(id){var m=/^pav-(.+?)--/.exec(id);return m?'/pavilony/'+m[1]+'/':'/katalog/'+id+'/'}
+/* павильон: строка с data-pv на странице /pavilony/<бассейн>/ */
+function loadPav(id){
+ return fetch(url(id),{cache:'no-cache'}).then(function(r){if(r.status===404)return null;if(!r.ok)throw 0;return r.text()}).then(function(t){
+  if(t===null)return{id:id,gone:true};
+  var d=new DOMParser().parseFromString(t,'text/html'),v=null;
+  d.querySelectorAll('[data-pv]').forEach(function(e){if(e.getAttribute('data-pv')===id)v=e});
+  var pr=v?+v.getAttribute('data-price'):0;
+  if(!v||!pr)return{id:id,gone:true};
+  return info[id]={id:id,name:v.getAttribute('data-name'),price:pr,img:v.getAttribute('data-img')||'',size:v.getAttribute('data-size')||'',url:url(id)};
+ });
+}
 function load(id){
  if(info[id])return Promise.resolve(info[id]);
+ if(/^pav-/.test(id))return loadPav(id);
  return fetch('/katalog/'+id+'/',{cache:'no-cache'}).then(function(r){if(r.status===404)return null;if(!r.ok)throw 0;return r.text()}).then(function(t){
   if(t===null)return{id:id,gone:true};
   var d=new DOMParser().parseFromString(t,'text/html'),p=null;
@@ -26,7 +39,7 @@ function load(id){
   var b=d.querySelector('.minfo .price b'),shown=b?+b.textContent.replace(/\D/g,''):0,h=d.querySelector('h1'),im=d.querySelector('.gal img'),sz=[];
   d.querySelectorAll('.minfo .specs div').forEach(function(x){var k=x.querySelector('dt').textContent;if(k==='Длина'||k==='Ширина'||k==='Глубина')sz.push(k.toLowerCase()+' '+x.querySelector('dd').textContent)});
   if(!shown||!h)return{id:id,gone:true};
-  return info[id]={id:id,name:h.textContent.trim(),price:shown,img:im?im.getAttribute('src'):'',size:sz.join(', ')};
+  return info[id]={id:id,name:h.textContent.trim(),price:shown,img:im?im.getAttribute('src'):'',size:sz.join(', '),url:url(id)};
  });
 }
 var sum=0,lines=[],seq=0;
@@ -41,7 +54,7 @@ function draw(){
   if(gone.length){var ids=gone.map(function(x){return x.i.id});save(read().filter(function(x){return ids.indexOf(x.id)<0}));r=r.filter(function(x){return!x.i.gone});if(!r.length)return draw()}
   sum=0;lines=r;
   list.innerHTML=r.map(function(x){var i=x.i;sum+=i.price*x.n;
-   return '<article class="ct-item" data-id="'+i.id+'"><a class="ct-img" href="/katalog/'+i.id+'/"><img src="'+esc(i.img)+'" alt="'+esc(i.name)+'"></a><div class="ct-info"><a class="ct-name" href="/katalog/'+i.id+'/">'+esc(i.name)+'</a><p>'+esc(i.size)+'</p>'+
+   return '<article class="ct-item" data-id="'+i.id+'"><a class="ct-img" href="'+i.url+'"><img src="'+esc(i.img)+'" alt="'+esc(i.name)+'"></a><div class="ct-info"><a class="ct-name" href="'+i.url+'">'+esc(i.name)+'</a><p>'+esc(i.size)+'</p>'+
    '<div class="ct-row"><div class="ct-qty"><button type="button" data-q="-1" aria-label="Меньше"'+(x.n<2?' disabled':'')+'>−</button><span>'+x.n+'</span><button type="button" data-q="1" aria-label="Больше">+</button></div><b class="ct-price">'+rub(i.price*x.n)+'</b></div>'+
    '<button type="button" class="ct-del" data-del>Убрать</button></div></article>'}).join('');
   root.querySelectorAll('[data-sum]').forEach(function(e){e.textContent=rub(sum)});
@@ -63,8 +76,8 @@ if(root){
   btn.disabled=true;btn.textContent='Отправляем…';
   var now=new Date(),p=function(n){return('0'+n).slice(-2)},no=p(now.getDate())+p(now.getMonth()+1)+'-'+(1000+Math.floor(Math.random()*9000));
   var d={'Заказ':'№ '+no};
-  lines.forEach(function(x,k){d['Товар '+(k+1)]=x.i.name+', '+x.n+' шт. × '+rub(x.i.price)+' = '+rub(x.i.price*x.n)+' (https://franmerpools.ru/katalog/'+x.i.id+'/)'});
-  d['Итого за чаши, без доставки и монтажа']=rub(sum);
+  lines.forEach(function(x,k){d['Товар '+(k+1)]=x.i.name+', '+x.n+' шт. × '+rub(x.i.price)+' = '+rub(x.i.price*x.n)+' (https://franmerpools.ru'+x.i.url+')'});
+  d[lines.some(function(x){return/^pav-/.test(x.i.id)})?'Итого, без доставки и монтажа':'Итого за чаши, без доставки и монтажа']=rub(sum);
   new FormData(f).forEach(function(v,k){v=String(v).trim();if(v&&k!=='Согласие')d[k]=v});
   d['Что сделать']='Позвонить покупателю в течение 24 часов: подтвердить цену, назвать стоимость и срок доставки';
   d._subject='Заказ из корзины FRANMER № '+no;d._template='table';d._captcha='false';d._cc=CC;
