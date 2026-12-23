@@ -1,10 +1,10 @@
 name: файл для Яндекс Товаров
-# Меняется страница модели (например, цена) — файл /yandex-tovary.xml собирается заново.
+# Меняется страница модели (например, цена) — файлы /yandex-tovary.xml и /yandex-tovary-pavilony.xml собираются заново.
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['katalog/**', '.github/scripts/yandex_tovary.py']
+    paths: ['katalog/**', 'pavilony/**', '.github/scripts/yandex_tovary*.py']
 permissions:
   contents: write
 concurrency: yandex-tovary
@@ -19,7 +19,8 @@ jobs:
           set -e
           for i in 1 2 3; do
             python3 .github/scripts/yandex_tovary.py
-            git add yandex-tovary.xml
+            python3 .github/scripts/yandex_tovary_pavilony.py || echo "павильоны: файл не меняю"
+            git add yandex-tovary.xml yandex-tovary-pavilony.xml
             git diff --cached --quiet && exit 0
             git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Файл для Яндекс Товаров по ценам страниц"
             git push origin HEAD:main && exit 0

@@ -15,6 +15,11 @@ function badge(){var n=count();document.querySelectorAll('[data-cart-count]').fo
 document.addEventListener('click',function(e){var b=e.target.closest('[data-add-cart]');if(!b)return;var id=b.dataset.addCart;if(has(id)){location.href='/korzina/';return}set(id,1)});
 addEventListener('storage',function(e){if(e.key===KEY){badge();if(root)draw()}});
 addEventListener('pageshow',badge);
+/* ссылка из Яндекс Товаров (?variant=код): нужный вариант павильона ставим первым в своей группе, прокручиваем к нему и мягко выделяем */
+(function(){var id=(/[?&]variant=([a-z0-9-]+)/.exec(location.search)||[])[1],c=null;if(!id)return;
+ document.querySelectorAll('[data-pv]').forEach(function(e){if(e.getAttribute('data-pv')===id)c=e});if(!c)return;
+ c.parentNode.insertBefore(c,c.parentNode.firstChild);c.style.background='#eef6ff';c.style.boxShadow='0 0 26px rgba(0,0,0,.12)';
+ function go(){c.scrollIntoView({block:'center'})}go();addEventListener('load',go)})();
 
 var root=document.querySelector('[data-cart]'),info={};
 function url(id){var m=/^pav-(.+?)--/.exec(id);return m?'/pavilony/'+m[1]+'/':'/katalog/'+id+'/'}
