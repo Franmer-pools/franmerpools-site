@@ -1,0 +1,44 @@
+/* Корзина: значок в шапке, кнопка на странице модели, страница /korzina/ */
+.top .cart-link{position:relative;flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#1c1c1c;color:#fff;text-decoration:none}
+.cart-link svg{width:20px;height:20px;display:block}
+.cart-link [data-cart-count]{position:absolute;top:-5px;right:-5px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:#e74f63;color:#fff;font:700 12px/19px Manrope,Arial,sans-serif;text-align:center}
+.cart-link [hidden]{display:none}
+body .btn.btn-cart{background:#1c1c1c;box-shadow:none;border-color:#1c1c1c;width:100%;margin-bottom:12px}
+body .btn.btn-cart:hover{background:#1c1c1c;filter:brightness(1.25)}
+body .btn.btn-cart.in-cart,body .btn.btn-cart.in-cart:hover{background:#1f7a4d;border-color:#1f7a4d}
+@media(max-width:960px){.top .top-in{grid-template-columns:auto 1fr auto auto;grid-template-areas:"logo phone phone phone" "logo soc cart burger"}.top .cart-link{grid-area:cart}}
+@media(min-width:961px) and (max-width:1120px){.top .cart-link{width:36px;height:36px}}
+
+.ct h1{margin-bottom:24px}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.ct-list{display:grid;gap:14px}
+.ct-item,.ct-form,.ct-note,.ct-done,.ct-empty{background:#fff;border-radius:24px;box-shadow:0 0 14px rgba(20,24,40,.055)}
+.ct-item{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:16px}
+.ct-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:#f6f6f6}
+.ct-info{display:flex;flex-direction:column;min-width:0}
+.ct-name{font-size:20px;font-weight:700;line-height:1.25;color:#1c1c1c;text-decoration:none}
+.ct-info p{margin:6px 0 14px;color:#6b6b6b;font-size:14px}
+.ct-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;flex-wrap:wrap}
+.ct-price{font-size:22px;font-weight:800;white-space:nowrap}
+.ct-qty{display:flex;align-items:center;background:#f6f6f6;border-radius:100px}
+.ct-qty button{width:44px;height:44px;border:0;background:none;font:700 20px/1 Manrope,Arial,sans-serif;color:#1c1c1c;cursor:pointer}.ct-qty button:disabled{color:#bbb;cursor:default}
+.ct-qty span{min-width:22px;text-align:center;font-weight:700}
+.ct-del{align-self:flex-start;margin-top:8px;padding:8px 0;border:0;background:none;color:#6b6b6b;font:500 14px Manrope,Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ct-wait{padding:24px;color:#6b6b6b}
+.ct-note{padding:22px 24px;margin-top:14px}.ct-note h2{font-size:18px;margin:0 0 12px;text-align:left}
+.ct-note ol{margin:0;padding:0 0 0 22px}.ct-note li{margin:7px 0;font-size:15px}.ct-note li::marker{font-weight:800;color:#334cdb}
+.ct-form{padding:26px}.ct-form h2{font-size:24px;margin:0 0 16px;text-align:left}
+.ct-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 4px}.ct-total b{font-size:28px;font-weight:800;white-space:nowrap}
+.ct-small{margin:0 0 18px;font-size:14px;color:#6b6b6b}
+.ct-form .lead label:not(.chk){display:grid;gap:6px;font-size:14px;font-weight:600}
+.ct-form .lead label i{font-style:normal;font-weight:400;color:#6b6b6b}
+.ct-form .lead input:not([type=checkbox]),.ct-form .lead textarea{width:100%;border:0;background:#f4f4f6;border-radius:16px;padding:15px 18px;font-size:16px}
+.ct-form .lead input:focus,.ct-form .lead textarea:focus{outline:2px solid #334cdb}
+.ct-form .chk input{width:20px;height:20px;flex:none;margin:0}.ct-form .chk{align-items:center;font-size:14px}
+.ct-form .btn{width:100%}.ct-form .err{margin:0}
+.ct-req{margin:26px 0 0;font-size:13px;color:#6b6b6b;line-height:1.6}
+.ct-empty,.ct-done{display:none;padding:40px 32px;max-width:760px}.ct-empty p,.ct-done p{font-size:17px;margin:0 0 14px}.ct-empty h2,.ct-done h2{text-align:left;margin:0 0 14px}
+.ct-empty .btn{margin-top:10px}
+[data-cart].empty .ct-grid,[data-cart].done .ct-grid{display:none}[data-cart].empty .ct-empty,[data-cart].done .ct-done{display:block}
+@media(max-width:960px){.ct-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ct-item{grid-template-columns:108px minmax(0,1fr);gap:14px;padding:12px}.ct-name{font-size:17px}.ct-info p{font-size:13px;margin:4px 0 10px}.ct-price{font-size:19px}.ct-row{flex-direction:column;align-items:flex-start;gap:8px}.ct-form{padding:20px}.ct-total b{font-size:25px}.ct-empty,.ct-done{padding:28px 22px}}

@@ -1,0 +1,1837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-23T13:03:35+03:00">
+<shop>
+<name>FRANMER</name>
+<company>ООО «Франмэр-Пулс»</company>
+<url>https://franmerpools.ru/</url>
+<currencies><currency id="RUR" rate="1"/></currencies>
+<categories>
+<category id="1">Композитные бассейны</category>
+<category id="2">Композитные купели</category>
+</categories>
+<offers>
+<offer id="abvil" available="true">
+<name>Композитный бассейн FRANMER Абвиль, 3,56 × 2,25 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/abvil/</url>
+<price>699668</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/abvil/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/abvil/2.webp</picture>
+<description><![CDATA[Компактный прямоугольный бассейн с гармоничными пропорциями. Идеален для небольших участков, подходит для освежающего купания и детских игр. Прост в обслуживании и органично дополняет приватную зону отдыха. Чаша из композита. Длина 3,56 м, ширина 2,25 м, глубина 1,5 м, объём 8,58 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,56 м</param>
+<param name="Ширина">2,25 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">8,58 м³</param>
+</offer>
+<offer id="alen" available="true">
+<name>Композитный бассейн FRANMER Ален, 4,66 × 2,66 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/alen/</url>
+<price>1037265</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/alen/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/alen/2.webp</picture>
+<description><![CDATA[Просторный прямоугольный бассейн с увеличенным объемом. Идеален для любителей поплавать и понырять. Солидные размеры позволяют комфортно отдыхать компанией. Чаша из композита. Длина 4,66 м, ширина 2,66 м, глубина 1,55 м, объём 15 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,66 м</param>
+<param name="Ширина">2,66 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">15 м³</param>
+</offer>
+<offer id="alta-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Алта (разборная, на фланцах), 2,1 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/alta-razbornaya-na-flantsah/</url>
+<price>509346</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/alta/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/alta/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/alta/3.webp</picture>
+<description><![CDATA[Алта (разборная, на фланцах) — композитная купель размером 2,1 × 1,9 м, глубина 2 м, объём 6,5 м³. Чаша из композита. Длина 2,1 м, ширина 1,9 м, глубина 2 м, объём 6,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">2 м</param>
+<param name="Объём">6,5 м³</param>
+</offer>
+<offer id="alta" available="true">
+<name>Композитная купель FRANMER Алта, 2,1 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/alta/</url>
+<price>424455</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/alta/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/alta/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/alta/3.webp</picture>
+<description><![CDATA[Ваш персональный оазис релакса. Композитный бассейн с эргономичной чашей. Идеален для отдыха после тяжелого дня. Роскошь, комфорт и стиль в одном решении. Чаша из композита. Длина 2,1 м, ширина 1,9 м, глубина 2 м, объём 6,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">2 м</param>
+<param name="Объём">6,5 м³</param>
+</offer>
+<offer id="avinon" available="true">
+<name>Композитный бассейн FRANMER Авиньон, 7,1 × 3,6 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/avinon/</url>
+<price>1887492</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/avinon/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/avinon/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/avinon/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/avinon/4.webp</picture>
+<description><![CDATA[Просторный прямоугольный бассейн с плавным переходом глубины. Особенно удобен для семейного отдыха. Качественная отделка подчеркивает его статусность. Чаша из композита. Длина 7,1 м, ширина 3,6 м, глубина 1,3–1,8 м, объём 28 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,1 м</param>
+<param name="Ширина">3,6 м</param>
+<param name="Глубина">1,3–1,8 м</param>
+<param name="Объём">28 м³</param>
+</offer>
+<offer id="avrora" available="true">
+<name>Композитный бассейн FAROL Аврора, 6,0 × 3,0 м</name>
+<vendor>FAROL</vendor>
+<url>https://franmerpools.ru/katalog/avrora/</url>
+<price>846100</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/avrora/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/avrora/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/avrora/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/avrora/4.webp</picture>
+<description><![CDATA[Аврора — композитный бассейн FAROL размером 6,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 6,0 м, ширина 3,0 м, глубина 1,45 м. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,0 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,45 м</param>
+</offer>
+<offer id="barselona" available="true">
+<name>Композитный бассейн FRANMER Барселона, 4,3 × 2,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/barselona/</url>
+<price>821251</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/barselona/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/barselona/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/barselona/3.webp</picture>
+<description><![CDATA[Стильный овальный бассейн с увеличенной длиной. Сочетает возможности для плавания и зону отдыха. Качественные материалы обеспечивают долгий срок службы. Чаша из композита. Длина 4,3 м, ширина 2,7 м, глубина 1,55 м, объём 10,75 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,3 м</param>
+<param name="Ширина">2,7 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">10,75 м³</param>
+</offer>
+<offer id="barselonet" available="true">
+<name>Композитный бассейн FRANMER Барселонет, 4,0 × 2,5 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/barselonet/</url>
+<price>641674</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/barselonet/1.webp</picture>
+<description><![CDATA[Марокканская мечта в вашем саду: изящная полукруглая чаша с небольшой глубиной. Создана для расслабляющего отдыха и неспешного плавания. Идеальный выбор для уютных двориков и небольших террас. Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,3 м, объём 7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,0 м</param>
+<param name="Ширина">2,5 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">7 м³</param>
+</offer>
+<offer id="basson-l" available="true">
+<name>Композитный бассейн FRANMER Бассон L, 8,0 × 3,25 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/basson-l/</url>
+<price>1775455</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/basson-l/1.webp</picture>
+<description><![CDATA[Увеличенная версия популярной модели. Идеален для больших участков. Широкая зона позволяет комфортно отдыхать большой компанией. Чаша из композита. Длина 8,0 м, ширина 3,25 м, глубина 1,65 м, объём 36 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,0 м</param>
+<param name="Ширина">3,25 м</param>
+<param name="Глубина">1,65 м</param>
+<param name="Объём">36 м³</param>
+</offer>
+<offer id="basson" available="true">
+<name>Композитный бассейн FRANMER Бассон, 6,0 × 3,25 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/basson/</url>
+<price>1319517</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/basson/1.webp</picture>
+<description><![CDATA[Просторный прямоугольный бассейн. Идеален для вечеринок у воды и активных игр. Качественная отделка подчеркивает статус владельца. Чаша из композита. Длина 6,0 м, ширина 3,25 м, глубина 1,65 м, объём 27 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,0 м</param>
+<param name="Ширина">3,25 м</param>
+<param name="Глубина">1,65 м</param>
+<param name="Объём">27 м³</param>
+</offer>
+<offer id="bergen-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Берген (разборная, на фланцах), 1,9 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bergen-razbornaya-na-flantsah/</url>
+<price>295448</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/bergen/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/4.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/5.webp</picture>
+<description><![CDATA[Берген (разборная, на фланцах) — композитная купель размером 1,9 × 1,9 м, глубина 1,3 м, объём 3,5 м³. Чаша из композита. Длина 1,9 м, ширина 1,9 м, глубина 1,3 м, объём 3,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">3,5 м³</param>
+</offer>
+<offer id="bergen" available="true">
+<name>Композитная купель FRANMER Берген, 1,9 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bergen/</url>
+<price>246205</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/bergen/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/bergen/4.webp</picture>
+<description><![CDATA[Композитная купель с идеальной геометрией и ультрагладкой поверхностью. Усиленная конструкция, стойкость к перепадам температур и элегантный матовый финиш. Для тех, кто выбирает безупречное качество без компромиссов. Чаша из композита. Длина 1,9 м, ширина 1,9 м, глубина 1,3 м, объём 3,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">3,5 м³</param>
+</offer>
+<offer id="biorits-mini" available="true">
+<name>Композитный бассейн FRANMER Биориц мини, 6,2 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/biorits-mini/</url>
+<price>974504</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/biorits-mini/1.webp</picture>
+<description><![CDATA[Просторный детский бассейн со скругленными углами. Подходит для активных водных развлечений. Качественные материалы гарантируют долгий срок службы. Чаша из композита. Длина 6,2 м, ширина 3,0 м, глубина 0,9 м, объём 13 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,2 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">13 м³</param>
+</offer>
+<offer id="biorits" available="true">
+<name>Композитный бассейн FRANMER Биориц, 6,2 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/biorits/</url>
+<price>1154027</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/biorits/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/biorits/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/biorits/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/biorits/4.webp</picture>
+<description><![CDATA[Просторная овальная чаша с зоной отдыха. Подходит как для плавания, так и для релаксации. Качественные материалы обеспечивают долговечность. Чаша из композита. Длина 6,2 м, ширина 3,0 м, глубина 1,48 м, объём 18 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,2 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,48 м</param>
+<param name="Объём">18 м³</param>
+</offer>
+<offer id="bon" available="true">
+<name>Композитный бассейн FRANMER Бон, 5,7 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bon/</url>
+<price>1224891</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/bon/1.webp</picture>
+<description><![CDATA[Большая прямоугольная чаша с классическими пропорциями. Подходит для активного отдыха и семейных развлечений. Прост в уходе и сохраняет безупречный вид. Чаша из композита. Длина 5,7 м, ширина 3,0 м, глубина 1,5 м, объём 16 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,7 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">16 м³</param>
+</offer>
+<offer id="bordo-atol" available="true">
+<name>Композитный бассейн FRANMER Бордо Атол, 8,8 × 3,67 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bordo-atol/</url>
+<price>2017695</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/bordo-atol/1.webp</picture>
+<description><![CDATA[Просторная прямоугольная чаша премиум-класса. Подходит для плавания и отдыха. Качественные материалы обеспечивают долговечность. Чаша из композита. Длина 8,8 м, ширина 3,67 м, глубина 1,4–1,65 м, объём 32 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,8 м</param>
+<param name="Ширина">3,67 м</param>
+<param name="Глубина">1,4–1,65 м</param>
+<param name="Объём">32 м³</param>
+</offer>
+<offer id="bordo" available="true">
+<name>Композитный бассейн FRANMER Бордо, 6,5 × 3,67 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bordo/</url>
+<price>1670313</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/bordo/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/bordo/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/bordo/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/bordo/4.webp</picture>
+<description><![CDATA[Роскошная прямоугольная модель с переменной глубиной. Подходит для плавания, игр и релаксации. Вместительный объем делает его центром отдыха. Чаша из композита. Длина 6,5 м, ширина 3,67 м, глубина 1,4–1,65 м, объём 32 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,5 м</param>
+<param name="Ширина">3,67 м</param>
+<param name="Глубина">1,4–1,65 м</param>
+<param name="Объём">32 м³</param>
+</offer>
+<offer id="bryune-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Брюне (разборная, на фланцах), 1,82 × 1,82 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bryune-razbornaya-na-flantsah/</url>
+<price>313785</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/bryune/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/bryune/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/bryune/3.webp</picture>
+<description><![CDATA[Брюне (разборная, на фланцах) — композитная купель размером 1,82 × 1,82 м, глубина 1,5 м, объём 4,4 м³. Чаша из композита. Длина 1,82 м, ширина 1,82 м, глубина 1,5 м, объём 4,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,82 м</param>
+<param name="Ширина">1,82 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">4,4 м³</param>
+</offer>
+<offer id="bryune" available="true">
+<name>Композитная купель FRANMER Брюне, 1,82 × 1,82 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/bryune/</url>
+<price>261487</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/bryune/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/bryune/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/bryune/3.webp</picture>
+<description><![CDATA[Композитный бассейн с идеальной чашей 1,5 м глубиной: оптимальная глубина для плавания и отдыха. Безупречно гладкая поверхность, усиленные стенки и стойкость к любым температурам. Стильный дизайн, который преобразит ваш участок! Чаша из композита. Длина 1,82 м, ширина 1,82 м, глубина 1,5 м, объём 4,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,82 м</param>
+<param name="Ширина">1,82 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">4,4 м³</param>
+</offer>
+<offer id="de-palmer" available="true">
+<name>Композитный бассейн FRANMER Де Пальмьер, 5,3 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/de-palmer/</url>
+<price>1207799</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/de-palmer/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/de-palmer/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/de-palmer/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/de-palmer/4.webp</picture>
+<description><![CDATA[Элегантная прямоугольная модель премиум-класса. Широкая зона отдыха делает его особенно комфортным. Идеальное решение для респектабельных загородных резиденций. Чаша из композита. Длина 5,3 м, ширина 3,0 м, глубина 1,5 м, объём 16 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,3 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">16 м³</param>
+</offer>
+<offer id="denali" available="true">
+<name>Композитный бассейн MARSHALL Денали, 3,98 × 2,4 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/denali/</url>
+<price>606042</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/denali/1.webp</picture>
+<description><![CDATA[Денали — композитный бассейн MARSHALL размером 3,98 × 2,4 м, глубина 1,55 м, объём 13 м³. Чаша из композита. Длина 3,98 м, ширина 2,4 м, глубина 1,55 м, объём 13 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,98 м</param>
+<param name="Ширина">2,4 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">13 м³</param>
+</offer>
+<offer id="deyton" available="true">
+<name>Композитный бассейн FAROL Дейтон, 3,0 × 2,0 м</name>
+<vendor>FAROL</vendor>
+<url>https://franmerpools.ru/katalog/deyton/</url>
+<price>498450</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/deyton/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/deyton/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/deyton/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/deyton/4.webp</picture>
+<description><![CDATA[Дейтон — композитный бассейн FAROL размером 3,0 × 2,0 м, глубина 1,35 м. Чаша из композита. Длина 3,0 м, ширина 2,0 м, глубина 1,35 м. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,0 м</param>
+<param name="Ширина">2,0 м</param>
+<param name="Глубина">1,35 м</param>
+</offer>
+<offer id="dinar" available="true">
+<name>Композитный бассейн FRANMER Динар, 3,0 × 2,53 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/dinar/</url>
+<price>489874</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/dinar/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/dinar/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/dinar/3.webp</picture>
+<description><![CDATA[Компактный спа-бассейн с глубокой зоной. Подходит для гидромассажа. Удобные размеры позволяют установить его в ограниченном пространстве. Чаша из композита. Длина 3,0 м, ширина 2,53 м, глубина 0,92 м, объём 5,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,0 м</param>
+<param name="Ширина">2,53 м</param>
+<param name="Глубина">0,92 м</param>
+<param name="Объём">5,5 м³</param>
+</offer>
+<offer id="dizhon-atoll" available="true">
+<name>Композитный бассейн FRANMER Дижон Атолл, 12,92 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/dizhon-atoll/</url>
+<price>3037090</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/dizhon-atoll/1.webp</picture>
+<description><![CDATA[Усовершенствованная версия с защитным покрытием. Сохраняет чистоту воды и тепло. Особенно удобен в прохладную погоду. Чаша из композита. Длина 12,92 м, ширина 3,7 м, глубина 1,26–1,65 м, объём 40 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">12,92 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,26–1,65 м</param>
+<param name="Объём">40 м³</param>
+</offer>
+<offer id="dizhon" available="true">
+<name>Композитный бассейн FRANMER Дижон, 10,09 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/dizhon/</url>
+<price>2630323</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/dizhon/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/dizhon/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/dizhon/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/dizhon/4.webp</picture>
+<description><![CDATA[Солидный прямоугольный бассейн спортивного типа. Особенно хорош для тренировок по плаванию. Прочная конструкция гарантирует долгий срок службы. Чаша из композита. Длина 10,09 м, ширина 3,7 м, глубина 1,26–1,64 м, объём 40 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,09 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,26–1,64 м</param>
+<param name="Объём">40 м³</param>
+</offer>
+<offer id="dominika" available="true">
+<name>Композитный бассейн FAROL Доминика, 4,0 × 2,5 м</name>
+<vendor>FAROL</vendor>
+<url>https://franmerpools.ru/katalog/dominika/</url>
+<price>642650</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/dominika/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/dominika/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/dominika/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/dominika/4.webp</picture>
+<description><![CDATA[Доминика — композитный бассейн FAROL размером 4,0 × 2,5 м, глубина 1,4 м. Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,4 м. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,0 м</param>
+<param name="Ширина">2,5 м</param>
+<param name="Глубина">1,4 м</param>
+</offer>
+<offer id="dovil" available="true">
+<name>Композитный бассейн FRANMER Довиль, 6,5 × 3,5 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/dovil/</url>
+<price>1450962</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/dovil/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/dovil/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/dovil/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/dovil/4.webp</picture>
+<description><![CDATA[Классический прямоугольный бассейн премиум-класса. Идеален для комфортного отдыха и плавания. Стильный дизайн украсит любой участок. Чаша из композита. Длина 6,5 м, ширина 3,5 м, глубина 1,5 м, объём 20 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,5 м</param>
+<param name="Ширина">3,5 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">20 м³</param>
+</offer>
+<offer id="drammen" available="true">
+<name>Композитный бассейн FRANMER Драммен, 7,5 × 3,5 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/drammen/</url>
+<price>1780433</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/drammen/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/drammen/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/drammen/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/drammen/4.webp</picture>
+<description><![CDATA[Вместительный прямоугольный бассейн с переменной глубиной. Идеален для разнопланового отдыха. Прост в обслуживании и уходе. Чаша из композита. Длина 7,5 м, ширина 3,5 м, глубина 1,32–1,85 м, объём 39 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,5 м</param>
+<param name="Ширина">3,5 м</param>
+<param name="Глубина">1,32–1,85 м</param>
+<param name="Объём">39 м³</param>
+</offer>
+<offer id="elbrus" available="true">
+<name>Композитный бассейн MARSHALL Эльбрус, 6,5 × 3,67 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/elbrus/</url>
+<price>1150981</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/elbrus/1.webp</picture>
+<description><![CDATA[Эльбрус — композитный бассейн MARSHALL размером 6,5 × 3,67 м, глубина 1,4–1,65 м, объём 32 м³. Чаша из композита. Длина 6,5 м, ширина 3,67 м, глубина 1,4–1,65 м, объём 32 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,5 м</param>
+<param name="Ширина">3,67 м</param>
+<param name="Глубина">1,4–1,65 м</param>
+<param name="Объём">32 м³</param>
+</offer>
+<offer id="everest" available="true">
+<name>Композитный бассейн MARSHALL Эверест, 10,09 × 3,7 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/everest/</url>
+<price>1747877</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/everest/1.webp</picture>
+<description><![CDATA[Эверест — композитный бассейн MARSHALL размером 10,09 × 3,7 м, глубина 1,26–1,64 м, объём 40 м³. Чаша из композита. Длина 10,09 м, ширина 3,7 м, глубина 1,26–1,64 м, объём 40 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,09 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,26–1,64 м</param>
+<param name="Объём">40 м³</param>
+</offer>
+<offer id="eyger" available="true">
+<name>Композитный бассейн MARSHALL Эйгер, 6,12 × 3,0 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/eyger/</url>
+<price>1096806</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/eyger/1.webp</picture>
+<description><![CDATA[Эйгер — композитный бассейн MARSHALL размером 6,12 × 3,0 м, глубина 1,68 м, объём 23,4 м³. Чаша из композита. Длина 6,12 м, ширина 3,0 м, глубина 1,68 м, объём 23,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,12 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,68 м</param>
+<param name="Объём">23,4 м³</param>
+</offer>
+<offer id="ferde-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Фёрде (разборная, на фланцах), 2,18 × 1,77 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ferde-razbornaya-na-flantsah/</url>
+<price>345363</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/ferde/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ferde/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ferde/3.webp</picture>
+<description><![CDATA[Фёрде (разборная, на фланцах) — композитная купель размером 2,18 × 1,77 м, глубина 1,4 м, объём 4,4 м³. Чаша из композита. Длина 2,18 м, ширина 1,77 м, глубина 1,4 м, объём 4,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,18 м</param>
+<param name="Ширина">1,77 м</param>
+<param name="Глубина">1,4 м</param>
+<param name="Объём">4,4 м³</param>
+</offer>
+<offer id="ferde" available="true">
+<name>Композитная купель FRANMER Фёрде, 2,18 × 1,77 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ferde/</url>
+<price>287800</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/ferde/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ferde/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ferde/3.webp</picture>
+<description><![CDATA[Идеальна для контрастных процедур после сауны или как мини-бассейн для дачи. Надёжная, стильная и готова к установке без фундамента! Чаша из композита. Длина 2,18 м, ширина 1,77 м, глубина 1,4 м, объём 4,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,18 м</param>
+<param name="Ширина">1,77 м</param>
+<param name="Глубина">1,4 м</param>
+<param name="Объём">4,4 м³</param>
+</offer>
+<offer id="fisht" available="true">
+<name>Композитный бассейн MARSHALL Фишт, 6,2 × 3,0 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/fisht/</url>
+<price>844088</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/fisht/1.webp</picture>
+<description><![CDATA[Фишт — композитный бассейн MARSHALL размером 6,2 × 3,0 м, глубина 1,48 м, объём 18 м³. Чаша из композита. Длина 6,2 м, ширина 3,0 м, глубина 1,48 м, объём 18 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,2 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,48 м</param>
+<param name="Объём">18 м³</param>
+</offer>
+<offer id="fitsroy" available="true">
+<name>Композитный бассейн MARSHALL Фицрой, 8,2 × 3,7 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/fitsroy/</url>
+<price>1248074</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/fitsroy/1.webp</picture>
+<description><![CDATA[Фицрой — композитный бассейн MARSHALL размером 8,2 × 3,7 м, глубина 1,25–1,7 м, объём 38 м³. Чаша из композита. Длина 8,2 м, ширина 3,7 м, глубина 1,25–1,7 м, объём 38 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,2 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,25–1,7 м</param>
+<param name="Объём">38 м³</param>
+</offer>
+<offer id="fleri" available="true">
+<name>Композитный бассейн FRANMER Флери, 7,5 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/fleri/</url>
+<price>1641151</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/fleri/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/fleri/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/fleri/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/fleri/4.webp</picture>
+<description><![CDATA[Прямоугольная модель с плавным изменением глубины. Подходит как для плавания, так и для детских игр. Органично вписывается в ландшафт. Чаша из композита. Длина 7,5 м, ширина 3,0 м, глубина 1,2–1,81 м, объём 26 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,5 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,2–1,81 м</param>
+<param name="Объём">26 м³</param>
+</offer>
+<offer id="floran" available="true">
+<name>Композитный бассейн FRANMER Флоран, 4,08 × 2,78 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/floran/</url>
+<price>769545</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/floran/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/floran/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/floran/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/floran/4.webp</picture>
+<description><![CDATA[Элегантный композитный бассейн с плавными линиями и встроенной лестницей. Компактный, прочный и морозостойкий, он создаст в вашем саду атмосферу уюта и роскоши на долгие годы. Чаша из композита. Длина 4,08 м, ширина 2,78 м, глубина 1,55 м, объём 6,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,08 м</param>
+<param name="Ширина">2,78 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">6,7 м³</param>
+</offer>
+<offer id="fronte" available="true">
+<name>Композитный бассейн FRANMER Фронтье, 5,03 × 2,44 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/fronte/</url>
+<price>1026839</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/fronte/1.webp</picture>
+<description><![CDATA[Функциональная прямоугольная модель спортивного типа. Особенно хорош для тренировок по плаванию. Компактная ширина экономит пространство участка. Чаша из композита. Длина 5,03 м, ширина 2,44 м, глубина 1,55 м, объём 15 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,03 м</param>
+<param name="Ширина">2,44 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">15 м³</param>
+</offer>
+<offer id="furako" available="true">
+<name>Композитная купель FRANMER Фурако, 2,19 × 2,19 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/furako/</url>
+<price>161741</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/furako/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/furako/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/furako/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/furako/4.webp</picture>
+<description><![CDATA[Мини-купель объёмом 2,3 м³. Идеальна для контрастных процедур после сауны или как компактный бассейн для дачи. Надёжная, стильная и готова к установке без фундамента! Чаша из композита. Длина 2,19 м, ширина 2,19 м, глубина 1,17 м, объём 2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,19 м</param>
+<param name="Ширина">2,19 м</param>
+<param name="Глубина">1,17 м</param>
+<param name="Объём">2 м³</param>
+</offer>
+<offer id="horten" available="true">
+<name>Композитный бассейн FRANMER Хортен, 5,2 × 2,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/horten/</url>
+<price>1190382</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/horten/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/horten/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/horten/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/horten/4.webp</picture>
+<description><![CDATA[Вместительный прямоугольный бассейн с глубокой зоной. Подходит для активного отдыха и прыжков в воду. Прочная конструкция выдерживает интенсивное использование. Чаша из композита. Длина 5,2 м, ширина 2,9 м, глубина 1,55 м, объём 17 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,2 м</param>
+<param name="Ширина">2,9 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">17 м³</param>
+</offer>
+<offer id="kan" available="true">
+<name>Композитный бассейн FRANMER Кан, 7,25 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/kan/</url>
+<price>1698110</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/kan/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/kan/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/kan/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/kan/4.webp</picture>
+<description><![CDATA[Удлинённая прямоугольная чаша спортивного типа. Отличный выбор для любителей плавания. Прочная конструкция гарантирует долгий срок службы. Чаша из композита. Длина 7,25 м, ширина 3,0 м, глубина 1,5 м, объём 18 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,25 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">18 м³</param>
+</offer>
+<offer id="kapri" available="true">
+<name>Композитный бассейн FAROL Капри, 5,0 × 2,7 м</name>
+<vendor>FAROL</vendor>
+<url>https://franmerpools.ru/katalog/kapri/</url>
+<price>702950</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/kapri/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/kapri/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/kapri/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/kapri/4.webp</picture>
+<description><![CDATA[Капри — композитный бассейн FAROL размером 5,0 × 2,7 м, глубина 1,43 м. Чаша из композита. Длина 5,0 м, ширина 2,7 м, глубина 1,43 м. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,0 м</param>
+<param name="Ширина">2,7 м</param>
+<param name="Глубина">1,43 м</param>
+</offer>
+<offer id="kili-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Кили (разборная, на фланцах), 1,98 × 1,68 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/kili-razbornaya-na-flantsah/</url>
+<price>247255</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/kili/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/4.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/5.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/6.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/7.webp</picture>
+<description><![CDATA[Кили (разборная, на фланцах) — композитная купель размером 1,98 × 1,68 м, глубина 1 м, объём 2,6 м³. Чаша из композита. Длина 1,98 м, ширина 1,68 м, глубина 1 м, объём 2,6 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,98 м</param>
+<param name="Ширина">1,68 м</param>
+<param name="Глубина">1 м</param>
+<param name="Объём">2,6 м³</param>
+</offer>
+<offer id="kili" available="true">
+<name>Композитная купель FRANMER Кили, 1,98 × 1,68 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/kili/</url>
+<price>206043</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/kili/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/kili/4.webp</picture>
+<description><![CDATA[Компактная купель — идеальное решение для бани и сада. Быстро охлаждает после парилки, размещается в любом уголке. Прочная, стильная и оздоравливающая — погружение в здоровье и комфорт! Чаша из композита. Длина 1,98 м, ширина 1,68 м, глубина 1 м, объём 2,6 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,98 м</param>
+<param name="Ширина">1,68 м</param>
+<param name="Глубина">1 м</param>
+<param name="Объём">2,6 м³</param>
+</offer>
+<offer id="konyak" available="true">
+<name>Композитный бассейн FRANMER Коньяк, 10,02 × 3,68 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/konyak/</url>
+<price>2585589</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/konyak/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/konyak/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/konyak/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/konyak/4.webp</picture>
+<description><![CDATA[Роскошная прямоугольная модель с увеличенным объемом. Прекрасный выбор для респектабельных резиденций. Вместительный объем делает его центром отдыха. Чаша из композита. Длина 10,02 м, ширина 3,68 м, глубина 1,23–1,9 м, объём 41,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,02 м</param>
+<param name="Ширина">3,68 м</param>
+<param name="Глубина">1,23–1,9 м</param>
+<param name="Объём">41,8 м³</param>
+</offer>
+<offer id="korsika" available="true">
+<name>Композитный бассейн FRANMER Корсика, 6,12 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/korsika/</url>
+<price>1493307</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/korsika/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/korsika/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/korsika/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/korsika/4.webp</picture>
+<description><![CDATA[Вместительная прямоугольная модель спортивного типа. Глубокая зона хороша для плавания и ныряния. Подходит для установки в фитнес-зонах. Чаша из композита. Длина 6,12 м, ширина 3,0 м, глубина 1,68 м, объём 23,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,12 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,68 м</param>
+<param name="Объём">23,4 м³</param>
+</offer>
+<offer id="ksabiya-plus" available="true">
+<name>Композитный бассейн FRANMER Ксабия+, 10,9 × 4,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ksabiya-plus/</url>
+<price>3236283</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/ksabiya-plus/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya-plus/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya-plus/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya-plus/4.webp</picture>
+<description><![CDATA[Усовершенствованная версия с защитной системой. Сохраняет чистоту воды и уменьшает испарение. Особенно удобен в межсезонье. Чаша из композита. Длина 10,9 м, ширина 4,04 м, глубина 1,31–1,85 м, объём 68 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,9 м</param>
+<param name="Ширина">4,04 м</param>
+<param name="Глубина">1,31–1,85 м</param>
+<param name="Объём">68 м³</param>
+</offer>
+<offer id="ksabiya" available="true">
+<name>Композитный бассейн FRANMER Ксабия, 10,9 × 4,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ksabiya/</url>
+<price>2940728</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/ksabiya/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/ksabiya/4.webp</picture>
+<description><![CDATA[Огромный прямоугольный бассейн премиум-класса. Подходит для плавания и активного отдыха. Вместительный объем позволяет комфортно проводить время большой компанией. Чаша из композита. Длина 10,9 м, ширина 4,04 м, глубина 1,31–1,85 м, объём 68 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,9 м</param>
+<param name="Ширина">4,04 м</param>
+<param name="Глубина">1,31–1,85 м</param>
+<param name="Объём">68 м³</param>
+</offer>
+<offer id="le-man" available="true">
+<name>Композитный бассейн FRANMER Ле Ман, 10,9 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/le-man/</url>
+<price>2875715</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/le-man/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/le-man/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/le-man/3.webp</picture>
+<description><![CDATA[Просторная прямоугольная чаша с широкими ступенями. Идеален для плавания, игр с детьми и расслабления. Лёгкий в использовании и уходе, отлично вписывается в частный участок. Чаша из композита. Длина 10,9 м, ширина 3,7 м, глубина 1,26–1,64 м, объём 42 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,9 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,26–1,64 м</param>
+<param name="Объём">42 м³</param>
+</offer>
+<offer id="lill-mini" available="true">
+<name>Композитный бассейн FRANMER Лилль мини, 5,09 × 2,05 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/lill-mini/</url>
+<price>710693</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/lill-mini/1.webp</picture>
+<description><![CDATA[Удлинённая модель для детского отдыха. Идеален для игр и обучения плаванию. Безопасная глубина и удобные бортики. Чаша из композита. Длина 5,09 м, ширина 2,05 м, глубина 0,9 м, объём 7,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,09 м</param>
+<param name="Ширина">2,05 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">7,8 м³</param>
+</offer>
+<offer id="lion-mini" available="true">
+<name>Композитный бассейн FRANMER Лион мини, 4,55 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/lion-mini/</url>
+<price>642617</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/lion-mini/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion-mini/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion-mini/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion-mini/4.webp</picture>
+<description><![CDATA[Овальный детский бассейн увеличенного размера. Подходит для активных игр в воде. Прочная конструкция обеспечивает безопасность. Чаша из композита. Длина 4,55 м, ширина 3,0 м, глубина 0,9 м, объём 6,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,55 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">6,5 м³</param>
+</offer>
+<offer id="lion" available="true">
+<name>Композитный бассейн FRANMER Лион, 4,5 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/lion/</url>
+<price>919161</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/lion/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/lion/4.webp</picture>
+<description><![CDATA[Вместительная овальная чаша с оптимальной глубиной. Подходит как для активного плавания, так и для вечернего релакса. Удобная лестница делает использование комфортным. Чаша из композита. Длина 4,5 м, ширина 3,0 м, глубина 1,48 м, объём 15 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,5 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,48 м</param>
+<param name="Объём">15 м³</param>
+</offer>
+<offer id="logan" available="true">
+<name>Композитный бассейн MARSHALL Логан, 9,0 × 3,7 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/logan/</url>
+<price>1618100</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/logan/1.webp</picture>
+<description><![CDATA[Логан — композитный бассейн MARSHALL размером 9,0 × 3,7 м, глубина 1,3–1,9 м, объём 40 м³. Чаша из композита. Длина 9,0 м, ширина 3,7 м, глубина 1,3–1,9 м, объём 40 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">9,0 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,3–1,9 м</param>
+<param name="Объём">40 м³</param>
+</offer>
+<offer id="lyuberon" available="true">
+<name>Композитный бассейн MARSHALL Люберон, 7,25 × 3,0 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/lyuberon/</url>
+<price>1231440</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/lyuberon/1.webp</picture>
+<description><![CDATA[Люберон — композитный бассейн MARSHALL размером 7,25 × 3,0 м, глубина 1,5 м, объём 18 м³. Чаша из композита. Длина 7,25 м, ширина 3,0 м, глубина 1,5 м, объём 18 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,25 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">18 м³</param>
+</offer>
+<offer id="malta" available="true">
+<name>Композитный бассейн FRANMER Мальта, 10,0 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/malta/</url>
+<price>2235935</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/malta/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/malta/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/malta/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/malta/4.webp</picture>
+<description><![CDATA[Вместительная модель премиум-класса. Идеален для плавания и активного отдыха. Прочная конструкция выдерживает интенсивные нагрузки. Чаша из композита. Длина 10,0 м, ширина 3,7 м, глубина 1,3–1,9 м, объём 41 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,0 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,3–1,9 м</param>
+<param name="Объём">41 м³</param>
+</offer>
+<offer id="manhetten" available="true">
+<name>Композитный бассейн FRANMER Манхэттен, 8,2 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/manhetten/</url>
+<price>1796202</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/manhetten/fm.webp</picture>
+<picture>https://franmerpools.ru/img/m/manhetten/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/manhetten/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/manhetten/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/manhetten/4.webp</picture>
+<description><![CDATA[Стильный бассейн премиум-класса нетривиальной формы. Подходит для плавания и вечернего релакса. Качественная отделка подчеркивает его статус. Чаша из композита. Длина 8,2 м, ширина 3,7 м, глубина 1,25–1,7 м, объём 38 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,2 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,25–1,7 м</param>
+<param name="Объём">38 м³</param>
+</offer>
+<offer id="marsel-atoll" available="true">
+<name>Композитный бассейн FRANMER Марсель Атолл, 9,95 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/marsel-atoll/</url>
+<price>2180221</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/marsel-atoll/1.webp</picture>
+<description><![CDATA[Просторный прямоугольный бассейн с системой защиты. Подходит для круглогодичного использования. Качественные материалы гарантируют долгий срок службы. Чаша из композита. Длина 9,95 м, ширина 3,7 м, глубина 1,26–1,7 м, объём 32 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">9,95 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,26–1,7 м</param>
+<param name="Объём">32 м³</param>
+</offer>
+<offer id="marsel" available="true">
+<name>Композитный бассейн FRANMER Марсель, 7,86 × 3,66 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/marsel/</url>
+<price>1786361</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/marsel/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/marsel/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/marsel/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/marsel/4.webp</picture>
+<description><![CDATA[Просторный прямоугольный бассейн премиум-класса. Отличное решение для активного отдыха. Вместительный объем позволяет комфортно проводить время компанией. Чаша из композита. Длина 7,86 м, ширина 3,66 м, глубина 1,25–1,72 м, объём 32 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,86 м</param>
+<param name="Ширина">3,66 м</param>
+<param name="Глубина">1,25–1,72 м</param>
+<param name="Объём">32 м³</param>
+</offer>
+<offer id="martig" available="true">
+<name>Композитный бассейн FRANMER Мартиг, 6,2 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/martig/</url>
+<price>1391594</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/martig/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/martig/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/martig/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/martig/4.webp</picture>
+<description><![CDATA[Удлинённый овальный бассейн с увеличенной шириной. Особенно хорош для активных водных развлечений. Прочная конструкция выдерживает интенсивные нагрузки. Чаша из композита. Длина 6,2 м, ширина 3,7 м, глубина 1,48 м, объём 2,2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,2 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,48 м</param>
+<param name="Объём">2,2 м³</param>
+</offer>
+<offer id="martinika-atoll" available="true">
+<name>Композитный бассейн FRANMER Мартиника Атолл, 7,26 × 2,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/martinika-atoll/</url>
+<price>1340017</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/martinika-atoll/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika-atoll/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika-atoll/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika-atoll/4.webp</picture>
+<description><![CDATA[Большая модель с увеличенной длиной. Подходит для активного плавания и отдыха. Удобная глубина делает его универсальным. Чаша из композита. Длина 7,26 м, ширина 2,9 м, глубина 1,62 м, объём 17,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,26 м</param>
+<param name="Ширина">2,9 м</param>
+<param name="Глубина">1,62 м</param>
+<param name="Объём">17,5 м³</param>
+</offer>
+<offer id="martinika" available="true">
+<name>Композитный бассейн FRANMER Мартиника, 5,66 × 2,76 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/martinika/</url>
+<price>1109155</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/martinika/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/martinika/4.webp</picture>
+<description><![CDATA[Элегантный бассейн с изящными линиями и мелководной зоной для загара. Удобные ступени, подводное сиденье и поручень создают идеальное место для отдыха и плавания. Практичность, стиль и комфорт — в одном решении! Чаша из композита. Длина 5,66 м, ширина 2,76 м, глубина 1,62 м, объём 17,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,66 м</param>
+<param name="Ширина">2,76 м</param>
+<param name="Глубина">1,62 м</param>
+<param name="Объём">17,5 м³</param>
+</offer>
+<offer id="matterhorn" available="true">
+<name>Композитный бассейн MARSHALL Маттерхорн, 7,1 × 3,6 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/matterhorn/</url>
+<price>1329894</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/matterhorn/1.webp</picture>
+<description><![CDATA[Маттерхорн — композитный бассейн MARSHALL размером 7,1 × 3,6 м, глубина 1,3–1,8 м, объём 28 м³. Чаша из композита. Длина 7,1 м, ширина 3,6 м, глубина 1,3–1,8 м, объём 28 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,1 м</param>
+<param name="Ширина">3,6 м</param>
+<param name="Глубина">1,3–1,8 м</param>
+<param name="Объём">28 м³</param>
+</offer>
+<offer id="molde-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Мольде (разборная, на фланцах), 2,1 × 1,6 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/molde-razbornaya-na-flantsah/</url>
+<price>344070</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/molde/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/molde/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/molde/3.webp</picture>
+<description><![CDATA[Мольде (разборная, на фланцах) — композитная купель размером 2,1 × 1,6 м, глубина 1,5 м, объём 3,8 м³. Чаша из композита. Длина 2,1 м, ширина 1,6 м, глубина 1,5 м, объём 3,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,6 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">3,8 м³</param>
+</offer>
+<offer id="molde" available="true">
+<name>Композитная купель FRANMER Мольде, 2,1 × 1,6 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/molde/</url>
+<price>286728</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/molde/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/molde/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/molde/3.webp</picture>
+<description><![CDATA[Идеальная мини‑купель, где всегда чувствуешь дно под ногами. Оптимальные пропорции, компактность и уверенность — для полного расслабления и безопасности после сауны! Чаша из композита. Длина 2,1 м, ширина 1,6 м, глубина 1,5 м, объём 3,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,6 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">3,8 м³</param>
+</offer>
+<offer id="moley-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Молей (разборная, на фланцах), 2,3 × 2,3 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/moley-razbornaya-na-flantsah/</url>
+<price>527977</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/moley/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/4.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/5.webp</picture>
+<description><![CDATA[Молей (разборная, на фланцах) — композитная купель размером 2,3 × 2,3 м, глубина 2 м, объём 7,5 м³. Чаша из композита. Длина 2,3 м, ширина 2,3 м, глубина 2 м, объём 7,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,3 м</param>
+<param name="Ширина">2,3 м</param>
+<param name="Глубина">2 м</param>
+<param name="Объём">7,5 м³</param>
+</offer>
+<offer id="moley" available="true">
+<name>Композитная купель FRANMER Молей, 2,3 × 2,3 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/moley/</url>
+<price>439981</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/moley/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/moley/4.webp</picture>
+<description><![CDATA[Одна из самых глубоких композитных купелей (2 м). Идеальна для контрастных процедур после сауны или как компактный бассейн летом. Надёжна и функциональна! Чаша из композита. Длина 2,3 м, ширина 2,3 м, глубина 2 м, объём 7,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,3 м</param>
+<param name="Ширина">2,3 м</param>
+<param name="Глубина">2 м</param>
+<param name="Объём">7,5 м³</param>
+</offer>
+<offer id="monako-plus" available="true">
+<name>Композитный бассейн FRANMER Монако+, 8,66 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/monako-plus/</url>
+<price>2062226</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/monako-plus/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/monako-plus/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/monako-plus/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/monako-plus/4.webp</picture>
+<description><![CDATA[Овальная модель с плавным входом. Идеален для детей и пожилых людей. Безопасная конструкция делает купание комфортным. Чаша из композита. Длина 8,66 м, ширина 3,7 м, объём 31 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,66 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Объём">31 м³</param>
+</offer>
+<offer id="monblan" available="true">
+<name>Композитный бассейн MARSHALL Монблан, 4,66 × 2,66 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/monblan/</url>
+<price>723037</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/monblan/1.webp</picture>
+<description><![CDATA[Монблан — композитный бассейн MARSHALL размером 4,66 × 2,66 м, глубина 1,55 м, объём 15 м³. Чаша из композита. Длина 4,66 м, ширина 2,66 м, глубина 1,55 м, объём 15 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,66 м</param>
+<param name="Ширина">2,66 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">15 м³</param>
+</offer>
+<offer id="narbonn" available="true">
+<name>Композитный бассейн FRANMER Нарбонн, 9,0 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/narbonn/</url>
+<price>1980054</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/narbonn/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/narbonn/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/narbonn/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/narbonn/4.webp</picture>
+<description><![CDATA[Вместительный прямоугольный бассейн с переменной глубиной. Хорош как для плавания, так и для игр. Органично вписывается в ландшафтный дизайн. Чаша из композита. Длина 9,0 м, ширина 3,0 м, глубина 1,2–2 м, объём 31 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">9,0 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,2–2 м</param>
+<param name="Объём">31 м³</param>
+</offer>
+<offer id="narvik" available="true">
+<name>Композитный бассейн FRANMER Нарвик, 6,15 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/narvik/</url>
+<price>1435557</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/narvik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/narvik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/narvik/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/narvik/4.webp</picture>
+<description><![CDATA[Солидный прямоугольный бассейн с увеличенным объемом. Отличный выбор для больших семей. Удобная глубина делает его безопасным для детей. Чаша из композита. Длина 6,15 м, ширина 3,0 м, глубина 1,68 м, объём 22 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,15 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,68 м</param>
+<param name="Объём">22 м³</param>
+</offer>
+<offer id="nitstsa-mini" available="true">
+<name>Композитный бассейн FRANMER Ницца мини, 3,32 × 3,32 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/nitstsa-mini/</url>
+<price>545587</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/nitstsa-mini/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/nitstsa-mini/2.webp</picture>
+<description><![CDATA[Небольшой детский бассейн круглой формы. Безопасная глубина идеальна для первых уроков плавания. Яркий дизайн нравится детям. Чаша из композита. Длина 3,32 м, ширина 3,32 м, глубина 0,83 м, объём 6 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,32 м</param>
+<param name="Ширина">3,32 м</param>
+<param name="Глубина">0,83 м</param>
+<param name="Объём">6 м³</param>
+</offer>
+<offer id="nitstsa" available="true">
+<name>Композитный бассейн FRANMER Ницца, 4,0 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/nitstsa/</url>
+<price>777815</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/nitstsa/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/nitstsa/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/nitstsa/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/nitstsa/4.webp</picture>
+<description><![CDATA[Оазис полного расслабления: почти круглая чаша и широкая лестница‑диван с поручнем безопасности. Спроектирован для максимального комфорта — просто наслаждайтесь ласковой водой и отдыхом! Чаша из композита. Длина 4,0 м, ширина 3,7 м, глубина 1,4 м, объём 11 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,0 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,4 м</param>
+<param name="Объём">11 м³</param>
+</offer>
+<offer id="olimp" available="true">
+<name>Композитный бассейн MARSHALL Олимп, 7,5 × 3,5 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/olimp/</url>
+<price>1317663</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/olimp/1.webp</picture>
+<description><![CDATA[Олимп — композитный бассейн MARSHALL размером 7,5 × 3,5 м, глубина 1,32–1,85 м, объём 39 м³. Чаша из композита. Длина 7,5 м, ширина 3,5 м, глубина 1,32–1,85 м, объём 39 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,5 м</param>
+<param name="Ширина">3,5 м</param>
+<param name="Глубина">1,32–1,85 м</param>
+<param name="Объём">39 м³</param>
+</offer>
+<offer id="olimpik" available="true">
+<name>Композитный бассейн FRANMER Олимпик, 12,9 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/olimpik/</url>
+<price>3245539</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/olimpik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/olimpik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/olimpik/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/olimpik/4.webp</picture>
+<description><![CDATA[Вместительный прямоугольный бассейн спортивного типа. Особенно хорош для тренировок по плаванию. Прочная конструкция выдерживает интенсивные нагрузки. Чаша из композита. Длина 12,9 м, ширина 3,7 м, глубина 1,2–1,68 м, объём 54 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">12,9 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,2–1,68 м</param>
+<param name="Объём">54 м³</param>
+</offer>
+<offer id="orlean" available="true">
+<name>Композитный бассейн FRANMER Орлеан, 9,0 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/orlean/</url>
+<price>2791572</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/orlean/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/orlean/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/orlean/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/orlean/4.webp</picture>
+<description><![CDATA[Просторная прямоугольная модель с увеличенным объемом. Идеален для активного отдыха. Удобная глубина делает его универсальным. Чаша из композита. Длина 9,0 м, ширина 3,7 м, глубина 1,3–1,9 м, объём 40 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">9,0 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,3–1,9 м</param>
+<param name="Объём">40 м³</param>
+</offer>
+<offer id="pamir" available="true">
+<name>Композитный бассейн MARSHALL Памир, 5,2 × 2,9 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/pamir/</url>
+<price>853104</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/pamir/1.webp</picture>
+<description><![CDATA[Памир — композитный бассейн MARSHALL размером 5,2 × 2,9 м, глубина 1,55 м, объём 17 м³. Чаша из композита. Длина 5,2 м, ширина 2,9 м, глубина 1,55 м, объём 17 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,2 м</param>
+<param name="Ширина">2,9 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">17 м³</param>
+</offer>
+<offer id="porto-plus" available="true">
+<name>Композитный бассейн FRANMER Порто+, 14,1 × 4,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/porto-plus/</url>
+<price>4404889</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/porto-plus/1.webp</picture>
+<description><![CDATA[Усовершенствованная версия с системой защиты. Подходит для круглогодичного использования. Качественные материалы гарантируют долгий срок службы. Чаша из композита. Длина 14,1 м, ширина 4,04 м, глубина 1,4–1,85 м, объём 83 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">14,1 м</param>
+<param name="Ширина">4,04 м</param>
+<param name="Глубина">1,4–1,85 м</param>
+<param name="Объём">83 м³</param>
+</offer>
+<offer id="porto" available="true">
+<name>Композитный бассейн FRANMER Порто, 14,1 × 4,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/porto/</url>
+<price>4074896</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/porto/1.webp</picture>
+<description><![CDATA[Огромный прямоугольный бассейн премиум-класса. Идеальное решение для роскошных резиденций. Вместительный объем делает его центром отдыха. Чаша из композита. Длина 14,1 м, ширина 4,04 м, глубина 1,4–1,85 м, объём 83 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">14,1 м</param>
+<param name="Ширина">4,04 м</param>
+<param name="Глубина">1,4–1,85 м</param>
+<param name="Объём">83 м³</param>
+</offer>
+<offer id="premer-spa" available="true">
+<name>Композитный бассейн FRANMER Премьер-СПА, 12,0 × 4,4 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/premer-spa/</url>
+<price>4219622</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/premer-spa/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/premer-spa/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/premer-spa/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/premer-spa/4.webp</picture>
+<description><![CDATA[Просторная прямоугольная модель с зоной гидромассажа. Подходит для релаксации и водных процедур. Удобная глубина делает его универсальным. Чаша из композита. Длина 12,0 м, ширина 4,4 м, глубина 1,5–1,8 м, объём 55 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">12,0 м</param>
+<param name="Ширина">4,4 м</param>
+<param name="Глубина">1,5–1,8 м</param>
+<param name="Объём">55 м³</param>
+</offer>
+<offer id="reynir-l" available="true">
+<name>Композитный бассейн MARSHALL Рейнир L, 8,0 × 3,25 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/reynir-l/</url>
+<price>1310376</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/reynir-l/1.webp</picture>
+<description><![CDATA[Рейнир L — композитный бассейн MARSHALL размером 8,0 × 3,25 м, глубина 1,65 м, объём 36 м³. Чаша из композита. Длина 8,0 м, ширина 3,25 м, глубина 1,65 м, объём 36 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,0 м</param>
+<param name="Ширина">3,25 м</param>
+<param name="Глубина">1,65 м</param>
+<param name="Объём">36 м³</param>
+</offer>
+<offer id="reynir" available="true">
+<name>Композитный бассейн MARSHALL Рейнир, 6,0 × 3,25 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/reynir/</url>
+<price>1034420</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/reynir/1.webp</picture>
+<description><![CDATA[Рейнир — композитный бассейн MARSHALL размером 6,0 × 3,25 м, глубина 1,65 м, объём 27 м³. Чаша из композита. Длина 6,0 м, ширина 3,25 м, глубина 1,65 м, объём 27 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,0 м</param>
+<param name="Ширина">3,25 м</param>
+<param name="Глубина">1,65 м</param>
+<param name="Объём">27 м³</param>
+</offer>
+<offer id="rir-perelivnogo-tipa" available="true">
+<name>Композитный бассейн FRANMER РиР переливного типа, 2,44 × 2,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/rir-perelivnogo-tipa/</url>
+<price>447247</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/rir-perelivnogo-tipa/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/rir-perelivnogo-tipa/2.webp</picture>
+<description><![CDATA[Усовершенствованная версия с системой перелива. Обеспечивает кристально чистую воду. Особенно хорош для регулярного использования. Чаша из композита. Длина 2,44 м, ширина 2,04 м, глубина 1 м, объём 3 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,44 м</param>
+<param name="Ширина">2,04 м</param>
+<param name="Глубина">1 м</param>
+<param name="Объём">3 м³</param>
+</offer>
+<offer id="rir-skimmernogo-tipa" available="true">
+<name>Композитный бассейн FRANMER РиР-Скиммерного типа, 2,44 × 2,04 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/rir-skimmernogo-tipa/</url>
+<price>343558</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/rir-skimmernogo-tipa/1.webp</picture>
+<description><![CDATA[Компактный прямоугольный спа-бассейн. Идеален для небольших участков. Удобная глубина делает его безопасным. Чаша из композита. Длина 2,44 м, ширина 2,04 м, глубина 1 м, объём 3 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,44 м</param>
+<param name="Ширина">2,04 м</param>
+<param name="Глубина">1 м</param>
+<param name="Объём">3 м³</param>
+</offer>
+<offer id="riser-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Рисер (разборная, на фланцах), 2,28 × 1,88 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/riser-razbornaya-na-flantsah/</url>
+<price>451800</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/riser/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/riser/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/riser/3.webp</picture>
+<description><![CDATA[Рисер (разборная, на фланцах) — композитная купель размером 2,28 × 1,88 м, глубина 1,7 м, объём 6,2 м³. Чаша из композита. Длина 2,28 м, ширина 1,88 м, глубина 1,7 м, объём 6,2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,28 м</param>
+<param name="Ширина">1,88 м</param>
+<param name="Глубина">1,7 м</param>
+<param name="Объём">6,2 м³</param>
+</offer>
+<offer id="riser" available="true">
+<name>Композитная купель FRANMER Рисер, 2,28 × 1,88 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/riser/</url>
+<price>376499</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/riser/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/riser/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/riser/3.webp</picture>
+<description><![CDATA[Идеальная разборная SPA-купель объёмом 6.2 м³. Конструкция позволяет установить даже в узком помещении. Стильная, компактная, надёжная — освежающий отдых рядом с парилкой! Чаша из композита. Длина 2,28 м, ширина 1,88 м, глубина 1,7 м, объём 6,2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,28 м</param>
+<param name="Ширина">1,88 м</param>
+<param name="Глубина">1,7 м</param>
+<param name="Объём">6,2 м³</param>
+</offer>
+<offer id="rivera" available="true">
+<name>Композитный бассейн FRANMER Ривьера, 12,0 × 4,4 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/rivera/</url>
+<price>3758677</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/rivera/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/rivera/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/rivera/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/rivera/4.webp</picture>
+<description><![CDATA[Роскошный прямоугольный бассейн с увеличенным объемом. Идеален для плавания и вечернего релакса. Качественная отделка подчеркивает его статус. Чаша из композита. Длина 12,0 м, ширина 4,4 м, объём 56 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">12,0 м</param>
+<param name="Ширина">4,4 м</param>
+<param name="Объём">56 м³</param>
+</offer>
+<offer id="romaks" available="true">
+<name>Композитный бассейн FRANMER Ромакс, 2,38 × 2,38 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/romaks/</url>
+<price>601631</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/romaks/1.webp</picture>
+<description><![CDATA[Небольшой квадратный спа-бассейн. Идеален для водных процедур. Компактные размеры делают его удобным для небольших террас. Чаша из композита. Длина 2,38 м, ширина 2,38 м, глубина 0,98 м, объём 1,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,38 м</param>
+<param name="Ширина">2,38 м</param>
+<param name="Глубина">0,98 м</param>
+<param name="Объём">1,7 м³</param>
+</offer>
+<offer id="ruan" available="true">
+<name>Композитный бассейн FRANMER Руан, 3,98 × 2,61 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ruan/</url>
+<price>860922</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/ruan/1.webp</picture>
+<description><![CDATA[Просторная прямоугольная модель с увеличенной глубиной. Прекрасно подходит для плавания и активных водных развлечений. Устойчив к нагрузкам, сохраняет презентабельный вид годами. Чаша из композита. Длина 3,98 м, ширина 2,61 м, глубина 1,55 м, объём 12,37 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,98 м</param>
+<param name="Ширина">2,61 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">12,37 м³</param>
+</offer>
+<offer id="savoy-plus" available="true">
+<name>Композитный бассейн FRANMER Савой+, 8,4 × 4,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/savoy-plus/</url>
+<price>2394767</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/savoy-plus/1.webp</picture>
+<description><![CDATA[Усовершенствованная версия с защитным покрытием. Сохраняет чистоту воды и тепло. Особенно удобен в межсезонье. Чаша из композита. Длина 8,4 м, ширина 4,0 м, глубина 1,3–1,8 м, объём 41 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,4 м</param>
+<param name="Ширина">4,0 м</param>
+<param name="Глубина">1,3–1,8 м</param>
+<param name="Объём">41 м³</param>
+</offer>
+<offer id="savoy" available="true">
+<name>Композитный бассейн FRANMER Савой, 8,4 × 4,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/savoy/</url>
+<price>2114060</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/savoy/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/savoy/2.webp</picture>
+<description><![CDATA[Вместительный прямоугольный бассейн с плавным переходом глубины. Отличный выбор для любителей плавания. Прочная конструкция гарантирует долгий срок службы. Чаша из композита. Длина 8,4 м, ширина 4,0 м, глубина 1,3–1,8 м, объём 41 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,4 м</param>
+<param name="Ширина">4,0 м</param>
+<param name="Глубина">1,3–1,8 м</param>
+<param name="Объём">41 м³</param>
+</offer>
+<offer id="sen-trope" available="true">
+<name>Композитный бассейн FRANMER Сен-Тропе, 8,0 × 3,7 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/sen-trope/</url>
+<price>2137985</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/sen-trope/fm.webp</picture>
+<picture>https://franmerpools.ru/img/m/sen-trope/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/sen-trope/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/sen-trope/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/sen-trope/4.webp</picture>
+<description><![CDATA[Роскошный бассейн с переменной глубиной. Прекрасный выбор для респектабельных резиденций. Вместительный объем делает его центром отдыха. Чаша из композита. Длина 8,0 м, ширина 3,7 м, глубина 1,3–1,8 м, объём 41 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,0 м</param>
+<param name="Ширина">3,7 м</param>
+<param name="Глубина">1,3–1,8 м</param>
+<param name="Объём">41 м³</param>
+</offer>
+<offer id="spa-perelivnogo-tipa" available="true">
+<name>Композитный бассейн FRANMER Спа переливного типа, 3,0 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/spa-perelivnogo-tipa/</url>
+<price>576352</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/spa-perelivnogo-tipa/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-perelivnogo-tipa/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-perelivnogo-tipa/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-perelivnogo-tipa/4.webp</picture>
+<description><![CDATA[Круглый спа-бассейн с системой перелива. Подходит для комфортного отдыха. Качественные материалы гарантируют долгий срок службы. Чаша из композита. Длина 3,0 м, ширина 3,0 м, глубина 0,9 м, объём 2,2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">3,0 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">2,2 м³</param>
+</offer>
+<offer id="spa-skimmernogo-tipa" available="true">
+<name>Композитный бассейн FRANMER СПА Скиммерного типа, 2,4 × 2,4 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/spa-skimmernogo-tipa/</url>
+<price>358815</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/spa-skimmernogo-tipa/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-skimmernogo-tipa/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-skimmernogo-tipa/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/spa-skimmernogo-tipa/4.webp</picture>
+<description><![CDATA[Круглый спа-бассейн с системой очистки. Подходит для регулярного использования. Прост в обслуживании и уходе. Чаша из композита. Длина 2,4 м, ширина 2,4 м, глубина 0,9 м, объём 2 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,4 м</param>
+<param name="Ширина">2,4 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">2 м³</param>
+</offer>
+<offer id="swimtrack-56" available="true">
+<name>Композитный бассейн FRANMER SwimTrack 56, 5,67 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/swimtrack-56/</url>
+<price>1070998</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/swimtrack-56/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-56/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-56/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-56/4.webp</picture>
+<description><![CDATA[Компактная версия плавательной дорожки. Подходит для небольших участков. Удобная глубина делает тренировки комфортными. Чаша из композита. Длина 5,67 м, ширина 1,9 м, глубина 1,35–1,72 м, объём 16 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,67 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">1,35–1,72 м</param>
+<param name="Объём">16 м³</param>
+</offer>
+<offer id="swimtrack-61" available="true">
+<name>Композитный бассейн FRANMER SwimTrack 61, 6,16 × 1,9 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/swimtrack-61/</url>
+<price>1147412</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/swimtrack-61/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-61/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-61/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/swimtrack-61/4.webp</picture>
+<description><![CDATA[Удлинённая прямоугольная модель для плавательных дорожек. Идеален для тренировок. Компактная ширина экономит пространство. Чаша из композита. Длина 6,16 м, ширина 1,9 м, глубина 1,35–1,72 м, объём 17,4 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">6,16 м</param>
+<param name="Ширина">1,9 м</param>
+<param name="Глубина">1,35–1,72 м</param>
+<param name="Объём">17,4 м³</param>
+</offer>
+<offer id="tensberg-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Тёнсберг (разборная, на фланцах), 2,1 × 1,89 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/tensberg-razbornaya-na-flantsah/</url>
+<price>328862</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/tensberg/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/tensberg/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/tensberg/3.webp</picture>
+<description><![CDATA[Тёнсберг (разборная, на фланцах) — композитная купель размером 2,1 × 1,89 м, глубина 1,2 м, объём 3,7 м³. Чаша из композита. Длина 2,1 м, ширина 1,89 м, глубина 1,2 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,89 м</param>
+<param name="Глубина">1,2 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="tensberg" available="true">
+<name>Композитная купель FRANMER Тёнсберг, 2,1 × 1,89 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/tensberg/</url>
+<price>274049</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/tensberg/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/tensberg/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/tensberg/3.webp</picture>
+<description><![CDATA[Компактная купель. Минимальная глубина делает её идеальной для контрастных процедур даже детям и не умеющим плавать — спокойный отдых с максимальной безопасностью! Чаша из композита. Длина 2,1 м, ширина 1,89 м, глубина 1,2 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,1 м</param>
+<param name="Ширина">1,89 м</param>
+<param name="Глубина">1,2 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="tibet" available="true">
+<name>Композитный бассейн MARSHALL Тибет, 4,0 × 2,5 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/tibet/</url>
+<price>548433</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/tibet/1.webp</picture>
+<description><![CDATA[Тибет — композитный бассейн MARSHALL размером 4,0 × 2,5 м, глубина 1,55 м, объём 8 м³. Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,55 м, объём 8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,0 м</param>
+<param name="Ширина">2,5 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">8 м³</param>
+</offer>
+<offer id="tulon" available="true">
+<name>Композитный бассейн FRANMER Тулон, 8,0 × 3,0 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/tulon/</url>
+<price>1654639</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/tulon/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/tulon/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/tulon/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/tulon/4.webp</picture>
+<description><![CDATA[Солидная прямоугольная чаша с глубокой зоной. Подходит для плавания и прыжков. Качественные материалы обеспечивают долговечность. Чаша из композита. Длина 8,0 м, ширина 3,0 м, глубина 1,55 м, объём 27 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">8,0 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,55 м</param>
+<param name="Объём">27 м³</param>
+</offer>
+<offer id="ulvik-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Ульвик (разборная, на фланцах), 1,9 × 1,4 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ulvik-razbornaya-na-flantsah/</url>
+<price>273809</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/ulvik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ulvik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ulvik/3.webp</picture>
+<description><![CDATA[Ульвик (разборная, на фланцах) — композитная купель размером 1,9 × 1,4 м, глубина 1,3 м, объём 2,8 м³. Чаша из композита. Длина 1,9 м, ширина 1,4 м, глубина 1,3 м, объём 2,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,4 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">2,8 м³</param>
+</offer>
+<offer id="ulvik" available="true">
+<name>Композитная купель FRANMER Ульвик, 1,9 × 1,4 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/ulvik/</url>
+<price>228174</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/ulvik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/ulvik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/ulvik/3.webp</picture>
+<description><![CDATA[Идеально впишется в угол бани и сэкономит пространство. Удобная встроенная лестница делает купание лёгким и безопасным. Прочная, компактная, для зарядки здоровья каждый день! Чаша из композита. Длина 1,9 м, ширина 1,4 м, глубина 1,3 м, объём 2,8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,4 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">2,8 м³</param>
+</offer>
+<offer id="utta-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Утта (разборная, на фланцах), 1,9 × 1,71 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/utta-razbornaya-na-flantsah/</url>
+<price>297303</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/utta/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/utta/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/utta/3.webp</picture>
+<description><![CDATA[Утта (разборная, на фланцах) — композитная купель размером 1,9 × 1,71 м, глубина 1,3 м, объём 3,7 м³. Чаша из композита. Длина 1,9 м, ширина 1,71 м, глубина 1,3 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,71 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="utta" available="true">
+<name>Композитная купель FRANMER Утта, 1,9 × 1,71 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/utta/</url>
+<price>247753</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/utta/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/utta/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/utta/3.webp</picture>
+<description><![CDATA[Компактная SPA-купель. Цельная форма с выступом под лестницу освобождает зону купания. Идеальна для бани или мини-сада — пространство, стиль и освежение без лишних хлопот! Чаша из композита. Длина 1,9 м, ширина 1,71 м, глубина 1,3 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,9 м</param>
+<param name="Ширина">1,71 м</param>
+<param name="Глубина">1,3 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="valoris" available="true">
+<name>Композитный бассейн FRANMER Валорис, 10,0 × 3,73 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/valoris/</url>
+<price>2273316</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/valoris/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/valoris/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/valoris/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/valoris/4.webp</picture>
+<description><![CDATA[Просторный овальный бассейн с переменной глубиной. Подходит как для плавания, так и для релаксации. Качественная отделка подчеркивает его статус Чаша из композита. Длина 10,0 м, ширина 3,73 м, глубина 1,1–2 м, объём 38 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">10,0 м</param>
+<param name="Ширина">3,73 м</param>
+<param name="Глубина">1,1–2 м</param>
+<param name="Объём">38 м³</param>
+</offer>
+<offer id="vang-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Ванг (разборная, на фланцах), 1,98 × 1,83 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/vang-razbornaya-na-flantsah/</url>
+<price>312791</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/vang-razbornaya-na-flantsah/1.webp</picture>
+<description><![CDATA[Ванг (разборная, на фланцах) — композитная купель размером 1,98 × 1,83 м, глубина 1,5 м, объём 3,7 м³. Чаша из композита. Длина 1,98 м, ширина 1,83 м, глубина 1,5 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,98 м</param>
+<param name="Ширина">1,83 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="vang" available="true">
+<name>Композитная купель FRANMER Ванг, 1,98 × 1,83 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/vang/</url>
+<price>260662</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/vang/1.webp</picture>
+<description><![CDATA[Компактная SPA-купель — идеальна для бань и саун. Стильная цельная форма с выступом под лестницу освобождает зону купания. Быстро устанавливается без фундамента — контрастный отдых за один шаг! Чаша из композита. Длина 1,98 м, ширина 1,83 м, глубина 1,5 м, объём 3,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">1,98 м</param>
+<param name="Ширина">1,83 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">3,7 м³</param>
+</offer>
+<offer id="verona" available="true">
+<name>Композитный бассейн FAROL Верона, 7,0 × 3,0 м</name>
+<vendor>FAROL</vendor>
+<url>https://franmerpools.ru/katalog/verona/</url>
+<price>955900</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/verona/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/verona/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/verona/3.webp</picture>
+<description><![CDATA[Верона — композитный бассейн FAROL размером 7,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 7,0 м, ширина 3,0 м, глубина 1,45 м. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">7,0 м</param>
+<param name="Ширина">3,0 м</param>
+<param name="Глубина">1,45 м</param>
+</offer>
+<offer id="vestfoll" available="true">
+<name>Композитный бассейн FRANMER Вестфолл, 4,0 × 2,5 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/vestfoll/</url>
+<price>715636</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/vestfoll/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/vestfoll/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/vestfoll/3.webp</picture>
+<description><![CDATA[Уютный бассейн с округлой чашей и подводным диваном для релакса всей семьёй. Компактный, стильный, надёжный: Carbon System™ и Frostlock™ обеспечат прочность на годы. Максимум комфорта на 4×2,5м! Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,5 м, объём 8 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">4,0 м</param>
+<param name="Ширина">2,5 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">8 м³</param>
+</offer>
+<offer id="vinson" available="true">
+<name>Композитный бассейн MARSHALL Винсон, 5,66 × 2,76 м</name>
+<vendor>MARSHALL</vendor>
+<url>https://franmerpools.ru/katalog/vinson/</url>
+<price>801334</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/vinson/1.webp</picture>
+<description><![CDATA[Винсон — композитный бассейн MARSHALL размером 5,66 × 2,76 м, глубина 1,62 м, объём 17,5 м³. Чаша из композита. Длина 5,66 м, ширина 2,76 м, глубина 1,62 м, объём 17,5 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">5,66 м</param>
+<param name="Ширина">2,76 м</param>
+<param name="Глубина">1,62 м</param>
+<param name="Объём">17,5 м³</param>
+</offer>
+<offer id="voklyuz-s-vodopadom" available="true">
+<name>Композитный бассейн FRANMER Воклюз с водопадом, 2,8 × 2,05 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/voklyuz-s-vodopadom/</url>
+<price>353426</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/voklyuz-s-vodopadom/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/voklyuz-s-vodopadom/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/voklyuz-s-vodopadom/3.webp</picture>
+<description><![CDATA[Усовершенствованная версия с декоративным водопадом. Создает уютную атмосферу для отдыха. Качественные материалы обеспечивают долговечность. Чаша из композита. Длина 2,8 м, ширина 2,05 м, глубина 0,9 м, объём 1,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,8 м</param>
+<param name="Ширина">2,05 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">1,7 м³</param>
+</offer>
+<offer id="voklyuz" available="true">
+<name>Композитный бассейн FRANMER Воклюз, 2,8 × 2,05 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/voklyuz/</url>
+<price>306142</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://franmerpools.ru/img/m/voklyuz/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/voklyuz/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/voklyuz/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/voklyuz/4.webp</picture>
+<description><![CDATA[Небольшой спа-бассейн круглой формы. Идеален для релаксации и гидромассажа. Компактные размеры позволяют установить его на террасе. Чаша из композита. Длина 2,8 м, ширина 2,05 м, глубина 0,9 м, объём 1,7 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,8 м</param>
+<param name="Ширина">2,05 м</param>
+<param name="Глубина">0,9 м</param>
+<param name="Объём">1,7 м³</param>
+</offer>
+<offer id="voss-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Восс (разборная, на фланцах), 2,3 × 2,3 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/voss-razbornaya-na-flantsah/</url>
+<price>420223</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/voss/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/4.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/5.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/6.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/7.webp</picture>
+<description><![CDATA[Восс (разборная, на фланцах) — композитная купель размером 2,3 × 2,3 м, глубина 1,5 м, объём 5,9 м³. Чаша из композита. Длина 2,3 м, ширина 2,3 м, глубина 1,5 м, объём 5,9 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,3 м</param>
+<param name="Ширина">2,3 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">5,9 м³</param>
+</offer>
+<offer id="voss" available="true">
+<name>Композитная купель FRANMER Восс, 2,3 × 2,3 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/voss/</url>
+<price>350187</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/voss/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/3.webp</picture>
+<picture>https://franmerpools.ru/img/m/voss/4.webp</picture>
+<description><![CDATA[Компактная свободная форма с глубиной 1,5 м идеально подходит как мини‑бассейн. Уникальная разборная компоновка позволяет установить купель даже в бане, а внушительный объём (6 м³) — для освежающего уединения или мини‑вечеринки! Чаша из композита. Длина 2,3 м, ширина 2,3 м, глубина 1,5 м, объём 5,9 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,3 м</param>
+<param name="Ширина">2,3 м</param>
+<param name="Глубина">1,5 м</param>
+<param name="Объём">5,9 м³</param>
+</offer>
+<offer id="yovik-razbornaya-na-flantsah" available="true">
+<name>Композитная купель FRANMER Йовик (разборная, на фланцах), 2,36 × 1,96 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/yovik-razbornaya-na-flantsah/</url>
+<price>493121</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/yovik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/yovik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/yovik/3.webp</picture>
+<description><![CDATA[Йовик (разборная, на фланцах) — композитная купель размером 2,36 × 1,96 м, глубина 1,8 м, объём 7,3 м³. Чаша из композита. Длина 2,36 м, ширина 1,96 м, глубина 1,8 м, объём 7,3 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,36 м</param>
+<param name="Ширина">1,96 м</param>
+<param name="Глубина">1,8 м</param>
+<param name="Объём">7,3 м³</param>
+</offer>
+<offer id="yovik" available="true">
+<name>Композитная купель FRANMER Йовик, 2,36 × 1,96 м</name>
+<vendor>FRANMER</vendor>
+<url>https://franmerpools.ru/katalog/yovik/</url>
+<price>410932</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://franmerpools.ru/img/m/yovik/1.webp</picture>
+<picture>https://franmerpools.ru/img/m/yovik/2.webp</picture>
+<picture>https://franmerpools.ru/img/m/yovik/3.webp</picture>
+<description><![CDATA[Глубина 1,8 м и объём 7,3 м³ — настоящий буревестник после сауны: окунись с головой, насладись приключением! Компактный, но просторный, цельная конструкция, надёжность гарантирована. Чаша из композита. Длина 2,36 м, ширина 1,96 м, глубина 1,8 м, объём 7,3 м³. Монтаж и оборудование в цену не входят.]]></description>
+<param name="Длина">2,36 м</param>
+<param name="Ширина">1,96 м</param>
+<param name="Глубина">1,8 м</param>
+<param name="Объём">7,3 м³</param>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
