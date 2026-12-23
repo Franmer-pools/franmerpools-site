@@ -58,6 +58,7 @@ function draw(){
    '<div class="ct-row"><div class="ct-qty"><button type="button" data-q="-1" aria-label="Меньше"'+(x.n<2?' disabled':'')+'>−</button><span>'+x.n+'</span><button type="button" data-q="1" aria-label="Больше">+</button></div><b class="ct-price">'+rub(i.price*x.n)+'</b></div>'+
    '<button type="button" class="ct-del" data-del>Убрать</button></div></article>'}).join('');
   root.querySelectorAll('[data-sum]').forEach(function(e){e.textContent=rub(sum)});
+  var hasPav=r.some(function(x){return/^pav-/.test(x.i.id)});root.querySelectorAll('[data-sum]').forEach(function(e){var l=e.previousElementSibling;if(l&&l.tagName==='SPAN')l.textContent=hasPav?'Итого':'Итого за чаши'});
  }).catch(function(){if(my===seq){lines=[];list.innerHTML='<p class="ct-wait">Не получилось загрузить корзину. Обновите страницу или позвоните: '+TEL+'</p>'}});
 }
 if(root){
