@@ -77,7 +77,7 @@ document.getElementById('app').innerHTML = `
     <a href="#top" class="figma-logo" aria-label="FRANMER — наверх"><img src="${A['141-229:imgLogo']}" alt="FRANMER"></a>
     <span class="figma-header-rule" aria-hidden="true"></span>
     <p class="figma-tagline">Производство и установка<br>композитных бассейнов<br>с 2003 года</p>
-    <nav class="figma-nav" id="nav" aria-label="Основная навигация"><a href="#catalog">Каталог</a><a href="#shuttle">Выездной шоурум</a><a href="#process">О нас</a><a href="#reviews">Отзывы</a></nav>
+    <nav class="figma-nav" id="nav" aria-label="Основная навигация"><a href="#catalog">Бассейны</a><a href="/pavilony/">Павильоны</a><a href="#shuttle">Выездной шоурум</a><a href="#process">О нас</a><a href="#reviews">Отзывы</a></nav>
     <button class="figma-nav-cta" data-modal="lead">Обсудить проект</button>
     <div class="figma-socials"><a class="tg" href="https://t.me/Franmer_Expo" aria-label="Telegram" target="_blank" rel="noopener"><img src="${A['141-229:img3']}" alt=""></a><a class="max" href="https://max.ru/u/f9LHodD0cOL2Ip9S5RCrnpbHGJflEOG01QzcPxIX8SYpIDZP9cIlCNpHIZs" aria-label="Связаться через MAX"><img src="${A['141-229:imgMax']}" alt=""></a></div>
     <a class="figma-phone" href="tel:+74951874804"><img src="${A['141-229:imgVector']}" alt=""> +7 (495) 187-48-04<small>Звоните мы на связи!</small></a>

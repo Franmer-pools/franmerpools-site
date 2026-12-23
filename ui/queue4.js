@@ -93,6 +93,7 @@
 
   const targets = {
     'Каталог':['#catalog','#catalog'],
+    'Бассейны':['#catalog','#catalog'],
     'Выездной шоурум':['[data-node-id="303:29"]','#shuttle'],
     'О нас':['#process-steps','#process'],
     'Отзывы':['.franmer-reviews-desktop','#reviews'],
