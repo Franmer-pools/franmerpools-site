@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: lk model
-        run: bash meas.sh
+        run: bash dk.sh
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
