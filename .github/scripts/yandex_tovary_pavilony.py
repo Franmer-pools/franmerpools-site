@@ -1,4 +1,4 @@
-"""Отдельный файл товаров для Яндекс Товаров: /yandex-tovary-pavilony.xml (павильоны nordPOOL).
+"""Отдельный файл товаров для Яндекс Товаров: /yandex-tovary-pavilony.xml (павильоны).
 Берётся со страниц /pavilony/<бассейн>/: цена в файле = цена в кнопке корзины на сайте.
 Живой yandex-tovary.xml (бассейны) этот скрипт не трогает."""
 import re, json, glob, html, datetime, os, sys
@@ -19,9 +19,9 @@ if len(O) < 300: sys.exit(f'Подозрительно мало павильон
 L = ['<shop>', '<name>FRANMER</name>', '<company>ООО «Франмэр-Пулс»</company>', '<url>https://franmerpools.ru/</url>',
      '<currencies><currency id="RUR" rate="1"/></currencies>', '<categories>', '<category id="3">Павильоны для бассейнов</category>', '</categories>', '<offers>']
 for j in O:
-    L += [f'<offer id="{e(j["sku"])}" available="true">', f'<name>{e(j["name"])}</name>', '<vendor>nordPOOL</vendor>', f'<url>{e(j["url"])}</url>',
+    L += [f'<offer id="{e(j["sku"])}" available="true">', f'<name>{e(j["name"])}</name>', '<vendor>FRANMER</vendor>', f'<url>{e(j["url"])}</url>',
           f'<price>{j["offers"]["price"]}</price>', '<currencyId>RUR</currencyId>', '<categoryId>3</categoryId>', f'<picture>{e(j["image"])}</picture>',
-          f'<description><![CDATA[Раздвижной павильон nordPOOL производства FRANMER. {j["description"]} Анодированный алюминиевый профиль, порошковая окраска, 6 точек опоры. Доставка и монтаж в цену не входят.]]></description>',
+          f'<description><![CDATA[Раздвижной павильон производства FRANMER. {j["description"]} Анодированный алюминиевый профиль, порошковая окраска, 6 точек опоры. Доставка и монтаж в цену не входят.]]></description>',
           '</offer>']
 body = '\n'.join(L + ['</offers>', '</shop>', '</yml_catalog>']) + '\n'
 now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).strftime('%Y-%m-%dT%H:%M:%S+03:00')
