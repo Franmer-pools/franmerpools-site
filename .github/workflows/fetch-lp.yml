@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: get site
-        run: git clone -q --depth 1 -b mobile-shirina "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
+        run: git clone -q --depth 1 -b main-check "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
       - name: shots
         run: |
           pip install -q playwright && python -m playwright install --with-deps chromium webkit >/dev/null
