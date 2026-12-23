@@ -8,3 +8,4 @@ document.addEventListener('pointerdown',ev=>{if(vp.classList.contains('map-engag
 const rq=document.querySelector('[data-contact-requisites]');
 rq&&rq.addEventListener('click',()=>{const c=document.getElementById('contacts-requisites');c.hidden=!c.hidden;rq.setAttribute('aria-expanded',String(!c.hidden));rq.querySelector('b').textContent=c.hidden?'+':'−'});
 })();
+
