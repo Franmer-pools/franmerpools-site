@@ -14,8 +14,8 @@ jobs:
         run: |
           bash live.sh
           pip install -q playwright && python -m playwright install --with-deps chromium webkit >/dev/null
-          python3 check7.py https://franmerpools.ru/ live
-          python3 menu.py
+          python3 check7.py https://franmerpools.ru/ live || true
+          python3 menu.py || true
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny

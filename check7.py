@@ -14,7 +14,7 @@ async def main():
             for w in [360,390,402,430]:
                 ctx=await b.new_context(viewport={'width':w,'height':844},is_mobile=(eng=='chromium'),has_touch=True,locale='ru-RU',device_scale_factor=2)
                 pg=await ctx.new_page()
-                await pg.goto(URL,wait_until='load',timeout=120000); await pg.wait_for_timeout(5000)
+                await pg.goto(URL,wait_until='domcontentloaded',timeout=120000); await pg.wait_for_timeout(5000)
                 await pg.evaluate("()=>{const c=[...document.querySelectorAll('button')].find(b=>/Понятно/.test(b.textContent));if(c)c.click()}")
                 H=await pg.evaluate("document.documentElement.scrollHeight")
                 for y in range(0,H,700):
@@ -26,7 +26,9 @@ async def main():
                 rep[f'{eng}-{w}']=r
                 if eng=='webkit' and w in (360,390,430):
                     await pg.evaluate("scrollTo(5000,0)"); await pg.wait_for_timeout(500)
-                    await pg.screenshot(path=f'out/side-{TAG}-{w}.png',animations='disabled')
+                    
+                    try: await pg.screenshot(path=f'out/side-{TAG}-{w}.png',animations='disabled',timeout=60000)
+                    except Exception as e: rep[f'shot-{w}']=str(e)[:100]
                 await ctx.close()
             await b.close()
     json.dump(rep,open(f'out/side-{TAG}.json','w'),ensure_ascii=False,indent=1)
