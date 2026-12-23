@@ -10,7 +10,7 @@ function set(id,n){var a=read(),f=false;a.forEach(function(x){if(x.id===id){x.n=
 function rub(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0₽'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function badge(){var n=count();document.querySelectorAll('[data-cart-count]').forEach(function(e){e.textContent=n;e.hidden=!n});
- document.querySelectorAll('.cart-link').forEach(function(e){e.setAttribute('aria-label',n?'Корзина, товаров: '+n:'Корзина')});
+ document.querySelectorAll('.cart-link').forEach(function(e){e.setAttribute('aria-label',n?'Корзина, товаров: '+n:'Корзина');e.classList.toggle('has-items',!!n)});
  document.querySelectorAll('[data-add-cart]').forEach(function(b){var h=has(b.dataset.addCart);b.classList.toggle('in-cart',h);b.textContent=h?'В корзине. Оформить заказ':'Добавить в корзину'})}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-add-cart]');if(!b)return;var id=b.dataset.addCart;if(has(id)){location.href='/korzina/';return}set(id,1)});
 addEventListener('storage',function(e){if(e.key===KEY){badge();if(root)draw()}});
@@ -76,6 +76,12 @@ if(root){
   .catch(function(){btn.disabled=false;btn.textContent='Оформить заказ';fail('Не удалось отправить заказ. Позвоните нам: '+TEL)});
  });
  draw();
+}
+/* на главной своя шапка: корзина висит кружком под кнопкой меню */
+if(document.querySelector('.fr-burger')&&!document.querySelector('.cart-link')){
+ var l=document.createElement('a');l.className='cart-link cart-float';l.href='/korzina/';
+ l.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.3l2-8H6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="16.5" cy="19.5" r="1.4"/></svg><span data-cart-count hidden>0</span>';
+ document.body.appendChild(l);
 }
 badge();
 })();
