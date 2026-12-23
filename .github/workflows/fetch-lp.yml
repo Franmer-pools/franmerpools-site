@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: get site
-        run: git clone -q --depth 1 -b main "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
+        run: git clone -q --depth 1 -b mobile-shirina "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
       - name: shots
         run: |
           pip install -q playwright && python -m playwright install --with-deps chromium webkit >/dev/null
           (cd site && python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 2
-          mkdir -p out && python3 check7.py http://localhost:8765/ main
+          mkdir -p out && python3 check7.py http://localhost:8765/ fix
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
