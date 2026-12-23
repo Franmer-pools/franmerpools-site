@@ -15,7 +15,7 @@
  document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target)&&e.target!==b)set(false)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
  var slot=null;
- function mkSlot(){if(innerWidth>=1200||slot&&document.contains(slot))return;var s=document.querySelector('#app .figma-socials');if(!s)return;var a=s.querySelector('a');var sz=a?a.getBoundingClientRect().height:36;slot=document.createElement('span');slot.className='fr-slot';slot.style.width=slot.style.height=sz+'px';slot.style.marginRight='8px';s.insertBefore(slot,s.firstChild);b.style.width=b.style.height=sz+'px'}
+ function mkSlot(){if(innerWidth>=1200||slot&&document.contains(slot))return;var s=document.querySelector('#app .figma-socials');if(!s)return;var a=s.querySelector('a');var sz=a?a.getBoundingClientRect().height:36;slot=document.createElement('span');slot.className='fr-slot';slot.style.width=slot.style.height=sz+'px';s.appendChild(slot);b.style.width=b.style.height=sz+'px'}
  function place(){var fl=window.scrollY>window.innerHeight*0.6;document.body.classList.toggle('fr-float',fl);mkSlot();
   if(innerWidth<1200&&slot&&!fl){var r=slot.getBoundingClientRect();b.classList.add('fr-inline');b.style.top=(r.top+scrollY)+'px';b.style.left=(r.left+scrollX)+'px';b.style.right='auto'}
   else{b.classList.remove('fr-inline');b.style.top=b.style.left=b.style.right='';if(innerWidth<1200){b.style.width=b.style.height=''}}}
