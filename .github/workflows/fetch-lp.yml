@@ -10,13 +10,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: get site
-        run: git clone -q --depth 1 -b docker-main "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" site
-      - name: shots
-        run: |
-          pip install -q playwright && python -m playwright install --with-deps webkit >/dev/null
-          (cd site && docker build -q -t fp . ) && docker run -d -p 8080:8080 fp && sleep 3
-          mkdir -p out && python3 check6.py
+      - name: lk model
+        run: bash lktest.sh
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
