@@ -1,7 +1,7 @@
 /* Корзина franmerpools.ru. В браузере хранится только список моделей и количество.
    Название, фото и цену корзина каждый раз берёт со страницы модели, поэтому старой цены в ней не бывает. */
 (function(){
-var KEY='franmer_cart',MAIL='artem010@yandex.ru',CC='rum@franmerpools.ru',TEL='+7 (495) 187-48-04';
+var KEY='franmer_cart',MAIL='artem010@yandex.ru',TEL='+7 (495) 187-48-04';
 function read(){try{var a=JSON.parse(localStorage.getItem(KEY));return Array.isArray(a)?a.filter(function(x){return x&&/^[a-z0-9-]+$/.test(x.id)&&x.n>0}):[]}catch(e){return[]}}
 function save(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}badge()}
 function count(){return read().reduce(function(s,x){return s+x.n},0)}
@@ -86,10 +86,10 @@ if(root){
   d[lines.some(function(x){return/^pav-/.test(x.i.id)})?'Итого, без доставки и монтажа':'Итого за чаши, без доставки и монтажа']=rub(sum);
   new FormData(f).forEach(function(v,k){v=String(v).trim();if(v&&k!=='Согласие')d[k]=v});
   d['Что сделать']='Позвонить покупателю в течение 24 часов: подтвердить цену, назвать стоимость и срок доставки';
-  d._subject='Заказ из корзины FRANMER № '+no;d._template='table';d._captcha='false';d._cc=CC;
-  fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+  d._subject='Заказ из корзины FRANMER № '+no;d._template='table';d._captcha='false';
+  (window.FRANMER_OFIS?FRANMER_OFIS():Promise.resolve('rum@franmerpools.ru')).then(function(o){d._cc=o;return fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})})
   .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
-   if(String(j.success)!=='true')throw 0;
+   if(String(j.success)!=='true')throw 0;if(window.FRANMER_OFIS)FRANMER_OFIS.ushla();
    root.querySelector('[data-no]').textContent=no;root.querySelector('[data-done-sum]').textContent=rub(sum);
    save([]);root.classList.remove('empty');root.classList.add('done');scrollTo(0,0)})
   .catch(function(){btn.disabled=false;btn.textContent='Оформить заказ';fail('Не удалось отправить заказ. Позвоните нам: '+TEL)});

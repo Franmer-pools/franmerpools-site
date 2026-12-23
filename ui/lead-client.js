@@ -221,13 +221,16 @@
     status.textContent = 'Отправляем заявку…';
     try {
       const payload = window.FranmerIntegration ? await window.FranmerIntegration.prepare(form, buildPayload(form, contact)) : buildPayload(form, contact);
+      const letter = window.FRANMER_FLAT ? window.FRANMER_FLAT(payload) : payload;
+      if (window.FRANMER_OFIS) letter._cc = await window.FRANMER_OFIS();
       const response = await fetch('https://formsubmit.co/ajax/artem010@yandex.ru', {
         method: 'POST',
         headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify(window.FRANMER_FLAT ? window.FRANMER_FLAT(payload) : payload)
+        body: JSON.stringify(letter)
       });
       if (!response.ok) throw new Error('Не удалось отправить заявку. Позвоните нам: +7 (495) 187-48-04');
       completed.add(form);
+      if (window.FRANMER_OFIS) window.FRANMER_OFIS.ushla();
       
       location.assign(thankYouURL);
     } catch (error) {

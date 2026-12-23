@@ -1,5 +1,5 @@
 (function(){
-var MAIL='artem010@yandex.ru',CC='rum@franmerpools.ru';
+var MAIL='artem010@yandex.ru';
 var top=document.querySelector('.top'),bur=document.querySelector('.burger');
 if(bur)bur.addEventListener('click',function(){var o=top.classList.toggle('open');bur.setAttribute('aria-expanded',o)});
 var dlg=document.querySelector('.lead-dlg');
@@ -17,9 +17,8 @@ document.querySelectorAll('form[data-lead]').forEach(function(f){
   var d={};new FormData(f).forEach(function(v,k){if(v)d[k]=v});
   if(f.dataset.model)d['Модель']=f.dataset.model;d['Страница']=location.href;
   d._subject='Заявка с сайта FRANMER'+(f.dataset.model?' — '+f.dataset.model:'');d._template='table';d._captcha='false';
-  var MGR=['rum@franmerpools.ru'];d._cc=MGR[Math.floor(Math.random()*MGR.length)];
-  fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-  .then(function(r){if(!r.ok)throw 0;location.href='/spasibo/index.html'})
+  (window.FRANMER_OFIS?FRANMER_OFIS():Promise.resolve('rum@franmerpools.ru')).then(function(o){d._cc=o;return fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})})
+  .then(function(r){if(!r.ok)throw 0;if(window.FRANMER_OFIS)FRANMER_OFIS.ushla();location.href='/spasibo/index.html'})
   .catch(function(){if(btn){btn.disabled=false;btn.textContent='Отправить'}var p=f.querySelector('.err')||document.createElement('p');p.className='err';p.textContent='Не удалось отправить. Позвоните нам: +7 (495) 187-48-04';f.appendChild(p)});
  });
 });
