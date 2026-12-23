@@ -1,0 +1,29 @@
+name: Сообщить Bing и Яндексу о правках (IndexNow)
+# Bing передаёт адреса и в поиск ChatGPT. Сообщаются только страницы из sitemap.xml.
+on:
+  push:
+    branches: [main]
+    paths: ['**/index.html', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Подождать, пока сервер заберёт обновление (раз в 10 минут)
+        if: github.event_name == 'push'
+        run: sleep 780
+      - run: |
+          B="${{ github.event.before }}"
+          if [ -n "$B" ] && git fetch -q --depth=1 origin "$B"; then
+            python3 .github/scripts/indexnow.py "$B"
+          else
+            python3 .github/scripts/indexnow.py --all
+          fi
