@@ -9,7 +9,7 @@
 @media(min-width:961px) and (max-width:1120px){.top .cart-link{width:36px;height:36px}}
 
 .cart-float{position:fixed;top:80px;right:20px;z-index:998;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#1c1c1c;color:#fff;text-decoration:none;box-shadow:0 0 10px rgba(0,0,0,.1)}
-@media(max-width:1199px){.cart-float{top:112px;right:14px}.cart-float:not(.has-items){display:none}}
+@media(max-width:1199px){.cart-float{top:122px;right:15px;width:40px;height:40px}.cart-float:not(.has-items){display:none}}
 
 .ct h1{margin-bottom:24px}
 .ct-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
