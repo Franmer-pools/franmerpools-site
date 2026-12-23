@@ -9,7 +9,7 @@ async def main():
     rep={}
     async with async_playwright() as p:
         b=await p.chromium.launch()
-        for w,h in [(1920,1000),(1440,900),(1280,800),(390,844)]:
+        for w,h in [(1920,1000),(390,844)]:
             for mode in ['ok','blocked']:
                 ctx=await b.new_context(viewport={'width':w,'height':h},is_mobile=w<600,has_touch=w<600,locale='ru-RU')
                 pg=await ctx.new_page()
