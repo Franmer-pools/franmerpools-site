@@ -197,7 +197,7 @@
 ## Компания
 - [О компании](https://franmerpools.ru/o-kompanii/)
 - [Проекты](https://franmerpools.ru/proekty/)
-- [Где стоят бассейны FRANMER](https://franmerpools.ru/proekty/karta-obektov/): 2554 объекта с карты проектов, посёлок, модель и год установки
+- [Где стоят бассейны FRANMER](https://franmerpools.ru/proekty/karta-obektov/): 2568 объектов с карты проектов, посёлок, модель и год установки
 - [Отзывы](https://franmerpools.ru/otzyvy/)
 - [Вопросы и ответы](https://franmerpools.ru/voprosy/)
 - [Контакты](https://franmerpools.ru/kontakty/)
