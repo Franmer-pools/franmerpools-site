@@ -27,8 +27,8 @@ for k, u in K.items():
 # карточки прежнего каталога /product-N/: номер и модель сверены по прежнему сайту 25.12.2026
 PRODUCT = {
     27: 'alta', 28: 'bergen', 29: 'bryune', 30: 'vang', 31: 'voss', 32: 'yovik', 33: 'kili', 34: 'moley', 35: 'molde', 36: 'riser', 37: 'tensberg', 38:
-    'ulvik', 39: 'utta', 40: 'ferde', 41: 'furako', 42: 'abvil', 43: 'premer-spa', 44: 'rir-skimmernogo-tipa', 45: 'rir-perelivnogo-tipa', 46: 'porto-
-    plus', 47: 'rivera', 48: 'savoy', 49: 'savoy-plus', 50: 'sen-trope', 51: 'tulon', 52: 'narbonn', 53: 'olimpik', 54: 'floran', 55: 'fronte', 56:
+    'ulvik', 39: 'utta', 40: 'ferde', 41: 'furako', 42: 'abvil', 43: 'premer-spa', 44: 'rir-skimmernogo-tipa', 45: 'rir-perelivnogo-tipa', 46:
+    'porto-plus', 47: 'rivera', 48: 'savoy', 49: 'savoy-plus', 50: 'sen-trope', 51: 'tulon', 52: 'narbonn', 53: 'olimpik', 54: 'floran', 55: 'fronte', 56:
     'horten', 57: 'avinon', 58: 'narvik', 59: 'nitstsa-mini', 60: 'porto', 61: 'marsel-atoll', 62: 'monako', 63: 'monako-plus', 64: 'ruan', 65: 'fleri',
     66: 'le-man', 67: 'lion', 68: 'marsel', 69: 'martig', 70: 'nitstsa', 71: 'orlean', 72: 'lill-mini', 73: 'malta', 74: 'manhetten', 75: 'martinika', 76:
     'de-palmer', 77: 'spa-skimmernogo-tipa', 78: 'dinar', 79: 'martinika-atoll', 80: 'lion-mini', 81: 'spa-perelivnogo-tipa', 82: 'romaks', 84:
