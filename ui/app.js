@@ -108,8 +108,8 @@ document.getElementById('app').innerHTML = `
 </div></section>
 
 <section class="section compact-section"><div class="container">
-  <div class="compact-head"><h2><span>Бассейн до 6 метров —</span><br>выбор большинства наших клиентов</h2><p>Всё для семейного отдыха — с разумным бюджетом<br>и местом для сада и террасы</p></div>
-  <div class="compact-photo">${img('179-120:img','Компактный бассейн Хортен рядом с домом')}<div class="compact-overlay"><span class="tag">ХОРТЕН · 5,2 × 2,9 М</span><h3>Личный бассейн<br>без лишнего масштаба</h3><p>Купаться, играть с детьми и отдыхать<br>у воды — каждый день у себя дома</p></div><div class="compact-stat"><strong>97%</strong><span>клиентов выбирают<br>формат до 6 метров</span></div></div>
+  <div class="compact-head"><h2><span>Бассейн до 6 метров —</span> <br>его выбирает каждый четвёртый клиент</h2><p>Всё для семейного отдыха — с разумным бюджетом <br>и местом для сада и террасы</p></div>
+  <div class="compact-photo">${img('179-120:img','Компактный бассейн Хортен рядом с домом')}<div class="compact-overlay"><span class="tag">ХОРТЕН · 5,2 × 2,9 М</span><h3>Личный бассейн<br>без лишнего масштаба</h3><p>Купаться, играть с детьми и отдыхать <br>у воды — каждый день у себя дома</p></div><div class="compact-stat"><strong>600+</strong><span>бассейнов до 6 метров<br>уже установлено</span></div></div>
   <div class="benefit-grid">${benefits.map((b,i)=>`<article><span class="benefit-number">0${i+1} / ${b[2]}</span><h3>${b[0]}</h3><p>${b[1]}</p></article>`).join('')}</div>
 </div></section>
 
