@@ -134,7 +134,7 @@ for k in order:
          f'<section class="sec gray"><div class="wrap"><h2>Список объектов</h2>{lst}</div></section>'
          f'<section class="sec"><div class="wrap"><h2>Другие направления</h2><ul class="chips">{others}</ul></div></section>')
     page(f'{BASE}/{k}', f'Бассейны FRANMER {nm}: {n} {pl(n, "объект", "объекта", "объектов")} — FRANMER'.replace(' — FRANMER', ''),
-         f'{n} {pl(n, "композитный бассейн", "композитных бассейна", "композитных бассейнов")} FRANMER {nm}: посёлок, модель и год установки. Чаще выбирали: {m3}.',
+         f'{n} {pl(n, "композитный бассейн", "композитных бассейна", "композитных бассейнов")} FRANMER {nm}: место, модель и год. Чаще выбирали: {m3}.',
          [('Главная', '/'), ('Проекты', '/proekty/'), ('Где стоят бассейны', f'/{BASE}/'), (nm[0].upper() + nm[1:], None)], b, None)
     urls.append(f'{SITE}/{BASE}/{k}/')
 sm = open('sitemap.xml', encoding='utf-8').read()
