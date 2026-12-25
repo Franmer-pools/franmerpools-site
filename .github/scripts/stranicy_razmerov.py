@@ -92,7 +92,7 @@ for path, nm, nx, l0, l1, w0, w1 in S:
     others = ', '.join(f'<a href="/katalog/{a}/">{b} м</a>' for a, b, *_ in S if a != path)
     main = (f'<main><nav class="crumbs wrap" aria-label="Навигация"><ol><li><a href="/">Главная</a></li><li><a href="/katalog/">Каталог</a></li><li aria-current="page">{crumb}</li></ol></nav>'
             f'<section class="sec"><div class="wrap"><h1>{H1}</h1><p class="lead-t">{lead}</p><p class="facts">Моделей в подборке: <b>{n}</b>. Цена чаши от <b>{rub(lo["p"])}</b> до <b>{rub(hi["p"])}</b>.</p>'
-            f'<div class="grid">{"".join(CARDS[m["sl"]] for m in X)}</div></div></section>'
+            f'<div class="grid">{"".join(CARDS[m["sl"]] for m in X).replace(' loading="lazy"', "", 1)}</div></div></section>'
             f'<section class="sec geo-brief"><div class="wrap"><h2>Бассейн {nm} метра: коротко</h2><dl class="specs geo-qa">' + ''.join(f'<div><dt>{q}</dt><dd>{a}</dd></div>' for q, a in qa)
             + f'</dl><p>Другие размеры: {others}. <a href="/katalog/">Весь каталог</a></p></div></section>' + cta + '</main>')
     s = re.sub(r'<main>.*?</main>', lambda _: main, s, count=1, flags=re.S)
