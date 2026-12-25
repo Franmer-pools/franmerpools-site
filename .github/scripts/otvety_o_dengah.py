@@ -75,6 +75,25 @@ def put(h, q, text, vis=None):
     return h, n
 
 
+def mezhdu(h, mark, new):
+    h, n = re.subn(rf'(<!--{mark}:start-->).*?(<!--{mark}:end-->)', lambda m: m[1] + new + m[2], h, flags=re.S)
+    assert n == 1, mark
+    return h
+
+
+# Страница «Строительство бассейнов под ключ»: цены в первом абзаце и плитки по длине
+SIZES = ('4-na-2-5', '5-na-3', '6-na-3', '7-na-3', '8-na-4', '10-na-4')
+f = 'uslugi/pod-klyuch/index.html'
+h = old = open(f, encoding='utf-8').read()
+lo, hi = min(low.values()), max(p for p, L in pools)
+h = mezhdu(h, 'cena1', f'Работы на участке занимают 8–14 дней, чаша стоит от {rub(lo)}, гарантия на её корпус до 35 лет.')
+h = mezhdu(h, 'cena2', f'<p>Чаша стоит от {rub(lo)} до {rub(hi)}, в зависимости от длины и модели. Проект стоит от {PROEKT}. '
+           'Доставка, монтаж и оборудование в цену чаши не входят: они зависят от региона, участка и оснащения. Точную сумму даём в смете до начала работ.</p>'
+           '<dl class="specs">' + ''.join(f'<div><dt>Чаша длиной {n}</dt><dd>от {rub(v)}</dd></div>' for n, v in low.items()) + '</dl>'
+           '<p>Модели и цены по размеру: ' + ', '.join(f'<a href="/katalog/basseyny-{u}/">{u.replace("2-5", "2,5").replace("-na-", " на ")} м</a>' for u in SIZES)
+           + f'. Купели стоят от {rub(min(tubs))}. Все цены чаш есть в <a href="/katalog/">каталоге</a>.</p>')
+if h != old: open(f, 'w', encoding='utf-8').write(h)
+
 done = 0
 for f in ['index.html', 'voprosy/index.html'] + sorted(glob.glob('uslugi/*/index.html')) + sorted(M):
     h = old = open(f, encoding='utf-8').read(); c = 0
