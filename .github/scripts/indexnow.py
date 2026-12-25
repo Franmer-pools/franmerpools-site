@@ -31,7 +31,18 @@ def urls_since(rev):
         elif f.endswith('/index.html'):
             res.append(SITE + f[:-10])
     ok = set(urls_all())  # только страницы из карты сайта, без /lp/ и служебных
-    return [u for u in res if u in ok]
+    return [u for u in res if u in ok] + starye(out)
+
+
+def starye(files):
+    """Старые адреса, с которых теперь стоит переход: поисковик должен зайти на них и увидеть новый адрес."""
+    res = []
+    for f in files:
+        p = os.path.join(ROOT, f)
+        if f.endswith('.html') and os.path.isfile(p) and '<title>Страница переехала</title>' in open(p, encoding='utf-8').read():
+            u = SITE + (f[:-10] if f.endswith('/index.html') else f)
+            res += [u, u.rstrip('/')] if u.endswith('/') else [u]
+    return res
 
 
 def main():
