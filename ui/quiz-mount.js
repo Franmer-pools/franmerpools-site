@@ -23,7 +23,7 @@
       section.id = 'quiz';
       try {
         await script('quiz-models.js?v=20261126-swimtrack-jovik');
-        await script('quiz-flow.js?v=20261126-swimtrack-jovik');
+        await script('quiz-flow.js?v=20261225-legche');
         if (!section.querySelector('#quiz-options input, #quiz-models .quiz-recommended-model')) throw new Error('quiz failed to initialize');
       } catch (error) {
         section.replaceWith(original);

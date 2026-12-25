@@ -29,14 +29,13 @@
     if (!visual || visual.dataset.mobilePrepared) return;
     visual.dataset.mobilePrepared = 'true';
     const video = document.createElement('video');
-    video.src = 'assets/shuttle-video.mp4';
+    video.src = 'assets/shuttle-video-20261225.mp4';
     video.poster = visual.querySelector('img')?.getAttribute('src') || '';
-    video.autoplay = true;
     video.muted = true;
     video.loop = true;
     video.playsInline = true;
     video.controls = true;
-    video.preload = 'metadata';
+    video.preload = 'none';
     video.setAttribute('aria-label', 'Видео выездного шоурума FRANMER SHUTTLE');
     visual.replaceChildren(video);
     const observer = new IntersectionObserver(entries => {

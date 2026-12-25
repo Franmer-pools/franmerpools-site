@@ -53,8 +53,8 @@
     // Let the high-priority photograph paint before downloading the video.
     requestAnimationFrame(() => requestAnimationFrame(() => {
       video.src = mobile
-        ? 'assets/hero-video55-mobile.mp4'
-        : 'assets/hero-video55-desktop.mp4';
+        ? 'assets/hero-video-mobile-20261225.mp4'
+        : 'assets/hero-video-desktop-20261225.mp4';
       video.load();
       play();
     }));

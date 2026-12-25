@@ -69,3 +69,6 @@
 @media (max-width:1300px){.fr-seo .grid,.fr-seo .vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:1000px){.fr-seo .grid,.fr-seo .vids,.fr-seo .colls{grid-template-columns:repeat(2,minmax(0,1fr))}.fr-seo .revs{grid-template-columns:1fr}}
 @media (max-width:560px){.fr-seo .grid{gap:12px}.fr-seo .mbody{padding:12px 14px 14px}.fr-seo .mbody dl,.fr-seo .mbody dt,.fr-seo .mbody dd{font-size:13px}.fr-seo .vids,.fr-seo .colls{grid-template-columns:1fr}.fr-seo .fr-open{width:100%;padding:0 20px;min-height:60px}.fr-seo .rev{padding:20px}}
+
+/* пока страница собирается, блоки ниже не прыгают */
+@media (max-width:1199px){#app:empty{min-height:100vh;min-height:100svh}}

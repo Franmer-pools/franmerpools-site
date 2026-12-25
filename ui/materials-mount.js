@@ -4,7 +4,7 @@
   const equipment = document.querySelector(desktop ? '[data-node-id="265:96"]' : '#app .equipment-section');
   if (!finish || !equipment) return;
   try {
-    const response = await fetch('materials-content.html?v=20261119-coatings');
+    const response = await fetch('materials-content.html?v=20261225-legche');
     if (!response.ok) throw new Error('materials content unavailable');
     const template = document.createElement('template');
     template.innerHTML = await response.text();
@@ -18,6 +18,16 @@
     document.body.append(dialog);
     finish.replaceWith(palette);
     equipment.replaceWith(systems);
+    // Видео грузится и играет, только когда до него долистали.
+    const shuttle = palette.querySelector('.appearance-capture-shuttle video');
+    if (shuttle) {
+      new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) shuttle.play().catch(() => {});
+          else shuttle.pause();
+        }
+      }, { rootMargin: '300px' }).observe(shuttle);
+    }
     const restore = () => {
       palette.replaceWith(finish);
       systems.replaceWith(equipment);

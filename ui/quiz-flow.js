@@ -6,10 +6,10 @@
     placement: {outdoor:'outdoor',covered:'covered',indoor:'indoor',unknown:'unknown'}
   };
   const figmaPurposePhotos = {
-    family:'assets/quiz-purpose-family-20261111.png',
-    sport:'assets/quiz-purpose-sport-20261111.png',
-    spa:'assets/quiz-purpose-spa-20261111.png',
-    unknown:'assets/quiz-purpose-unknown-20261111.png'
+    family:'assets/quiz-purpose-family-20261225.webp',
+    sport:'assets/quiz-purpose-sport-20261225.webp',
+    spa:'assets/quiz-purpose-spa-20261225.webp',
+    unknown:'assets/quiz-purpose-unknown-20261225.webp'
   };
   const lengthPhotos={small:'assets/quiz-model-67.webp',medium:window.FranmerModelMedia?.[68]?.image||'assets/quiz-model-68.webp',large:'assets/quiz-model-52.webp',unknown:'assets/quiz-choice-unknown.webp',round:'assets/model-photo49-furako.webp',long:window.FranmerModelMedia?.[32]?.image||'assets/model-real-20261126-jovik-960.webp'};
   const equipmentPhotos = {
