@@ -7,3 +7,5 @@
 @media(max-width:1199px){.fr-ya-live{grid-template-columns:1fr}.fr-ya-live .fr-ya-reviews iframe{height:520px}.fr-ya-live .fr-ya-map iframe{height:300px}.fr-ya-live>div{border-radius:22px}}
 .fr-ya-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;color:#7a7a7a;font:500 16px/1.4 Manrope,Arial,sans-serif}
 .fr-ya-live iframe{position:relative;z-index:1;background:transparent}
+.franmer-reviews-desktop .fr-ya-live{width:1600px;max-width:calc(100% - 64px);margin:0 auto}
+.franmer-reviews-desktop .fr-ya-link{display:block;width:1600px;max-width:calc(100% - 64px);margin:16px auto 0;font-size:18px}
