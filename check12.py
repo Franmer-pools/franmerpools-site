@@ -22,11 +22,12 @@ async def main():
                     bb=await el.bounding_box()
                     r=await pg.evaluate("(s)=>{const e=document.querySelector(s);const n=e?.nextElementSibling;const q=x=>{const b=x?.getBoundingClientRect();return b?[Math.round(b.top+scrollY),Math.round(b.height)]:null};return {wrap:q(e),texts:q(e?.querySelector('.franmer-review-texts')),live:q(e?.querySelector('.fr-ya-live')),next:n?[n.className,q(n)]:null,docW:document.documentElement.scrollWidth}}",sel)
                     rep[key]=r
-                    try: tt=r['texts'] or r['wrap']
-                    if w>=1200:
-                        await pg.evaluate(f"scrollTo(0,{tt[0]+250})"); await pg.wait_for_timeout(2500); await pg.screenshot(path=f'out/y-{key}.png',timeout=90000)
-                    else:
-                        await pg.screenshot(path=f'out/y-{key}.png',full_page=True,clip={'x':0,'y':max(0,tt[0]-20),'width':w,'height':min(tt[1]+40,1400)},timeout=90000)
+                    try:
+                     tt=r["texts"] or r["wrap"]
+                     if w>=1200:
+                         await pg.evaluate(f"scrollTo(0,{tt[0]+250})"); await pg.wait_for_timeout(2500); await pg.screenshot(path=f'out/y-{key}.png',timeout=90000)
+                     else:
+                         await pg.screenshot(path=f'out/y-{key}.png',full_page=True,clip={'x':0,'y':max(0,tt[0]-20),'width':w,'height':min(tt[1]+40,1400)},timeout=90000)
                     except Exception as e: rep[key+'-shot']=str(e)[:120]
                 else: rep[key]='no block'
                 await ctx.close()
