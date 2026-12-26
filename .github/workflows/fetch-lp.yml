@@ -10,13 +10,15 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: get site
+        run: |
+          git clone -q --depth 1 -b main "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bylo
+          git clone -q --depth 1 -b ya-live "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" stanet
       - name: shots
         run: |
-          pip install -q playwright && python -m playwright install --with-deps webkit >/dev/null
-          mkdir -p out
-          for i in $(seq 1 45); do c=$(curl -s -o /dev/null -w "%{http_code}" "https://franmerpools.ru/ui/assets/q3-gallery-12-preview960.webp?t=$i"); if [ "$c" = 200 ]; then echo "live at try $i $(date -u)" > out/g-wait.txt; break; fi; sleep 20; done
-          for n in 01 02 03 04 05 06 07 08 09 10 11 12; do curl -s -o /dev/null -w "$n %{http_code} %{size_download}\n" "https://franmerpools.ru/ui/assets/q3-gallery-$n-preview960.webp" >> out/g-wait.txt; done
-          python3 check11.py || true
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          (cd bylo && python3 -m http.server 8765 >/dev/null 2>&1 &) ; (cd stanet && python3 -m http.server 8766 >/dev/null 2>&1 &) ; sleep 2
+          mkdir -p out && python3 check12.py || true
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
