@@ -7,7 +7,7 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
         for tag,base in SITES.items():
-            for w,h,blk in [(1920,1000,False),(1280,800,False),(390,844,False),(1920,1000,True),(390,844,True)]:
+            for w,h,blk in [(1920,1000,False),(390,844,False),(1920,1000,True),(390,844,True)]:
                 if tag=='bylo' and blk: continue
                 ctx=await b.new_context(viewport={'width':w,'height':h},is_mobile=w<600,has_touch=w<600,device_scale_factor=2 if w<600 else 1,locale='ru-RU')
                 pg=await ctx.new_page()
@@ -22,7 +22,7 @@ async def main():
                     bb=await el.bounding_box()
                     r=await pg.evaluate("(s)=>{const e=document.querySelector(s);const n=e?.nextElementSibling;const q=x=>{const b=x?.getBoundingClientRect();return b?[Math.round(b.top+scrollY),Math.round(b.height)]:null};return {wrap:q(e),texts:q(e?.querySelector('.franmer-review-texts')),live:q(e?.querySelector('.fr-ya-live')),next:n?[n.className,q(n)]:null,docW:document.documentElement.scrollWidth}}",sel)
                     rep[key]=r
-                    try: await pg.screenshot(path=f'out/y-{key}.png',clip={'x':0,'y':max(0,bb['y']+await pg.evaluate('scrollY')-20),'width':w,'height':min(bb['height']+40,1400)},timeout=60000)
+                    try: tt=r['texts'] or r['wrap']; await pg.screenshot(path=f'out/y-{key}.png',full_page=True,clip={'x':0,'y':max(0,tt[0]-20),'width':w,'height':min(tt[1]+40,1400)},timeout=90000)
                     except Exception as e: rep[key+'-shot']=str(e)[:120]
                 else: rep[key]='no block'
                 await ctx.close()
