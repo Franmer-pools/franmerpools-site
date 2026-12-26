@@ -12,12 +12,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: shots
         run: |
-          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright && python -m playwright install --with-deps webkit >/dev/null
           mkdir -p out
-          for i in $(seq 1 45); do if curl -s --max-time 20 "https://franmerpools.ru/?t=$i" | grep -q "menu-bassejny.js"; then echo "live at try $i $(date -u)" > out/live-menu-wait.txt; break; fi; sleep 20; done
-          curl -s -o /dev/null -w "lp %{http_code}\n" https://franmerpools.ru/lp/ >> out/live-menu-wait.txt
-          curl -s "https://franmerpools.ru/kontakty/" | grep -o '<nav class="menu"><a href="/katalog/">[^<]*' >> out/live-menu-wait.txt
-          python3 check10.py || true
+          for i in $(seq 1 45); do c=$(curl -s -o /dev/null -w "%{http_code}" "https://franmerpools.ru/ui/assets/q3-gallery-12-preview960.webp?t=$i"); if [ "$c" = 200 ]; then echo "live at try $i $(date -u)" > out/g-wait.txt; break; fi; sleep 20; done
+          for n in 01 02 03 04 05 06 07 08 09 10 11 12; do curl -s -o /dev/null -w "$n %{http_code} %{size_download}\n" "https://franmerpools.ru/ui/assets/q3-gallery-$n-preview960.webp" >> out/g-wait.txt; done
+          python3 check11.py || true
       - name: push
         run: |
           cd out && git init -q -b skriny && git add -A && git -c user.name=Franmer-pools -c user.email=Franmer-pools@users.noreply.github.com commit -qm "Скриншоты" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" skriny
