@@ -80,7 +80,7 @@
   const submit = document.createElement('button');
   submit.type = 'submit';
   submit.disabled = false;
-  submit.textContent = 'Получить адреса ближайших\nустановленных бассейнов';
+  submit.textContent = 'Подобрать бассейны\nпоблизости';
   place(submit, 1309, 27412, 407, 96);
 
 

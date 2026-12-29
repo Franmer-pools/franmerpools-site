@@ -1,11 +1,11 @@
 (() => {
   const projects = [
-    { model: 'Корсика', place: 'КП Гайд Парк', x: 200 },
-    { model: 'Хортен', place: 'Тишково Парк - Ярославское шоссе', x: 740 },
-    { model: 'Дижон', place: 'КП Новорижский', x: 1280 },
+    { model: 'Корсика', x: 200 },
+    { model: 'Хортен', x: 740 },
+    { model: 'Дижон', x: 1280 },
   ];
 
-  const openProject = (trigger, model, place) => window.FranmerOpenRequest('estimate', { trigger, model, place });
+  const openProject = (trigger, model) => window.FranmerOpenRequest('estimate', { trigger, model });
 
   const canvas = document.getElementById('figma-desktop');
   if (canvas) {
@@ -24,10 +24,10 @@
       const calculate = document.createElement('button');
       calculate.type = 'button';
       calculate.className = 'case-project-button';
-      calculate.setAttribute('aria-label', `Рассчитать похожий проект: ${project.model}, ${project.place}`);
+      calculate.setAttribute('aria-label', `Рассчитать похожий проект: ${project.model}`);
       calculate.style.cssText = `position:absolute;left:${project.x}px;top:28531px;width:440px;height:90px;z-index:9`;
       calculate.innerHTML = '<span class="case-project-label">Рассчитать похожий проект</span><span class="case-project-arrow" aria-hidden="true">↗</span>';
-      calculate.addEventListener('click', () => openProject(calculate, project.model, project.place));
+      calculate.addEventListener('click', () => openProject(calculate, project.model));
       canvas.append(calculate);
 
 
@@ -35,7 +35,7 @@
   }
 
   document.querySelectorAll('.cases-section [data-case]').forEach(button => {
-    button.addEventListener('click', () => openProject(button, button.dataset.case, button.dataset.place));
+    button.addEventListener('click', () => openProject(button, button.dataset.case));
   });
 
   if (location.hash === '#cases') {

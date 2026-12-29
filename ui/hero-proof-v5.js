@@ -15,11 +15,11 @@
 
   const openers = [
     ['[data-node-id="141:473"], .figma-stat-blue', '[data-node-id="179:108"], [data-node-id="141:475"]',
-      '3000+ бассейнов — карта проектов', 'hero-project-map.html?v=20261229', 'project-map-title', 'map'],
+      '3000+ бассейнов — карта проектов', 'hero-project-map.html?v=20261229-bezmest', 'project-map-title', 'map'],
     ['[data-node-id="141:459"], .figma-rating', '[data-node-id="141:457"]',
       'Рейтинг 5,0 на Яндексе — читать отзывы', 'hero-review-content.html', 'hero-reviews-title', 'reviews'],
     ['#figma-desktop a[aria-label="Посмотреть установленные бассейны"], .figma-hero-actions .figma-secondary', null,
-      'Посмотреть установленные бассейны', 'hero-realized.html', 'realized-title', 'projects'],
+      'Посмотреть установленные бассейны', 'hero-realized.html?v=20261229-bezmest', 'realized-title', 'projects'],
   ];
 
   for (const [selector, extra, label, source, titleId, kind] of openers) {
@@ -55,7 +55,7 @@
             document.head.append(css);
           }
           await Promise.all([loadScript('vendor/leaflet/leaflet.js'), loadScript('project-map-data.js')]);
-          await loadScript('hero-project-map.js?v=20261229-bezchisel');
+          await loadScript('hero-project-map.js?v=20261229-bezmest');
         } else if (kind === 'reviews') {
           await loadScript('hero-review-tabs.js?v=20261110-q4');
         } else if (kind === 'projects') {

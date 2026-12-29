@@ -1,4 +1,5 @@
 // Артём 29.12.2026: у карты нет счётчика и списков, только точки. Числа по карте и 1С не показывать.
+// Посёлков в данных карты и в подписи точки нет: конфиденциальность клиентов. В подписи только модель, год и покрытие.
 (() => {
   const records = window.FranmerProjectLocations;
   if (!Array.isArray(records) || !window.L) return;
@@ -9,7 +10,7 @@
   const choices = (arr) => arr.map(([value,label]) => `<option value="${esc(value)}">${esc(label)}</option>`).join('');
   const regionHTML = choices(regionOptions) + '<optgroup label="Города Московской области">' + choices(cities.map((city) => [`city:${city}`,city])) + '</optgroup>';
   const modelHTML = '<option value="">Все модели</option>' + choices(models.map((model) => [model,model]));
-  const info = (record) => `<strong>${esc(record.place)}</strong><br>${esc(record.model)} · ${esc(record.year)}<br>Покрытие: ${esc(record.coating)}`;
+  const info = (record) => `<strong>${esc(record.model)}</strong><br>${esc(record.year)}<br>Покрытие: ${esc(record.coating)}`;
   const within = (record, region) => region === 'all' || region === 'moscow-area' && ['moscow','oblast'].includes(record.region) || region.startsWith('city:') && record.city === region.slice(5) || record.region === region;
   const views = [];
   const create = (container, filters, desktop) => {

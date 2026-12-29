@@ -53,7 +53,7 @@
     if (!form) return;
     const dialog = document.createElement('dialog');
     dialog.className = 'mobile-nearby-dialog';
-    dialog.setAttribute('aria-label', 'Получить адреса ближайших установленных бассейнов');
+    dialog.setAttribute('aria-label', 'Подобрать бассейны поблизости');
     const close = document.createElement('button');
     close.type = 'button';
     close.textContent = '×';
@@ -62,11 +62,11 @@
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'mobile-nearby-trigger';
-    trigger.textContent = 'Получить адреса ближайших установленных бассейнов';
+    trigger.textContent = 'Подобрать бассейны поблизости';
     trigger.setAttribute('aria-haspopup', 'dialog');
     trigger.addEventListener('click', () => dialog.showModal());
     dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));
-    setText(form.querySelector('button[type="submit"]'), 'Получить адреса бассейнов');
+    setText(form.querySelector('button[type="submit"]'), 'Подобрать бассейны');
     form.before(trigger);
     dialog.append(close, form);
     document.body.append(dialog);
