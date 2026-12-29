@@ -1,4 +1,4 @@
-"""Сколько бассейнов каждой модели установлено: блок «Установлено N…» на страницах моделей (строку в «Вопросах и ответах» не ставит, с 28.12.2026).
+"""Сколько бассейнов каждой модели установлено: блок «Где установлены …» на страницах моделей, без числа (с 29.12.2026) (строку в «Вопросах и ответах» не ставит, с 28.12.2026).
 Источник один: ui/project-map-data.js (карта проектов). Имена, которые нельзя однозначно отнести к модели, не считаются.
 Запуск из корня сайта после любой правки карты: python3 .github/scripts/modeli_s_karty.py"""
 import collections, glob, html, json, re, runpy, sys, io, contextlib
@@ -35,8 +35,8 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     kup = h1.startswith('Купель')
     name = re.sub(r'^(Композитный бассейн|Купель) ', '', h1)
     L = by.get(name, []); used.add(name); n = len(L)
-    m = re.search(r'<h2>Установлено (\d+) ', h)
-    if m and int(m[1]) > n: less.append((name, int(m[1]), n))
+    m = re.search(r'<section class="sec gray" data-n="(\d+)">|<h2>Установлен[оа]? (\d+) ', h)
+    if m and int(m[1] or m[2]) > n: less.append((name, int(m[1] or m[2]), n))
     if not n: continue                                # на карте нет — ничего не меняем
     W = ('купель', 'купели', 'купелей') if kup else ('бассейн', 'бассейна', 'бассейнов')
     ys = sorted({int(o['year']) for o in L if str(o['year']).isdigit()})
@@ -52,7 +52,7 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     ans = f'По карте проектов FRANMER — {n}{" (" + yy + ")" if yy else ""}.'
     if n >= 8:
         top = [x for x in dirs.most_common() if x[1] > 1][:3]
-        lead += ' Больше всего ' + ', '.join(f'<a href="/proekty/karta-obektov/{k}/">{nm[k]}</a> — {c}' for k, c in top) + '.'
+        if top: lead += ' Больше всего ' + ', '.join(f'<a href="/proekty/karta-obektov/{k}/">{nm[k]}</a>' for k, c in top[:-1]) + (' и ' if len(top) > 1 else '') + f'<a href="/proekty/karta-obektov/{top[-1][0]}/">{nm[top[-1][0]]}</a>.'
         ct = [x for x in coats.most_common(2) if x[1] > 1]
         if ct: lead += ' Чаще всего выбирали ' + ('покрытия ' if len(ct) > 1 else 'покрытие ') + ' и '.join(f'«{esc(c)}»' for c, _ in ct) + '.'
         ans += ' Больше всего ' + ', '.join(f'{nm[k]} — {c}' for k, c in top) + '.'
@@ -63,8 +63,10 @@ for f in sorted(glob.glob('katalog/*/index.html')):
         seen.add(p.lower()); c = COAT.get(o['coating'], o['coating'])
         li.append(f'<li><b>{esc(p)}</b><span>{o["year"]}' + (f', покрытие {esc(c)}' if c not in BAD_COAT else '') + '</span></li>')
         if len(li) == 8: break
-    ttl = ('Установлена ' if kup else 'Установлен ') + f'{cnt} {name}' if n % 10 == 1 and n % 100 != 11 else f'Установлено {cnt} {name}'
-    sec = (f'<!--karta:start--><section class="sec gray"><div class="wrap"><h2>{esc(ttl)}</h2><p class="lead-t">{lead}'
+    # 28.12.2026 Артём «Сверни вниз» (вместе с предложением убрать число установленных): числа на странице нет.
+    # Число остаётся только в data-n: его берёт stranicy_razmerov.py для страниц размеров.
+    ttl = f'Где установлены {"купели" if kup else "бассейны"} {name}'
+    sec = (f'<!--karta:start--><section class="sec gray" data-n="{n}"><div class="wrap"><h2>{esc(ttl)}</h2><p class="lead-t">{lead}'
            + (' Последние объекты:' if li else '') + '</p>' + (f'<ul class="objs">{"".join(li)}</ul>' if li else '')
            + '<p><a href="/proekty/karta-obektov/">Все объекты списком</a>' + (f' · <a href="/proekty/{PROJ[name][0]}/">Проект с фото: {PROJ[name][1]}</a>' if name in PROJ else '') + '</p></div></section><!--karta:end-->')
     if '<!--karta:start-->' in h:

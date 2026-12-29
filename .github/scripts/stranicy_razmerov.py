@@ -1,5 +1,5 @@
 """Подборки по размеру чаши: /katalog/basseyny-6-na-3/ и другие. Люди так и ищут: «бассейн 6 на 3 цена».
-Размеры и цены берутся со страниц моделей, число установленных — с карты проектов (блок «Установлено N…» на странице модели).
+Размеры и цены берутся со страниц моделей, число установленных — с карты проектов (data-n блока «Где установлены …» на странице модели).
 Шапка, подвал и форма — со страницы katalog/kompaktnye/. Запуск из корня сайта: python3 .github/scripts/stranicy_razmerov.py"""
 import glob, html, json, os, re
 
@@ -35,7 +35,7 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     if h1.startswith('Купель'): continue
     sp = dict(re.findall(r'<div><dt>(Длина|Ширина|Глубина|Объём)</dt><dd>(.*?)</dd></div>', h[h.index('class="minfo"'):].split('</dl>')[0]))
     p = re.search(r'class="price"><span>Цена чаши</span><b>([\d\s\u00a0\u202f]+)₽', h)
-    k = re.search(r'<h2>Установлен[оа]? (\d+) ', h)
+    k = re.search(r'<section class="sec gray" data-n="(\d+)">', h) or re.search(r'<h2>Установлен[оа]? (\d+) ', h)
     M.append(dict(sl=f.split('/')[1], n=re.sub(r'^Композитный бассейн ', '', h1), L=num(sp['Длина']), W=num(sp['Ширина']),
                   size=f"{sp['Длина'].replace(' м', '')} × {sp['Ширина']}", D=sp.get('Глубина', ''), V=sp.get('Объём', ''),
                   p=int(re.sub(r'\D', '', p[1])) if p else None, k=int(k[1]) if k else 0,
