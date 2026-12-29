@@ -233,7 +233,7 @@ for m in M:
     if 'class="pv-link" href="/farol/' not in h:
         h = h.replace(f'data-model="{m[1]}">Рассчитать стоимость под ключ</button>', f'data-model="{m[1]}">Рассчитать стоимость под ключ</button><a class="pv-link" href="/farol/">Все бассейны FAROL и комплекты</a>', 1)
     blok = ('<!--farol:start--><section class="sec gray"><div class="wrap"><h2>Комплекты оборудования</h2><p class="lead-t">Цена бассейна ' + m[1] + ' вместе с оборудованием. Доставку и монтаж считаем отдельно.</p><div class="plg plg-r">'
-            + ''.join(f'<div class="pl">{foto(*SFOTO[i], "(max-width:640px) 116px, 440px")}<div class="pl-t"><h3>{SETS[i][0]}</h3><b>{rub(P[s][i])}</b><p>{t}</p></div></div>' for i, t in enumerate(('Насос, фильтр, подсветка, автоматика', 'Ещё подогрев и автоматическая дезинфекция', 'Ещё противоток с гидромассажем')))
+            + ''.join(f'<div class="pl" style="color:var(--dark)">{foto(*SFOTO[i], "(max-width:640px) 116px, 440px")}<div class="pl-t"><h3>{SETS[i][0]}</h3><b>{rub(P[s][i])}</b><p>{t}</p></div></div>' for i, t in enumerate(('Насос, фильтр, подсветка, автоматика', 'Ещё подогрев и автоматическая дезинфекция', 'Ещё противоток с гидромассажем')))
             + '</div><p><a href="/farol/#komplekty">Что входит в каждый комплект</a></p></div></section><!--farol:end-->')
     if '<!--farol:start-->' in h: h = re.sub(r'<!--farol:start-->.*?<!--farol:end-->', lambda _: blok, h, flags=re.S)
     else: h = h.replace('<section class="sec gray"><div class="wrap"><h2>Покрытия и опции</h2></div></section>', blok, 1)
