@@ -3,7 +3,7 @@
   const anchor = document.getElementById('catalog');
   if (!anchor) return;
   try {
-    const response = await fetch('popular-content.html?v=20261119-feedback');
+    const response = await fetch('popular-content.html?v=20261229-cena');
     if (!response.ok) throw new Error('popular content unavailable');
     const template = document.createElement('template');
     template.innerHTML = await response.text();
@@ -18,7 +18,7 @@
       section.style.visibility = 'hidden';
     }
     const script = document.createElement('script');
-    script.src = 'popular-flow.js?v=20261119-real-models';
+    script.src = 'popular-flow.js?v=20261229-cena';
     script.onload = () => {
       if (!section.querySelector('.popular-card')) {
         section.remove();

@@ -356,7 +356,7 @@
       const diagramIndex = slides.findIndex(slide => slide.type === 'diagram');
       selectPhoto(card, model.photoIsBowl ? (index ? 0 : 1) : slides[index].type === 'diagram' ? Number(card.dataset.photoReturnIndex) || 0 : diagramIndex);
     }
-    if(info){const m=currentModel(models.find(x=>x.id===Number(info.closest('.popular-card').dataset.model)));$('popular-inclusions-model').textContent=`${m.name} под ключ — ${(m.price?money(m.price+1000000):'по запросу')}`;$('popular-inclusions-dialog').showModal();returnFocus=info;}
+    if(info){const m=currentModel(models.find(x=>x.id===Number(info.closest('.popular-card').dataset.model)));$('popular-inclusions-model').textContent=`${m.name}: цену под ключ даём в смете`;$('popular-inclusions-dialog').showModal();returnFocus=info;}
   });
   grid.addEventListener('keydown', event => {
     const photo = event.target.closest('.popular-image > img[data-real-photo]');
