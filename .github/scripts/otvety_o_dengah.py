@@ -3,7 +3,7 @@
 Цена под ключ своя, из 1С её не взять: Артём, 29.12.2026, «от 2 200 000 ₽» за 6 на 3. Меняется только здесь, в PK и PK_*. Про НДС на сайте не пишем.
 Меняет и видимый текст, и разметку FAQPage: voprosy, главная, услуги, страницы моделей.
 Запуск из корня сайта после любой правки цен: python3 .github/scripts/otvety_o_dengah.py"""
-import glob, html, json, re
+import glob, html, json, os, re
 
 NB = '\u00a0'
 Q_CENA = 'Какова стоимость композитного бассейна?'
@@ -42,6 +42,7 @@ pools = [(p, L) for n, p, L in M.values() if p and L and n.startswith('Комп�
 tubs = [p for n, p, L in M.values() if p and n.startswith('Купель')]
 BINS = [('до 5 м', 0, 5), ('5–6 м', 5, 6), ('6–7 м', 6, 7), ('7–8 м', 7, 8), ('8–9 м', 8, 9), ('от 9 м', 9, 99)]
 low = {n: min(p for p, L in pools if a <= L < b) for n, a, b in BINS}
+lowm = {n: min((p, L, f.split('/')[1], nm[len('Композитный бассейн '):]) for f, (nm, p, L) in M.items() if p and L and nm.startswith('Композитный бассейн') and a <= L < b) for n, a, b in BINS}  # чья это цена
 print(len(pools), 'бассейнов с ценой,', len(tubs), 'купелей;', {k: rub(v) for k, v in low.items()}, 'купели от', rub(min(tubs)))
 po_dline = ', '.join(f'{n} — от {rub(v)}' for n, v in low.items())
 s63 = re.search(r'от ([\d \u00a0]+) ₽', open('katalog/basseyny-6-na-3/index.html', encoding='utf-8').read())[1].replace(NB, ' ')
@@ -100,6 +101,13 @@ def mezhdu(h, mark, new):
 
 
 # Страница «Строительство бассейнов под ключ»: цены в первом абзаце и плитки по длине
+def foto(n, alt, sizes):
+    """Снимок в плашку: img/pl/ режет plashki_foto.py; у модели без своего кадра берём первое фото каталога."""
+    if not os.path.exists(f'img/pl/{n}-400.webp'):
+        return f'<img src="/img/m/{n[2:]}/1-s.webp" width="640" height="480" alt="{alt}" loading="lazy">'
+    return f'<img src="/img/pl/{n}-400.webp" srcset="/img/pl/{n}-400.webp 400w, /img/pl/{n}-720.webp 720w" sizes="{sizes}" width="720" height="480" alt="{alt}" loading="lazy">'
+
+
 SIZES = ('4-na-2-5', '5-na-3', '6-na-3', '7-na-3', '8-na-4', '10-na-4')
 f = 'uslugi/pod-klyuch/index.html'
 h = old = open(f, encoding='utf-8').read()
@@ -108,14 +116,15 @@ h = mezhdu(h, 'cena1', f'Бассейн 6 на 3 под ключ стоит от
 ul = lambda L: '<ul>' + ''.join(f'<li>{x[0].upper() + x[1:]}</li>' for x in L) + '</ul>'
 h = mezhdu(h, 'podklyuch', f'<h3 class="pk-c">Бассейн 6 на 3 под ключ <b>от {rub(PK)}</b></h3>'
            '<p>Это готовый бассейн с оборудованием и работами. Цена для Москвы и области, на ровном участке с подъездом для техники.</p>'
-           f'<div class="pk"><div><h4>Входит в цену</h4>{ul(PK_VHOD)}</div><div><h4>Считаем отдельно</h4>{ul(PK_NET)}</div></div>'
+           f'<div class="pk"><div class="pl">{foto("avrora", "Бассейн Аврора 6 на 3 метра", "(max-width:640px) 92vw, 640px")}<h4>Входит в цену</h4>{ul(PK_VHOD)}</div>'
+           f'<div class="pl">{foto("terrasa-pavilon", "Бассейн с террасой и павильоном", "(max-width:640px) 92vw, 440px")}<h4>Считаем отдельно</h4>{ul(PK_NET)}</div></div>'
            .replace('Чаша Аврора', 'Чаша <a href="/katalog/avrora/">Аврора</a>')
            + '<p>Другой размер, модель или сложный участок считаем в смете до начала работ.</p>')
 h = re.sub(r'<!--pkslova-->.*?<!--/pkslova-->', f'<!--pkslova-->Здесь все работы, которые мы делаем. Что уже входит в цену под ключ от {PK_NB}, перечислено ниже. Проект и дренаж считаем отдельно.<!--/pkslova-->', h)
 h = re.sub(r'("minPrice": )\d+', rf'\g<1>{PK}', h)
 h = mezhdu(h, 'cena2', f'<h3>Цена чаши отдельно</h3><p>Чаша стоит от {rub(lo)} до {rub(hi)}, в зависимости от длины и модели. Проект стоит от {PROEKT}. '
            '' + NE + '. Поэтому под ключ бассейн стоит дороже, чем чаша в каталоге.</p>'
-           '<dl class="specs">' + ''.join(f'<div><dt>Чаша длиной {n}</dt><dd>от {rub(v)}</dd></div>' for n, v in low.items()) + '</dl>'
+           '<div class="plg plg-c">' + ''.join(f'<a class="pl" href="/katalog/{u}/">{foto("m-" + u, "Бассейн " + nm, "(max-width:640px) 45vw, 380px")}<div class="pl-t"><span>Чаша длиной {n}</span><b>от {rub(v)}</b><small>{nm}, {str(L).replace(".", ",").replace(",0", "")} м</small></div></a>' for n, (v, L, u, nm) in lowm.items()) + '</div>'
            '<p>Модели и цены по размеру: ' + ', '.join(f'<a href="/katalog/basseyny-{u}/">{u.replace("2-5", "2,5").replace("-na-", " на ")} м</a>' for u in SIZES)
            + f'. Купели стоят от {rub(min(tubs))}. Все цены чаш есть в <a href="/katalog/">каталоге</a>.</p>')
 if h != old: open(f, 'w', encoding='utf-8').write(h)
