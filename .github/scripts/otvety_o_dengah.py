@@ -116,15 +116,15 @@ h = mezhdu(h, 'cena1', f'Бассейн 6 на 3 под ключ стоит от
 ul = lambda L: '<ul>' + ''.join(f'<li>{x[0].upper() + x[1:]}</li>' for x in L) + '</ul>'
 h = mezhdu(h, 'podklyuch', f'<h3 class="pk-c">Бассейн 6 на 3 под ключ <b>от {rub(PK)}</b></h3>'
            '<p>Это готовый бассейн с оборудованием и работами. Цена для Москвы и области, на ровном участке с подъездом для техники.</p>'
-           f'<div class="pk"><div class="pl">{foto("avrora", "Бассейн Аврора 6 на 3 метра", "(max-width:640px) 92vw, 640px")}<h4>Входит в цену</h4>{ul(PK_VHOD)}</div>'
-           f'<div class="pl">{foto("terrasa-pavilon", "Бассейн с террасой и павильоном", "(max-width:640px) 92vw, 440px")}<h4>Считаем отдельно</h4>{ul(PK_NET)}</div></div>'
+           f'<div class="pk"><div class="plf">{foto("avrora", "Бассейн Аврора 6 на 3 метра", "(max-width:640px) 92vw, 640px")}<h4>Входит в цену</h4>{ul(PK_VHOD)}</div>'
+           f'<div class="plf">{foto("terrasa-pavilon", "Бассейн с террасой и павильоном", "(max-width:640px) 92vw, 440px")}<h4>Считаем отдельно</h4>{ul(PK_NET)}</div></div>'
            .replace('Чаша Аврора', 'Чаша <a href="/katalog/avrora/">Аврора</a>')
            + '<p>Другой размер, модель или сложный участок считаем в смете до начала работ.</p>')
 h = re.sub(r'<!--pkslova-->.*?<!--/pkslova-->', f'<!--pkslova-->Здесь все работы, которые мы делаем. Что уже входит в цену под ключ от {PK_NB}, перечислено ниже. Проект и дренаж считаем отдельно.<!--/pkslova-->', h)
 h = re.sub(r'("minPrice": )\d+', rf'\g<1>{PK}', h)
 h = mezhdu(h, 'cena2', f'<h3>Цена чаши отдельно</h3><p>Чаша стоит от {rub(lo)} до {rub(hi)}, в зависимости от длины и модели. Проект стоит от {PROEKT}. '
            '' + NE + '. Поэтому под ключ бассейн стоит дороже, чем чаша в каталоге.</p>'
-           '<div class="plg plg-c">' + ''.join(f'<a class="pl" href="/katalog/{u}/">{foto("m-" + u, "Бассейн " + nm, "(max-width:640px) 45vw, 380px")}<div class="pl-t"><span>Чаша длиной {n}</span><b>от {rub(v)}</b><small>{nm}, {str(L).replace(".", ",").replace(",0", "")} м</small></div></a>' for n, (v, L, u, nm) in lowm.items()) + '</div>'
+           '<div class="plg plg-c">' + ''.join(f'<a class="plf" href="/katalog/{u}/">{foto("m-" + u, "Бассейн " + nm, "(max-width:640px) 45vw, 380px")}<div class="pl-t"><span>Чаша длиной {n}</span><b>от {rub(v)}</b><small>{nm}, {str(L).replace(".", ",").replace(",0", "")} м</small></div></a>' for n, (v, L, u, nm) in lowm.items()) + '</div>'
            '<p>Модели и цены по размеру: ' + ', '.join(f'<a href="/katalog/basseyny-{u}/">{u.replace("2-5", "2,5").replace("-na-", " на ")} м</a>' for u in SIZES)
            + f'. Купели стоят от {rub(min(tubs))}. Все цены чаш есть в <a href="/katalog/">каталоге</a>.</p>')
 if h != old: open(f, 'w', encoding='utf-8').write(h)
