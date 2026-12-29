@@ -3,7 +3,8 @@
 Порядок после правки цен: farol_komplekt.py, otvety_o_dengah.py, этот.
 Цена «Стандарт» берётся со страницы модели. «Расширенный» и «Люкс»: 1С, вид цены FAROL, документ «Установка цен» НФ-00000439 от 15.06.2026, сверено 29.12.2026.
 Состав комплектов: 1С, таблица «СоставКомплектаФарол», у всех пяти моделей одинаковый.
-Цена под ключ и что в неё входит берутся из otvety_o_dengah.py. Сроки 5–14 и 8–14 дней, гарантия 2 года: слова Артёма 23.12.2026.
+Цена под ключ и что в неё входит берутся из otvety_o_dengah.py. Гарантия 2 года: слова Артёма 23.12.2026.
+Сроков у FAROL не писать нигде: «Ничего не пиши про сроки», Артём 29.12.2026. Ни доставки, ни монтажа, ни «в наличии», ни «под заказ».
 Не писать: наличие на складе, «за 7 дней», цену как у каркасного, НДС, ссылки на другие сайты."""
 import ast, glob, html, json, re
 
@@ -68,11 +69,10 @@ QA = [
     ('Чем FAROL отличается от MARSHALL и FRANMER?',
      f'FAROL — это пять моделей, которые продаются сразу с подобранным оборудованием. MARSHALL и FRANMER — это выбор из {cnt["MARSHALL"] + cnt["FRANMER"]} моделей, оборудование к ним подбираем и считаем отдельно. Гарантия на чашу тоже разная: 2 года у FAROL, 25 лет у MARSHALL, 35 лет у FRANMER.',
      (f'из {cnt["MARSHALL"] + cnt["FRANMER"]} моделей', f'из <a href="/katalog/">{cnt["MARSHALL"] + cnt["FRANMER"]} моделей</a>')),
-    ('Сколько ждать бассейн?', 'Чаши делаем под заказ. Доставка чаши занимает 5–14 дней, работы на участке — ещё 8–14 дней. На сложном участке может быть дольше, это видно после осмотра.', None),
     ('Какие цвета чаши есть?', 'Белый, голубой и тиффани. Образцы можно посмотреть в офисе или попросить привезти на участок.', None),
     ('Какое нужно электричество?', 'Насос противотока в комплекте «Люкс» трёхфазный, для него нужен ввод 380 В. Для «Расширенного» с электронагревателем 9 кВт заранее проверьте, хватает ли выделенной мощности. Поможем посчитать до заказа.', None),
     ('Из чего сделана чаша?', 'Из стеклопластика, цельной формой, без швов. Внутри гладкий гелькоут, под ним защитные слои на винилэфирной смоле, дальше силовые слои стекловолокна и наружное защитное покрытие.', None),
-    ('Можно ли поставить FAROL, если рядом грунтовые воды?', 'Да, композитные чаши ставят и на таких участках. Сначала инженер осматривает участок: от этого зависят дренаж, цена и срок.', None),
+    ('Можно ли поставить FAROL, если рядом грунтовые воды?', 'Да, композитные чаши ставят и на таких участках. Сначала инженер осматривает участок: от этого зависят дренаж и цена.', None),
 ]
 
 
@@ -108,7 +108,7 @@ header = re.search(r'<header class="top">.*?</header>', base, re.S)[0].replace('
 tail = base[base.index('<footer class="foot">'):]
 styles = re.findall(r'<link rel="(?:preload|stylesheet|icon)"[^>]*>', base[:body0])
 
-CSS = """.fr h1{font-size:clamp(30px,2.8vw,46px);margin:12px 0 14px;text-wrap:balance}.fr .lead-t{max-width:900px;text-wrap:balance}.fr .nw{white-space:nowrap}.fr h2{font-size:clamp(26px,2.5vw,42px);margin-bottom:14px}.fr h3{font-size:clamp(20px,1.5vw,26px);margin:0}
+CSS = """.fr h1{font-size:clamp(30px,2.8vw,46px);margin:12px 0 14px;text-wrap:balance}.fr .lead-t{max-width:900px;text-wrap:balance}.fr h2{font-size:clamp(26px,2.5vw,42px);margin-bottom:14px}.fr h3{font-size:clamp(20px,1.5vw,26px);margin:0}
 .fr .sec{padding:clamp(40px,4vw,72px) 0}.fr .sec>.wrap>h2:first-child{margin-bottom:12px}.fr .lead-t{margin-bottom:28px;font-size:clamp(16px,1.1vw,20px)}
 .fr .fr-hero{padding-top:20px}.fr-top{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:stretch}
 .fr-pic{position:relative;border-radius:28px;overflow:hidden;min-height:300px}.fr-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -142,15 +142,14 @@ up = lambda x: x[0].upper() + x[1:]
 ul = lambda L, c='': f'<ul class="fr-ul{c}">' + ''.join(f'<li>{up(x)}</li>' for x in L) + '</ul>'
 
 main = f'''<main class="fr"><nav class="crumbs wrap" aria-label="Навигация"><ol><li><a href="/">Главная</a></li><li><a href="/katalog/">Каталог</a></li><li aria-current="page">Бассейны FAROL</li></ol></nav>
-<section class="sec fr-hero"><div class="wrap fr-top"><div class="fr-left"><div class="fr-txt"><span class="tag">FAROL</span><h1>Композитные бассейны FAROL с оборудованием</h1><p class="answer">Чаша, насос, фильтр, подсветка и автоматика продаются одним комплектом. Пять моделей длиной от 3 до 7 метров.</p><p class="fr-from"><b>от {rub(lo)}</b><span>бассейн 3 × 2 м вместе с оборудованием</span></p><ul class="fr-chips"><li>Фильтр и свет уже в цене</li><li>Доставка чаши 5–14 дней</li><li>Монтаж 8–14 дней</li></ul><a class="btn" href="#modeli">Модели и цены</a></div><div class="fr-pic"><img src="/img/farol/hero.webp" alt="Композитный бассейн FAROL Аврора, 6 × 3 м, у загородного дома" width="1280" height="720" fetchpriority="high"></div></div>
+<section class="sec fr-hero"><div class="wrap fr-top"><div class="fr-left"><div class="fr-txt"><span class="tag">FAROL</span><h1>Композитные бассейны FAROL с оборудованием</h1><p class="answer">Чаша, насос, фильтр, подсветка и автоматика продаются одним комплектом. Пять моделей длиной от 3 до 7 метров.</p><p class="fr-from"><b>от {rub(lo)}</b><span>бассейн 3 × 2 м вместе с оборудованием</span></p><ul class="fr-chips"><li>Фильтр и свет уже в цене</li><li>Три комплекта на выбор</li><li>Монтаж под ключ</li></ul><a class="btn" href="#modeli">Модели и цены</a></div><div class="fr-pic"><img src="/img/farol/hero.webp" alt="Композитный бассейн FAROL Аврора, 6 × 3 м, у загородного дома" width="1280" height="720" fetchpriority="high"></div></div>
 <div class="fr-form"><h2>Посчитаем бассейн для вашего участка</h2><p>Перезвоним и назовём цену с доставкой и монтажом.</p><form class="lead" data-lead data-model="FAROL"><select name="Какой бассейн" aria-label="Какой бассейн"><option>Помогите выбрать модель</option>{opts}</select><input name="Имя" placeholder="Имя" autocomplete="name"><input name="Телефон" type="tel" required placeholder="+7 (___) ___-__-__" autocomplete="tel">{chk}<button class="btn">Получить расчёт</button></form></div></div></section>
 <section class="sec gray" id="modeli"><div class="wrap"><h2>Пять моделей и цены</h2><p class="lead-t">Это полная цена чаши вместе с оборудованием. Доставку и монтаж считаем отдельно.</p><div class="fr-cards">{"".join(card(m) for m in M)}</div><p class="fr-note">В корзину добавляется бассейн с комплектом «Стандарт». Для «Расширенного» и «Люкса» нажмите «Рассчитать с монтажом».</p></div></section>
 <section class="sec" id="komplekty"><div class="wrap"><h2>Что входит в комплект</h2><p class="lead-t">Комплекты одинаковые для всех пяти моделей. Каждый следующий включает предыдущий.</p><div class="fr-sets">{"".join(sett(i) for i in range(3))}</div></div></section>
 <section class="sec" id="pod-klyuch"><div class="wrap"><h2>Сколько стоит FAROL под ключ</h2><p class="fr-pk2">Аврора 6 × 3 м под ключ <b>от {PK}</b></p><p class="fr-note">Это готовый бассейн с комплектом «Стандарт» и работами. Цена для Москвы и области, на ровном участке с подъездом для техники.</p><div class="fr-pk"><div><h3>Входит в цену</h3>{ul(C["PK_VHOD"])}</div><div><h3>Считаем отдельно</h3>{ul(C["PK_NET"], " no")}</div></div><p>Другую модель или сложный участок считаем в смете до начала работ. Подробнее: <a href="/uslugi/pod-klyuch/">строительство бассейнов под ключ</a>.</p></div></section>
-<section class="sec gray"><div class="wrap"><h2>Как всё проходит</h2><p class="lead-t">От звонка до воды в бассейне четыре шага.</p><div class="fr-st"><div><span>Шаг 1</span><h3>Выбираем</h3><p>Подбираем модель, комплект и цвет чаши.</p></div><div><span>Шаг 2</span><h3>Осматриваем участок</h3><p>Инженер смотрит грунт и подъезд. После этого даём точную смету.</p></div><div><span>Шаг 3</span><h3>Привозим чашу</h3><p>Чаши делаем под заказ. Доставка занимает 5–14 дней.</p></div><div><span>Шаг 4</span><h3>Ставим и запускаем</h3><p>Котлован, установка, подключение и запуск занимают 8–14 дней.</p></div></div></div></section>
+<section class="sec gray"><div class="wrap"><h2>Как всё проходит</h2><p class="lead-t">От звонка до воды в бассейне четыре шага.</p><div class="fr-st"><div><span>Шаг 1</span><h3>Выбираем</h3><p>Подбираем модель, комплект и цвет чаши.</p></div><div><span>Шаг 2</span><h3>Осматриваем участок</h3><p>Инженер смотрит грунт и подъезд. После этого даём точную смету.</p></div><div><span>Шаг 3</span><h3>Привозим чашу</h3><p>Доставляем чашу на участок.</p></div><div><span>Шаг 4</span><h3>Ставим и запускаем</h3><p>Роем котлован, ставим чашу, подключаем оборудование и наливаем воду.</p></div></div></div></section>
 <section class="sec" id="voprosy"><div class="wrap"><h2>Вопросы и ответы</h2><div class="qas">{qa(QA)}</div></div></section>
 <section class="sec dark cta"><div class="wrap cta-in"><div><h2>Рассчитаем бассейн FAROL</h2><p>Подскажем модель и комплект, посчитаем доставку и монтаж.</p></div><form class="lead" data-lead data-model="FAROL"><input name="Имя" placeholder="Имя" autocomplete="name"><input name="Телефон" type="tel" required placeholder="+7 (___) ___-__-__" autocomplete="tel">{chk}<button class="btn">Отправить заявку</button></form></div></section></main>'''
-main = main.replace('5–14 дней', '<span class="nw">5–14 дней</span>').replace('8–14 дней', '<span class="nw">8–14 дней</span>')
 page = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{T}</title><meta name="description" content="{DESC}">
 <link rel="canonical" href="{U}"><meta property="og:title" content="{T}"><meta property="og:description" content="{DESC}"><meta property="og:type" content="website"><meta property="og:url" content="{U}"><meta property="og:image" content="{SITE}/img/farol/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="FRANMER"><meta name="twitter:card" content="summary_large_image">
@@ -180,6 +179,14 @@ def save(f, h, was):
 if not SSYLKI:
     print('страница:', save('farol/index.html', page, old), len(page)); sys.exit()
 
+def bez_srokov(h):
+    """Убирает со страницы FAROL сроки и отметку наличия: вопросы о сроках, слова в описании компании, InStock."""
+    for q in ('Сколько времени требуется на установку композитного бассейна?', 'Сколько времени уйдет на доставку бассейна?'):
+        h = re.sub(r'<details class="qa"><summary>' + re.escape(q) + r'</summary>.*?</details>', '', h, flags=re.S)
+        h = re.sub(r', \{"@type": "Question", "name": "' + re.escape(q) + r'", "acceptedAnswer": \{[^{}]*\}\}', '', h)
+    return h.replace(' и запуск за 8–14 дней', ' и запуск').replace('"availability": "https://schema.org/InStock", ', '')
+
+
 # Меню и подвал всех страниц. Стиль .m-farol лежит в site.css, поэтому версия стилей lp32
 NAV = '<a href="/farol/" class="m-farol"><i>Бассейны </i>FAROL</a>'
 FOOT = '<a href="/farol/">Бассейны FAROL</a>'
@@ -194,7 +201,7 @@ def obshchee(h):
 
 
 page = obshchee(page).replace(NAV, NAV.replace(' class', ' aria-current="page" class'), 1)
-print('страница:', save('farol/index.html', page, old))
+print('страница:', save('farol/index.html', bez_srokov(page), old))
 css = was = open('site.css', encoding='utf-8').read()
 if '.m-farol' not in css:
     css = css.rstrip('\n') + '\n/* пункт меню FAROL: на телефоне «Бассейны FAROL», на узком экране ноутбука скрыт, там ему нет места */\n.m-farol i{font-style:normal}@media(min-width:961px){.m-farol i{display:none}}@media(min-width:961px) and (max-width:1249px){.top .menu .m-farol{display:none}}\n'
@@ -224,6 +231,7 @@ for m in M:
             + '</dl><p><a href="/farol/#komplekty">Что входит в каждый комплект</a></p></div></section><!--farol:end-->')
     if '<!--farol:start-->' in h: h = re.sub(r'<!--farol:start-->.*?<!--farol:end-->', lambda _: blok, h, flags=re.S)
     else: h = h.replace('<section class="sec gray"><div class="wrap"><h2>Покрытия и опции</h2></div></section>', blok, 1)
+    h = bez_srokov(h)
     assert '<!--farol:start-->' in h and 'class="pv-link" href="/farol/' in h, s
     save(f, h, was)
 
