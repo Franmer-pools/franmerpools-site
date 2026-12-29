@@ -1,4 +1,4 @@
-"""Сколько бассейнов каждой модели установлено: блок «Установлено N…» и ответ в «Коротко о бассейне» на страницах моделей.
+"""Сколько бассейнов каждой модели установлено: блок «Установлено N…» на страницах моделей (строку в «Вопросах и ответах» не ставит, с 28.12.2026).
 Источник один: ui/project-map-data.js (карта проектов). Имена, которые нельзя однозначно отнести к модели, не считаются.
 Запуск из корня сайта после любой правки карты: python3 .github/scripts/modeli_s_karty.py"""
 import collections, glob, html, json, re, runpy, sys, io, contextlib
@@ -74,21 +74,15 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     else:
         h, k = re.subn(r'(<section class="sec[^"]*"><div class="wrap"><h2>Похожие модели)', lambda t: sec + t[1], h, count=1)
         if not k: sys.exit(f'нет места для блока: {f}')
-    word = 'купелей' if kup else 'бассейнов'
-    q = f'Сколько {word} {name} установлено?'
-    pat = r'<div><dt>Сколько (?:бассейнов|купелей) [^<]* установлено\?</dt><dd>[^<]*</dd></div>'
-    row = f'<div><dt>{esc(q)}</dt><dd>{esc(ans)}</dd></div>'
-    if re.search(pat, h): h = re.sub(pat, lambda _: row, h, count=1)
-    else:
-        h, k = re.subn(r'(<div><dt>(?:Какая гарантия|Где посмотреть)[^<]*</dt>)', lambda t: row + t[1], h, count=1)
-        if not k: sys.exit(f'нет блока вопросов: {f}')
+    # 28.12.2026 Артём: «Сверни вниз» — строку «Сколько … установлено?» в «Вопросах и ответах» и в FAQPage больше не ставим, а если она есть, убираем
+    h = re.sub(r'<details class="qa"><summary>Сколько (?:бассейнов|купелей) [^<]* установлено\?</summary><p>[^<]*</p></details>', '', h)
+    h = re.sub(r'<div><dt>Сколько (?:бассейнов|купелей) [^<]* установлено\?</dt><dd>[^<]*</dd></div>', '', h)
 
     def ld(t):
         j = json.loads(t[1])
         if j.get('@type') != 'FAQPage': return t[0]
         E = [x for x in j['mainEntity'] if not re.match(r'Сколько (бассейнов|купелей) .* установлено\?$', x['name'])]
-        i = next(i for i, x in enumerate(E) if x['name'].startswith(('Какая гарантия', 'Где посмотреть')))
-        E.insert(i, {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}})
+        if len(E) == len(j['mainEntity']): return t[0]
         j['mainEntity'] = E
         return '<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>'
     h = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, h, flags=re.S)
