@@ -17,13 +17,13 @@
       if (banners.some(item => !item) || images.some(item => !item)) return;
       const data = [
         ['Зимнее предложение', winter.title, winter.text, winter.action],
-        ['Семейный формат', 'Вечерний бассейн. Подсветка в подарок', 'При заказе бассейна под ключ добавим комплект подводного освещения. Подберём светильники и управление под вашу чашу.', 'Рассчитать с подсветкой'],
+        ['Семейный формат', 'Вечерний бассейн с подсветкой', 'Подводное освещение для купания по вечерам. Количество светильников и управление подберём под вашу чашу.', 'Рассчитать с подсветкой'],
         ['Поддержка после запуска', 'Первая консервация в подарок', 'Подготовим чашу и оборудование к первому зимнему сезону после установки бассейна под ключ.', 'Рассчитать с консервацией']
       ];
       const section = document.createElement('section');
       section.className = 'promos franmer-offers-desktop';
       section.setAttribute('aria-label', 'Специальные предложения');
-      section.innerHTML = `<div class="promo-grid">${data.map(([tag,title,text,action],index) => `<article class="promo-card"><img src="${images[index]}" alt="" loading="lazy"><div class="promo-shade"></div><div class="promo-content"><span class="glass-tag">${tag}</span><h3>${title.replace('бассейн. Подсветка', 'бассейн.<br> Подсветка')}</h3><p>${text}</p><button class="btn" type="button" data-offer="${action}">${action}</button></div></article>`).join('')}</div>`;
+      section.innerHTML = `<div class="promo-grid">${data.map(([tag,title,text,action],index) => `<article class="promo-card"><img src="${images[index]}" alt="" loading="lazy"><div class="promo-shade"></div><div class="promo-content"><span class="glass-tag">${tag}</span><h3>${title}</h3><p>${text}</p><button class="btn" type="button" data-offer="${action}">${action}</button></div></article>`).join('')}</div>`;
       canvas.append(section);
       rail = section.querySelector('.promo-grid');
       for (const banner of banners) banner.style.setProperty('display', 'none', 'important');

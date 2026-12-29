@@ -1,6 +1,7 @@
 """Бассейны FAROL: цена на сайте это чаша вместе с комплектом оборудования «Стандарт», а не одна чаша.
 Источники, 29.12.2026: 1С («Чаша Аврора, комплект Стандарт» и такие же у четырёх других моделей, одной чаши там нет)
 и страница new.franmerpools.ru/kompozitnye-basseyny-farol/ (цены «Стандарт» совпали с сайтом у всех пяти).
+Гарантия FAROL 2 года: слова Артёма 23.12.2026 «У Фарол 2 года», «Да, все три» 29.12.2026.
 Цены не меняет. Запуск из корня сайта после stranicy_razmerov.py и ДО otvety_o_dengah.py."""
 import glob, json, re
 
@@ -39,3 +40,22 @@ f = 'llms.txt'
 t = old = open(f, encoding='utf-8').read()
 t = re.sub(r'(/katalog/(?:' + '|'.join(FAROL) + r')/index\.html\)[^\n]*?)цена чаши (?!с )', r'\1цена чаши с комплектом оборудования «Стандарт» ', t)
 save(f, t, old)
+
+# Гарантия 2 года: вопрос на страницах моделей и третья марка в подборках, где есть FAROL
+Q = 'Какая гарантия на чашу?'
+for s in FAROL:
+    f = f'katalog/{s}/index.html'
+    h = old = open(f, encoding='utf-8').read()
+    name = re.search(r'<h1>Композитный бассейн (.*?)</h1>', h)[1]
+    a = f'На чашу бассейна {name} гарантия 2 года, как у всех бассейнов марки FAROL.'
+    if Q not in h:
+        h, n = re.subn(r'(<details class="qa"><summary>Где посмотреть и заказать)', lambda m: f'<details class="qa"><summary>{Q}</summary><p>{a}</p></details>' + m[1], h)
+        h, k = re.subn(r'(\{"@type": "Question", "name": "Где посмотреть и заказать)', lambda m: '{"@type": "Question", "name": "' + Q + '", "acceptedAnswer": {"@type": "Answer", "text": "' + a + '"}}, ' + m[1], h)
+        assert n == k == 1, (f, n, k)
+    save(f, h, old)
+for f in glob.glob('katalog/basseyny-*/index.html'):
+    h = old = open(f, encoding='utf-8').read()
+    if re.search(r'/katalog/(?:' + '|'.join(FAROL) + ')/', h):
+        h = h.replace('25 лет у бассейнов марки MARSHALL®.', '25 лет у бассейнов марки MARSHALL®, 2 года у бассейнов марки FAROL.')
+        assert h.count('2 года у бассейнов марки FAROL') == 2, f
+    save(f, h, old)
