@@ -20,6 +20,7 @@ K = {
  'zavod-2': (S+'445-56-imgImprovePhotoQualityRedrawFormatFe7E966E2K11-c07e5.webp', .5, .5, 1), 'sloi': (S+'prime-premium-20261109.webp', .5, .5, 1), 'kontrol': (S+'composite-production-2.webp', .5, .5, 1),
  'p-deti': (V+'ellips-3.webp', .5, .5, 1), 'p-god': (V+'g16.webp', .5, .5, 1), 'p-listya': (V+'klassika.webp', .5, .5, 1), 'p-teplo': (V+'g11.webp', .5, .5, 1), 'p-voda': (V+'arka-2.webp', .5, .5, 1), 'p-zima': (V+'zima.webp', .5, .5, 1),
  'k-dacha': (L+'case-horten-3.webp', .5, .5, 1), 'k-kompakt': (M+'abvil/1.webp', .3, .5, 1), 'k-plavanie': (M+'dizhon/1.webp', .5, .5, 1), 'k-kupel': (M+'kili/1.webp', .5, .5, 1), 'k-farol': ('img/farol/hero.webp', .5, .5, 1),
+ 'plovec': (L+'141-101-imgSwimmerTrainingInOutdoorPool2K202610211036281-d3b12.webp', .5, .5, 1),
 }
 
 
