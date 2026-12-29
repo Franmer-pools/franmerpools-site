@@ -11,7 +11,7 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
         j = json.loads(m.group(1))
         if j.get('@type') == 'Product': p = j
-    shown = re.search(r'class="price"><span>Цена чаши</span><b>([\d\s\u00a0\u202f]+)₽', h)
+    shown = re.search(r'class="price"><span>Цена чаши(?: с оборудованием)?</span><b>([\d\s\u00a0\u202f]+)₽', h)
     if not p or not shown: continue
     price = int(re.sub(r'\D', '', shown.group(1)))
     if int((p.get('offers') or {}).get('price') or 0) != price or 'data-add-cart' not in h:
@@ -28,8 +28,8 @@ for p, price, h1 in P:
     brand = p['brand']['name']; kup = h1.startswith('Купель')
     size = ' × '.join(pr[k].replace(' м', '') for k in ('Длина', 'Ширина') if k in pr)
     name = f"{'Композитная купель' if kup else 'Композитный бассейн'} {brand} {p['name']}" + (f', {size} м' if size else '')
-    d = re.sub(r'\s*Цена чаши\s*—[^.]*\.', '', p.get('description', '')).replace('ß', '').replace('композитный купель', 'композитная купель').strip()
-    d += ' Чаша из композита. ' + ', '.join(f'{k.lower()} {v}' for k, v in pr.items()).capitalize() + '. Монтаж и оборудование в цену не входят.'
+    d = re.sub(r'\s*Цена чаши[^—.]*—[^.]*\.', '', p.get('description', '')).replace('ß', '').replace('композитный купель', 'композитная купель').strip()
+    d += ' Чаша из композита. ' + ', '.join(f'{k.lower()} {v}' for k, v in pr.items()).capitalize() + ('. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.' if brand == 'FAROL' else '. Монтаж и оборудование в цену не входят.')
     L += [f'<offer id="{e(p["sku"])}" available="true">', f'<name>{e(name)}</name>', f'<vendor>{e(brand)}</vendor>', f'<url>{e(p["url"])}</url>',
           f'<price>{price}</price>', '<currencyId>RUR</currencyId>', f'<categoryId>{2 if kup else 1}</categoryId>']
     im = p['image'] if isinstance(p['image'], list) else [p['image']]

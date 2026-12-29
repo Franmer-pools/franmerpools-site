@@ -29,7 +29,7 @@ def model(h):
     t = html.unescape(re.sub(r'<[^>]+>', ' ', m[0])).replace(NB, ' ')
     t = re.sub(r'\s+', ' ', t)
     name = html.unescape(re.search(r'<h1>(.*?)</h1>', h)[1])
-    p = re.search(r'Цена (?:чаши|купели) (\d[\d ]*) ₽', t)
+    p = re.search(r'Цена (?:чаши|купели)(?: с оборудованием)? (\d[\d ]*) ₽', t)
     L = re.search(r'Длина (\d+(?:,\d+)?)', t)
     return name, int(p[1].replace(' ', '')) if p else None, float(L[1].replace(',', '.')) if L else None
 
@@ -45,17 +45,17 @@ low = {n: min(p for p, L in pools if a <= L < b) for n, a, b in BINS}
 print(len(pools), 'бассейнов с ценой,', len(tubs), 'купелей;', {k: rub(v) for k, v in low.items()}, 'купели от', rub(min(tubs)))
 po_dline = ', '.join(f'{n} — от {rub(v)}' for n, v in low.items())
 s63 = re.search(r'от ([\d \u00a0]+) ₽', open('katalog/basseyny-6-na-3/index.html', encoding='utf-8').read())[1].replace(NB, ' ')
-NE = 'Доставка, монтаж и оборудование в цену чаши не входят'
+NE = 'Доставка и монтаж в цену чаши не входят. Оборудование тоже считаем отдельно, кроме бассейнов FAROL: у них насос, фильтр и подсветка уже в цене'
 
 PK_S = f'Бассейн 6 на 3 под ключ, уже с оборудованием и работами, стоит от {rub(PK)}'
 A_PK = (f'Бассейн 6 на 3 под ключ стоит от {rub(PK)}. В цену входят: ' + ', '.join(PK_VHOD) + '. '
         'Отдельно считаем: ' + ', '.join(PK_NET) + '. Цена для Москвы и области, на ровном участке с подъездом для техники. '
-        'Это не цена чаши из каталога: в каталоге указана только чаша. Точную сумму для вашего участка и модели даём в смете до начала работ.')
-A_PK_H = A_PK.replace('чаша Аврора', 'чаша <a href="/katalog/avrora/">Аврора</a>').replace('из каталога', 'из <a href="/katalog/">каталога</a>')
+        'Это не цена из каталога: там нет доставки и работ. Точную сумму для вашего участка и модели даём в смете до начала работ.')
+A_PK_H = A_PK.replace('чаша Аврора', 'чаша <a href="/katalog/avrora/">Аврора</a>').replace('цена из каталога', 'цена из <a href="/katalog/">каталога</a>')
 
 A_CENA = (f'Чаша композитного бассейна стоит от {rub(min(low.values()))}, а размером около 6 на 3 метра — от {s63} ₽. '
           f'По длине: {po_dline}. Это полная цена чаши, она указана на странице каждой модели в каталоге. '
-          f'{NE}: они зависят от региона, участка и выбранного оснащения. {PK_S}. Точную сумму даём в смете до начала работ.')
+          f'{NE}. {PK_S}. Точную сумму даём в смете до начала работ.')
 A_CENA_H = A_CENA.replace('6 на 3 под ключ', '6 на 3 <a href="/uslugi/pod-klyuch/">под ключ</a>').replace('около 6 на 3 метра', 'около <a href="/katalog/basseyny-6-na-3/">6 на 3 метра</a>').replace('в каталоге', 'в <a href="/katalog/">каталоге</a>')
 A_SOST = (f'Из цены чаши, доставки, монтажа и оборудования. Чаша стоит от {rub(min(low.values()))}, проект — от {PROEKT}. '
           f'Цена чаши зависит от модели и цвета покрытия, доставка — от региона, монтаж — от участка. '
@@ -65,7 +65,10 @@ A_UST = (f'{PK_S}. Отдельной цены только за установ�
          f'Точную сумму даём в смете до начала работ.')
 
 
-def a_model(name, p, L):
+def a_model(name, p, L, farol=False):
+    if farol:
+        return (f'Из цены чаши, оборудования, доставки и монтажа. Чаша бассейна {name[len("Композитный бассейн "):]} вместе с комплектом «Стандарт» стоит {rub(p)}: насос, песочный фильтр, подсветка и автоматика уже в цене. '
+                f'Доставка зависит от региона, монтаж — от участка, проект стоит от {PROEKT}. Точную сумму по каждой строке даём в смете до начала работ.')
     who = name if name.startswith('Купель') else 'Чаша бассейна ' + name[len('Композитный бассейн '):]
     if p: s = f'{who} стоит {rub(p)}, остальное в эту цену не входит. '
     else:
@@ -111,13 +114,13 @@ h = mezhdu(h, 'podklyuch', f'<h3 class="pk-c">Бассейн 6 на 3 под к�
 h = re.sub(r'<!--pkslova-->.*?<!--/pkslova-->', f'<!--pkslova-->Здесь все работы, которые мы делаем. Что уже входит в цену под ключ от {PK_NB}, перечислено ниже.<!--/pkslova-->', h)
 h = re.sub(r'("minPrice": )\d+', rf'\g<1>{PK}', h)
 h = mezhdu(h, 'cena2', f'<h3>Цена чаши отдельно</h3><p>Чаша стоит от {rub(lo)} до {rub(hi)}, в зависимости от длины и модели. Проект стоит от {PROEKT}. '
-           'Доставка, монтаж и оборудование в цену чаши не входят: они зависят от региона, участка и оснащения. Поэтому под ключ бассейн стоит дороже, чем чаша в каталоге.</p>'
+           '' + NE + '. Поэтому под ключ бассейн стоит дороже, чем чаша в каталоге.</p>'
            '<dl class="specs">' + ''.join(f'<div><dt>Чаша длиной {n}</dt><dd>от {rub(v)}</dd></div>' for n, v in low.items()) + '</dl>'
            '<p>Модели и цены по размеру: ' + ', '.join(f'<a href="/katalog/basseyny-{u}/">{u.replace("2-5", "2,5").replace("-na-", " на ")} м</a>' for u in SIZES)
            + f'. Купели стоят от {rub(min(tubs))}. Все цены чаш есть в <a href="/katalog/">каталоге</a>.</p>')
 if h != old: open(f, 'w', encoding='utf-8').write(h)
 
-# Подборка 6 на 3: под ключ тоже с ценой. stranicy_razmerov.py пишет там «даём в смете», поэтому этот скрипт запускать после него
+# Подборка 6 на 3: под ключ тоже с ценой. stranicy_razmerov.py пишет там «даём в смете», поэтому порядок такой: он, farol_komplekt.py, этот
 f = 'katalog/basseyny-6-na-3/index.html'
 h = old = open(f, encoding='utf-8').read()
 h = re.sub(r'(Доставка и монтаж зависят от модели и участка)(?:, сумму (?:<a href="/uslugi/pod-klyuch/">)?под ключ(?:</a>)? даём в смете\.|\. Бассейн 6 на 3 (?:<a href="/uslugi/pod-klyuch/">)?под ключ(?:</a>)?, уже с оборудованием и работами, стоит от [\d ]+ ₽\.)', lambda m: m[1] + '. ' + PK_S.replace('под ключ', '@@') + '.', h)
@@ -137,7 +140,7 @@ if t != old: open(f, 'w', encoding='utf-8').write(t)
 done = 0
 for f in ['index.html', 'voprosy/index.html'] + sorted(glob.glob('uslugi/*/index.html')) + sorted(M):
     h = old = open(f, encoding='utf-8').read(); c = 0
-    for q, t, v in ((Q_CENA, A_CENA, A_CENA_H), (Q_SOST, a_model(*M[f]) if f in M else A_SOST, None), (Q_UST, A_UST, None), (Q_PK, A_PK, A_PK_H)):
+    for q, t, v in ((Q_CENA, A_CENA, A_CENA_H), (Q_SOST, a_model(*M[f], farol='<span class="tag">FAROL</span><h1>' in h) if f in M else A_SOST, None), (Q_UST, A_UST, None), (Q_PK, A_PK, A_PK_H)):
         h, n = put(h, q, t, v)
         assert n in (0, 2), (f, q, n)
         c += n

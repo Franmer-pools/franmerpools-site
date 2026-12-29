@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23T13:03:35+03:00">
+<yml_catalog date="2026-12-29T14:17:07+03:00">
 <shop>
 <name>FRANMER</name>
 <company>ООО «Франмэр-Пулс»</company>
@@ -100,7 +100,7 @@
 <picture>https://franmerpools.ru/img/m/avrora/2.webp</picture>
 <picture>https://franmerpools.ru/img/m/avrora/3.webp</picture>
 <picture>https://franmerpools.ru/img/m/avrora/4.webp</picture>
-<description><![CDATA[Аврора — композитный бассейн FAROL размером 6,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 6,0 м, ширина 3,0 м, глубина 1,45 м. Монтаж и оборудование в цену не входят.]]></description>
+<description><![CDATA[Аврора — композитный бассейн FAROL размером 6,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 6,0 м, ширина 3,0 м, глубина 1,45 м. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.]]></description>
 <param name="Длина">6,0 м</param>
 <param name="Ширина">3,0 м</param>
 <param name="Глубина">1,45 м</param>
@@ -348,7 +348,7 @@
 <picture>https://franmerpools.ru/img/m/deyton/2.webp</picture>
 <picture>https://franmerpools.ru/img/m/deyton/3.webp</picture>
 <picture>https://franmerpools.ru/img/m/deyton/4.webp</picture>
-<description><![CDATA[Дейтон — композитный бассейн FAROL размером 3,0 × 2,0 м, глубина 1,35 м. Чаша из композита. Длина 3,0 м, ширина 2,0 м, глубина 1,35 м. Монтаж и оборудование в цену не входят.]]></description>
+<description><![CDATA[Дейтон — композитный бассейн FAROL размером 3,0 × 2,0 м, глубина 1,35 м. Чаша из композита. Длина 3,0 м, ширина 2,0 м, глубина 1,35 м. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.]]></description>
 <param name="Длина">3,0 м</param>
 <param name="Ширина">2,0 м</param>
 <param name="Глубина">1,35 м</param>
@@ -411,7 +411,7 @@
 <picture>https://franmerpools.ru/img/m/dominika/2.webp</picture>
 <picture>https://franmerpools.ru/img/m/dominika/3.webp</picture>
 <picture>https://franmerpools.ru/img/m/dominika/4.webp</picture>
-<description><![CDATA[Доминика — композитный бассейн FAROL размером 4,0 × 2,5 м, глубина 1,4 м. Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,4 м. Монтаж и оборудование в цену не входят.]]></description>
+<description><![CDATA[Доминика — композитный бассейн FAROL размером 4,0 × 2,5 м, глубина 1,4 м. Чаша из композита. Длина 4,0 м, ширина 2,5 м, глубина 1,4 м. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.]]></description>
 <param name="Длина">4,0 м</param>
 <param name="Ширина">2,5 м</param>
 <param name="Глубина">1,4 м</param>
@@ -662,7 +662,7 @@
 <picture>https://franmerpools.ru/img/m/kapri/2.webp</picture>
 <picture>https://franmerpools.ru/img/m/kapri/3.webp</picture>
 <picture>https://franmerpools.ru/img/m/kapri/4.webp</picture>
-<description><![CDATA[Капри — композитный бассейн FAROL размером 5,0 × 2,7 м, глубина 1,43 м. Чаша из композита. Длина 5,0 м, ширина 2,7 м, глубина 1,43 м. Монтаж и оборудование в цену не входят.]]></description>
+<description><![CDATA[Капри — композитный бассейн FAROL размером 5,0 × 2,7 м, глубина 1,43 м. Чаша из композита. Длина 5,0 м, ширина 2,7 м, глубина 1,43 м. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.]]></description>
 <param name="Длина">5,0 м</param>
 <param name="Ширина">2,7 м</param>
 <param name="Глубина">1,43 м</param>
@@ -1695,7 +1695,7 @@
 <picture>https://franmerpools.ru/img/m/verona/1.webp</picture>
 <picture>https://franmerpools.ru/img/m/verona/2.webp</picture>
 <picture>https://franmerpools.ru/img/m/verona/3.webp</picture>
-<description><![CDATA[Верона — композитный бассейн FAROL размером 7,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 7,0 м, ширина 3,0 м, глубина 1,45 м. Монтаж и оборудование в цену не входят.]]></description>
+<description><![CDATA[Верона — композитный бассейн FAROL размером 7,0 × 3,0 м, глубина 1,45 м. Чаша из композита. Длина 7,0 м, ширина 3,0 м, глубина 1,45 м. Комплект оборудования «Стандарт» входит в цену: насос, песочный фильтр, подсветка, автоматика. Доставка и монтаж считаются отдельно.]]></description>
 <param name="Длина">7,0 м</param>
 <param name="Ширина">3,0 м</param>
 <param name="Глубина">1,45 м</param>
