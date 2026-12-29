@@ -1,5 +1,6 @@
 """Подборки по размеру чаши: /katalog/basseyny-6-na-3/ и другие. Люди так и ищут: «бассейн 6 на 3 цена».
-Размеры и цены берутся со страниц моделей, число установленных — с карты проектов (data-n блока «Где установлены …» на странице модели).
+Размеры и цены берутся со страниц моделей.
+Артём 29.12.2026: «Никаких цифр, выведенных из 1С, не надо», «Никаких списков». Числа и списки по карте объектов сюда не возвращать.
 Шапка, подвал и форма — со страницы katalog/kompaktnye/. Запуск из корня сайта: python3 .github/scripts/stranicy_razmerov.py"""
 import glob, html, json, os, re
 
@@ -35,10 +36,9 @@ for f in sorted(glob.glob('katalog/*/index.html')):
     if h1.startswith('Купель'): continue
     sp = dict(re.findall(r'<div><dt>(Длина|Ширина|Глубина|Объём)</dt><dd>(.*?)</dd></div>', h[h.index('class="minfo"'):].split('</dl>')[0]))
     p = re.search(r'class="price"><span>Цена чаши</span><b>([\d\s\u00a0\u202f]+)₽', h)
-    k = re.search(r'<section class="sec gray" data-n="(\d+)">', h) or re.search(r'<h2>Установлен[оа]? (\d+) ', h)
     M.append(dict(sl=f.split('/')[1], n=re.sub(r'^Композитный бассейн ', '', h1), L=num(sp['Длина']), W=num(sp['Ширина']),
                   size=f"{sp['Длина'].replace(' м', '')} × {sp['Ширина']}", D=sp.get('Глубина', ''), V=sp.get('Объём', ''),
-                  p=int(re.sub(r'\D', '', p[1])) if p else None, k=int(k[1]) if k else 0,
+                  p=int(re.sub(r'\D', '', p[1])) if p else None,
                   tag=re.search(r'<span class="tag">(.*?)</span>', h[h.index('class="minfo"'):])[1]))
 
 LINKS = {}
@@ -49,8 +49,6 @@ for path, nm, nx, l0, l1, w0, w1 in S:
     for m in X: LINKS[m['sl']] = (path, nm)
     vol = [v for m in X for v in nums(m['V']) if v > m['L'] * m['W'] * .4]     # отбрасываем явные опечатки объёма
     dep = [v for m in X for v in nums(m['D'])]
-    inst = sum(m['k'] for m in X)
-    pop = [m for m in sorted(X, key=lambda m: -m['k']) if m['k'] > 1][:3]
     title = f'Композитный бассейн {nm} метра — цена 2026, {n} {pl(n, "модель", "модели", "моделей")} | FRANMER'
     desc = f'Композитные бассейны {nm} метра: {n} {pl(n, "модель", "модели", "моделей")} с точными размерами и глубиной. Чаша от {rub(lo["p"])}. Установка в Москве и области за 8–14 дней.'
     H1 = f'Композитные бассейны {nm} метра'
@@ -62,9 +60,6 @@ for path, nm, nx, l0, l1, w0, w1 in S:
            f'(<a href="/katalog/{hi["sl"]}/">{esc(hi["n"])}</a>, {hi["size"]}, марка {hi["tag"]}). Доставка и монтаж зависят от модели и участка, сумму <a href="/uslugi/pod-klyuch/">под ключ</a> даём в смете.'),
           (f'Какие модели подходят под размер {nm} метра?',
            'Точные размеры: ' + ', '.join(f'<a href="/katalog/{m["sl"]}/">{esc(m["n"])}</a> — {m["size"]}' for m in X) + '.')]
-    if inst and pop:
-        qa.append((f'Какие бассейны такого размера ставят чаще?',
-                   f'По <a href="/proekty/karta-obektov/">карте проектов FRANMER</a>: ' + ', '.join(f'{esc(m["n"])} — {m["k"]}' for m in pop) + f'. Всего таких бассейнов на карте {inst}.'))
     qa += [('Сколько времени занимает установка?', 'Установка под ключ занимает 8–14 дней, доставка чаши — 5–14 дней.'),
            ('Какая гарантия на чашу?', 'На корпус чаши: 35 лет у бассейнов марки FRANMER®, 25 лет у бассейнов марки MARSHALL®.')]
     s = SRC
