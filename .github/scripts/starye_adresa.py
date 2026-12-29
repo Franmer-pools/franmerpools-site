@@ -39,7 +39,7 @@ PRODUCT = {
 M.update({f'product-{i}': f'/katalog/{s}/' for i, s in PRODUCT.items()})
 M.update({'kupeli': '/katalog/kupeli/', 'solutions': '/o-kompanii/tehnologii/', 'faq': '/voprosy/', 'adv-agreement': '/soglasie-rassylka/',
           'osobye-modeli': '/katalog/', 'proekty/korsika-gayd-park': '/proekty/korsika/', 'proekty/horten-tishkovo-park': '/proekty/horten/',
-          'proekty/dizhon-novorizhskiy': '/proekty/dizhon/', 'all_catalog_items': '/katalog/', 'kompozitnye-basseyny-farol': '/katalog/'})
+          'proekty/dizhon-novorizhskiy': '/proekty/dizhon/', 'all_catalog_items': '/katalog/', 'kompozitnye-basseyny-farol': '/farol/'})
 n = 0
 for a, u in M.items():
     assert os.path.isfile(u.strip('/') + '/index.html'), u
